@@ -2,7 +2,23 @@
 
 How the way a message is framed or delivered changes its effect: gain versus loss or promotion versus prevention framing, appeals, claims, warnings, language and nonverbal cues.
 
-11 publications.
+11 publications, newest first.
+
+## All publications in this file set
+
+- [14] 2026 | *Familiarity backfire effects? Disentangling the competing effects of repetition and fact-checking corrections of brand misinformation* | International Journal of Research in Marketing | Wassili Lasarov
+- [26] 2025 | *Not my responsibility: The framing of autonomous systems impacts sustainable choices* | Computers in Human Behavior | Linda Lemarié
+- [47] 2024 | *It’s a pleasure to stay sustainably: Leveraging hedonic appeals in tourism and hospitality* | Tourism Management | Melanie Trabandt, Wassili Lasarov
+- [56] 2024 | *Carbon footprint tracking apps: The spillover effects of feedback and goal-activating appeals* | Ecological Economics | Wassili Lasarov
+- [66] 2023 | *Short video marketing and travel intentions: The interplay between visual perspective, visual content, and narration appeal* | Tourism Management | Raffaele Filieri
+- [67] 2023 | *Product information and green consumption: An integrated perspective of regulatory focus, self-construal, and temporal distance* | Information & Management | Raffaele Filieri
+- [71] 2023 | *How to enhance the sustainable disposal of harmful products* | Technological Forecasting & Social Change | Linda Lemarié
+- [73] 2023 | *Exploring the nonlinear influence of nonverbal dominance in marketing communicators: Instrumental outcomes, social outcomes, and persuasion* | Journal of Business Research | Wassili Lasarov
+- [88] 2022 | *Clean labeling: Is it about the presence of benefits or the absence of detriments? Consumer response to personal care claims* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [91] 2021 | *The young and the reckless: Social and physical warning messages reduce dangerous driving behavior in a simulator* | Journal of Retailing and Consumer Services | Linda Lemarié
+- [110] 2020 | *When saving the planet is worth more than avoiding destruction: The importance of message framing when speaking to egoistic individuals* | Journal of Business Research | Linda Lemarié
+
+## Full records
 
 ### [14] Familiarity backfire effects? Disentangling the competing effects of repetition and fact-checking corrections of brand misinformation
 

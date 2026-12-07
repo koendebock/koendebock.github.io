@@ -1,6 +1,22 @@
 # Caroline Lancelot Miltgen
 
-11 publications in the catalogue.
+11 publications, newest first.
+
+## All publications in this file set
+
+- [11] 2026 | *How to mitigate privacy cynicism? The role of dual-list design in activating users' privacy-protective behaviors* | International Journal of Information Management | Caroline Lancelot Miltgen
+- [35] 2024 | *When powerful artificial intelligence backfires* | International Journal of Hospitality Management | Caroline Lancelot Miltgen
+- [37] 2024 | *Using advanced mixed methods approaches: Combining PLS-SEM and qualitative studies* | Journal of Business Research | Fidan Kurtaliqi, Caroline Lancelot Miltgen
+- [40] 2024 | *The use of synthetic data in tourism* | Annals of Tourism Research | Caroline Lancelot Miltgen
+- [80] 2023 | *A construal level theory approach to privacy protection: The conjoint impact of benefits and risks of information disclosure* | Journal of Business Research | Caroline Lancelot Miltgen
+- [84] 2022 | *Is the shopper always the king/queen? Study of omnichannel retail technology use and shopping orientations* | Journal of Retailing and Consumer Services | Caroline Lancelot Miltgen
+- [87] 2022 | *Disclosure decisions and the moderating effects of privacy feedback and choice* | Decision Support Systems | Caroline Lancelot Miltgen
+- [103] 2021 | *Empowerment as latent vulnerability in techno-mediated consumption journeys* | Journal of Business Research | Céline Del Bucchia, Caroline Lancelot Miltgen
+- [122] 2019 | *Falsifying and withholding: exploring individuals’ contextual privacy-related decision-making* | Information & Management | Caroline Lancelot Miltgen
+- [138] 2016 | *Introducing new products that affect consumer privacy: A mediation model* | Journal of Business Research | Caroline Lancelot Miltgen
+- [141] 2015 | *Exploring information privacy regulation, risks, trust, and behavior* | Information & Management | Caroline Lancelot Miltgen
+
+## Full records
 
 ### [11] How to mitigate privacy cynicism? The role of dual-list design in activating users' privacy-protective behaviors
 

@@ -1,6 +1,15 @@
 # Melanie Trabandt
 
-4 publications in the catalogue.
+4 publications, newest first.
+
+## All publications in this file set
+
+- [29] 2025 | *How practitioners can leverage GenAI to bridge the research-practice gap* | Tourism Management | Wassili Lasarov, Melanie Trabandt
+- [31] 2025 | *Exploring the association between cultural values and the intention to use digital data wallets* | International Journal of Information Management Data Insights | Melanie Trabandt
+- [47] 2024 | *It’s a pleasure to stay sustainably: Leveraging hedonic appeals in tourism and hospitality* | Tourism Management | Melanie Trabandt, Wassili Lasarov
+- [57] 2024 | *Carbon footprint tracking apps. Does feedback help reduce carbon emissions?* | Journal of Cleaner Production | Wassili Lasarov, Melanie Trabandt
+
+## Full records
 
 ### [29] How practitioners can leverage GenAI to bridge the research-practice gap
 

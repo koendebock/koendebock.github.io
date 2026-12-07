@@ -2,7 +2,24 @@
 
 Brand communication and consumer interaction on social platforms (Instagram, Facebook, short video): content, platform strategies and their effects on engagement, brand equity and purchase.
 
-12 publications.
+12 publications, newest first.
+
+## All publications in this file set
+
+- [28] 2025 | *Impact of virtual presence of others on social media service recovery evaluations: A cross-cultural perspective* | Journal of Business Research | Raffaele Filieri
+- [44] 2024 | *Leveraging online selling through social media influencers* | Journal of Business Research | Raffaele Filieri
+- [65] 2023 | *Social media content aesthetic quality and customer engagement: The mediating role of entertainment and impacts on brand love and loyalty* | Journal of Business Research | Raffaele Filieri
+- [66] 2023 | *Short video marketing and travel intentions: The interplay between visual perspective, visual content, and narration appeal* | Tourism Management | Raffaele Filieri
+- [68] 2023 | *Pictures of a crisis. Destination marketing organizations’ Instagram communication before and during a global health crisis* | Journal of Business Research | Raffaele Filieri
+- [83] 2022 | *Social media interactions, purchase intention, and behavioural engagement: The mediating role of source and content factors* | Journal of Business Research | Raffaele Filieri
+- [86] 2022 | *Eliciting positive emotion through strategic responses to COVID-19 crisis: Evidence from the tourism sector* | Tourism Management | Raffaele Filieri
+- [98] 2021 | *Setting the future of digital and social media marketing research: Perspectives and research propositions* | International Journal of Information Management | Raffaele Filieri
+- [108] 2021 | *#ILoveLondon: An exploration of the declaration of love towards a destination on Instagram* | Tourism Management | Raffaele Filieri
+- [109] 2020 | *“Don't Forget that Others Are Watching, Too!” The Effect of Conversational Human Voice and Reply Length on Observers' Perceptions of Complaint Handling in Social Media* | Journal of Interactive Marketing | Raffaele Filieri
+- [111] 2020 | *Unpacking the relationship between social media marketing and brand equity: The mediating role of consumers’ benefits and experience* | Journal of Business Research | Raffaele Filieri
+- [116] 2020 | *Customers’ motivation to engage with luxury brands on social media* | Journal of Business Research | Raffaele Filieri
+
+## Full records
 
 ### [28] Impact of virtual presence of others on social media service recovery evaluations: A cross-cultural perspective
 

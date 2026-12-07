@@ -2,7 +2,20 @@
 
 Interpretability and transparency of models and AI: explainable AI frameworks, comprehensible or interpretable classifiers.
 
-8 publications.
+8 publications, newest first.
+
+## All publications in this file set
+
+- [39] 2024 | *Towards the development of an explainable e-commerce fake review index: An attribute analytics approach* | European Journal of Operational Research | Raffaele Filieri
+- [49] 2024 | *Hybrid black-box classification for customer churn prediction with segmented interpretability analysis* | Decision Support Systems | Koen De Bock
+- [53] 2024 | *Explainable profit-driven hotel booking cancellation prediction based on heterogeneous stacking-based ensemble classification* | European Journal of Operational Research | Koen De Bock
+- [54] 2024 | *Explainable Analytics for Operational Research* | European Journal of Operational Research | Koen De Bock
+- [55] 2024 | *Explainable AI for Operational Research: A defining framework, methods, applications, and a research agenda* | European Journal of Operational Research | Koen De Bock
+- [97] 2021 | *Spline-rule ensemble classifiers with structured sparsity regularization for interpretable customer churn modeling* | Decision Support Systems | Koen De Bock
+- [132] 2018 | *A new hybrid classification algorithm for customer churn prediction based on logistic regression and decision trees* | European Journal of Operational Research | Koen De Bock
+- [135] 2017 | *The best of two worlds: Balancing model strength and comprehensibility in business failure prediction using spline-rule ensembles* | Expert Systems With Applications | Koen De Bock
+
+## Full records
 
 ### [39] Towards the development of an explainable e-commerce fake review index: An attribute analytics approach
 

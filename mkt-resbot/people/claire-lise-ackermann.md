@@ -1,6 +1,17 @@
 # Claire-Lise Ackermann
 
-6 publications in the catalogue.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [20] 2026 | *A consumption dimension-based approach to product perceived newness: concept, measurement, and validation* | International Journal of Research in Marketing | Claire-Lise Ackermann
+- [21] 2025 | *When waiting makes sense: How consumer anticipation affects later evaluations* | International Journal of Research in Marketing | Claire-Lise Ackermann
+- [93] 2021 | *The role of legitimacy and reputation judgments in users’ selection of service providers on sharing economy platforms* | Information & Management | Claire-Lise Ackermann
+- [96] 2021 | *Still work and/or fun? Corroboration of the hedonic and utilitarian shopping value scale* | Journal of Business Research | Claire-Lise Ackermann
+- [107] 2021 | *Consumer response to service brand physical elements: Using a semantic priming task to explore implicit understanding of service brand meaning* | Journal of Retailing and Consumer Services | Claire-Lise Ackermann
+- [134] 2017 | *Understanding omni-channel shopping value: A mixed-method study* | Journal of Retailing and Consumer Services | Claire-Lise Ackermann
+
+## Full records
 
 ### [20] A consumption dimension-based approach to product perceived newness: concept, measurement, and validation
 

@@ -2,7 +2,16 @@
 
 Health apps, patient adherence, medical expenditure and public health technologies such as contact tracing.
 
-4 publications.
+4 publications, newest first.
+
+## All publications in this file set
+
+- [33] 2025 | *Beyond borders, beyond bills: Unpacking the universal pain of medical expenditures* | Journal of Business Research | Mustafeed Zaman
+- [82] 2022 | *The psychological reassurance effect of mobile tracing apps in Covid-19 Era* | Computers in Human Behavior | Fidan Kurtaliqi, Mustafeed Zaman
+- [100] 2021 | *Mobile apps for healthy living: Factors influencing continuance intention for health apps* | Technological Forecasting & Social Change | Raffaele Filieri
+- [121] 2019 | *It's MY health care program: Enhancing patient adherence through psychological ownership* | Social Science & Medicine | Matthieu Mifsud
+
+## Full records
 
 ### [33] Beyond borders, beyond bills: Unpacking the universal pain of medical expenditures
 

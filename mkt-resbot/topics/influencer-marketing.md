@@ -2,7 +2,15 @@
 
 Influencers, video bloggers and virtual influencers as endorsers: source characteristics, expressions, credibility and their effect on followers.
 
-3 publications.
+3 publications, newest first.
+
+## All publications in this file set
+
+- [36] 2024 | *Virtual influencers and data privacy: Introducing the multi-privacy paradox* | Journal of Business Research | Matthieu Mifsud
+- [44] 2024 | *Leveraging online selling through social media influencers* | Journal of Business Research | Raffaele Filieri
+- [76] 2023 | *Electronic word-of-mouth from video bloggers: The role of content quality and source homophily across hedonic and utilitarian products* | Journal of Business Research | Raffaele Filieri
+
+## Full records
 
 ### [36] Virtual influencers and data privacy: Introducing the multi-privacy paradox
 

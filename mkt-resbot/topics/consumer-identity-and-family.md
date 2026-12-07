@@ -2,7 +2,16 @@
 
 Self-identity, self-image and self-transformation in consumption, family roles and practices, and attachment to place.
 
-4 publications.
+4 publications, newest first.
+
+## All publications in this file set
+
+- [41] 2024 | *The role of embodiment, experience, and self-image expression in creating continuance intention in the metaverse* | Technological Forecasting & Social Change | Koen De Bock
+- [105] 2021 | *Depicting eaters and non-eaters of abnormal fruits and vegetables: Reflections of self-identity and food culture* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [130] 2018 | *Impact of the link between individuals and their region on the customer-regional brand relationship* | Journal of Retailing and Consumer Services | Florence Charton-Vachet, Cindy Lombart
+- [137] 2016 | *No, I won't eat that!” Parental self-transformation in clashes of role enactment and children's will* | Journal of Business Research | Céline Del Bucchia
+
+## Full records
 
 ### [41] The role of embodiment, experience, and self-image expression in creating continuance intention in the metaverse
 

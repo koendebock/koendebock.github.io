@@ -1,6 +1,13 @@
 # Céline Del Bucchia
 
-2 publications in the catalogue.
+2 publications, newest first.
+
+## All publications in this file set
+
+- [103] 2021 | *Empowerment as latent vulnerability in techno-mediated consumption journeys* | Journal of Business Research | Céline Del Bucchia, Caroline Lancelot Miltgen
+- [137] 2016 | *No, I won't eat that!” Parental self-transformation in clashes of role enactment and children's will* | Journal of Business Research | Céline Del Bucchia
+
+## Full records
 
 ### [103] Empowerment as latent vulnerability in techno-mediated consumption journeys
 

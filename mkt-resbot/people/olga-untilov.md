@@ -1,6 +1,12 @@
 # Olga Untilov
 
-1 publications in the catalogue.
+1 publications, newest first.
+
+## All publications in this file set
+
+- [27] 2025 | *It is very traditional, you must try it! The role of traditional breakfast in family-run hotels* | International Journal of Hospitality Management | Olga Untilov
+
+## Full records
 
 ### [27] It is very traditional, you must try it! The role of traditional breakfast in family-run hotels
 

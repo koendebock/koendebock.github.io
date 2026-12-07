@@ -1,6 +1,14 @@
 # Matthieu Mifsud
 
-3 publications in the catalogue.
+3 publications, newest first.
+
+## All publications in this file set
+
+- [36] 2024 | *Virtual influencers and data privacy: Introducing the multi-privacy paradox* | Journal of Business Research | Matthieu Mifsud
+- [75] 2023 | *Engagement and value cocreation within a multi-stakeholder service ecosystem* | Journal of Business Research | Matthieu Mifsud
+- [121] 2019 | *It's MY health care program: Enhancing patient adherence through psychological ownership* | Social Science & Medicine | Matthieu Mifsud
+
+## Full records
 
 ### [36] Virtual influencers and data privacy: Introducing the multi-privacy paradox
 

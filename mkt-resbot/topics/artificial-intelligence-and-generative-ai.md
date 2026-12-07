@@ -2,7 +2,20 @@
 
 AI, machine learning and generative AI (ChatGPT, LLMs) as a phenomenon in marketing, tourism, research and organisations. Use business analytics for papers that build predictive models.
 
-8 publications.
+8 publications, newest first.
+
+## All publications in this file set
+
+- [1] 2026 | *With a little help from my artificial friend: Functional and parasocial value in ChatGPT use* | Technology in Society | Wassili Lasarov
+- [8] 2026 | *Strategic tensions in organizational GenAI adoption: A game theory modeling of internal resource competition, workforce dynamics, and value management* | Technological Forecasting & Social Change | Jose Carlos Romero Moreno
+- [15] 2026 | *Exploring Zero-Shot SLM ensembles as an alternative to LLMs for sentiment analysis* | Information Fusion | Koen De Bock
+- [17] 2026 | *Biased or credible? Investigating perceived persuasiveness of AI-generated review summaries in online travel platforms* | Tourism Management | Raffaele Filieri
+- [19] 2026 | *A taxonomy of machine learning, AI, and generative AI in marketing: Recent applications and future directions* | Journal of Business Research | Koen De Bock, Raffaele Filieri
+- [29] 2025 | *How practitioners can leverage GenAI to bridge the research-practice gap* | Tourism Management | Wassili Lasarov, Melanie Trabandt
+- [40] 2024 | *The use of synthetic data in tourism* | Annals of Tourism Research | Caroline Lancelot Miltgen
+- [61] 2024 | *AI-empowered scale development: Testing the potential of ChatGPT* | Technological Forecasting & Social Change | Wassili Lasarov
+
+## Full records
 
 ### [1] With a little help from my artificial friend: Functional and parasocial value in ChatGPT use
 

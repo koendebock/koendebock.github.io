@@ -1,6 +1,12 @@
 # Michaela Merk
 
-1 publications in the catalogue.
+1 publications, newest first.
+
+## All publications in this file set
+
+- [119] 2019 | *The dark side of salesperson brand identification in the luxury sector: When brand orientation generates management issues and negative customer perception* | Journal of Business Research | Michaela Merk
+
+## Full records
 
 ### [119] The dark side of salesperson brand identification in the luxury sector: When brand orientation generates management issues and negative customer perception
 

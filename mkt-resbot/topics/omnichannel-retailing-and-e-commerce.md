@@ -2,7 +2,18 @@
 
 Online and multichannel retail: e-commerce, omnichannel integration, channel combinations, in-store retail technology and product recommendation systems.
 
-6 publications.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [10] 2026 | *Integrating e-commerce and social media metrics in prescriptive multichannel retail store efficiency analysis: A case study in do-it-yourself retailing* | Information & Management | Koen De Bock
+- [84] 2022 | *Is the shopper always the king/queen? Study of omnichannel retail technology use and shopping orientations* | Journal of Retailing and Consumer Services | Caroline Lancelot Miltgen
+- [96] 2021 | *Still work and/or fun? Corroboration of the hedonic and utilitarian shopping value scale* | Journal of Business Research | Claire-Lise Ackermann
+- [104] 2021 | *Do myriad e-channels always create value for customers? A dynamic analysis of the perceived value of a digital information product during the usage phase* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [133] 2018 | *A framework for configuring collaborative filtering-based recommendations derived from purchase data* | European Journal of Operational Research | Koen De Bock
+- [134] 2017 | *Understanding omni-channel shopping value: A mixed-method study* | Journal of Retailing and Consumer Services | Claire-Lise Ackermann
+
+## Full records
 
 ### [10] Integrating e-commerce and social media metrics in prescriptive multichannel retail store efficiency analysis: A case study in do-it-yourself retailing
 

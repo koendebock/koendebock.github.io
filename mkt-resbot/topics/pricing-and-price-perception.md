@@ -2,7 +2,17 @@
 
 Price image, willingness to pay, discounts, auctions and price setting, and the psychological pain of paying.
 
-5 publications.
+5 publications, newest first.
+
+## All publications in this file set
+
+- [33] 2025 | *Beyond borders, beyond bills: Unpacking the universal pain of medical expenditures* | Journal of Business Research | Mustafeed Zaman
+- [79] 2023 | *Choosing the discount size in the software industry: How to incentivise the salesforce* | Industrial Marketing Management | Raffaele Filieri
+- [120] 2019 | *Modeling Advertisers' Willingness to Pay in TV Commercial Slot Auctions* | Journal of Interactive Marketing | Yang Shi
+- [140] 2015 | *Price image consequences* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [142] 2014 | *A study of the impact of Corporate Social Responsibility and price image on retailer personality and consumers' reactions (satisfaction, trust and loyalty to the retailer)* | Journal of Retailing and Consumer Services | Cindy Lombart
+
+## Full records
 
 ### [33] Beyond borders, beyond bills: Unpacking the universal pain of medical expenditures
 

@@ -2,7 +2,19 @@
 
 Predicting and managing customer behaviour for CRM: churn and retention modelling, customer life events, profit-driven customer targeting.
 
-7 publications.
+7 publications, newest first.
+
+## All publications in this file set
+
+- [49] 2024 | *Hybrid black-box classification for customer churn prediction with segmented interpretability analysis* | Decision Support Systems | Koen De Bock
+- [52] 2024 | *Extreme gradient boosting trees with efficient Bayesian optimization for profit-driven customer churn prediction* | Technological Forecasting & Social Change | Koen De Bock
+- [95] 2021 | *Targeting customers for profit: An ensemble learning framework to support marketing decision-making* | Information Sciences | Koen De Bock
+- [97] 2021 | *Spline-rule ensemble classifiers with structured sparsity regularization for interpretable customer churn modeling* | Decision Support Systems | Koen De Bock
+- [113] 2020 | *Leveraging fine-grained transaction data for customer life event predictions* | Decision Support Systems | Koen De Bock
+- [114] 2020 | *Incorporating textual information in customer churn prediction models based on a convolutional neural network* | International Journal of Forecasting | Koen De Bock
+- [132] 2018 | *A new hybrid classification algorithm for customer churn prediction based on logistic regression and decision trees* | European Journal of Operational Research | Koen De Bock
+
+## Full records
 
 ### [49] Hybrid black-box classification for customer churn prediction with segmented interpretability analysis
 

@@ -1,6 +1,13 @@
 # Florence Charton-Vachet
 
-2 publications in the catalogue.
+2 publications, newest first.
+
+## All publications in this file set
+
+- [25] 2025 | *Overcoming reactance to climate change: The business-ecology nexus* | Journal of Business Research | Florence Charton-Vachet
+- [130] 2018 | *Impact of the link between individuals and their region on the customer-regional brand relationship* | Journal of Retailing and Consumer Services | Florence Charton-Vachet, Cindy Lombart
+
+## Full records
 
 ### [25] Overcoming reactance to climate change: The business-ecology nexus
 

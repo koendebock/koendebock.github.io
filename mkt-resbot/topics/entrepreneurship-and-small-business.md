@@ -2,7 +2,18 @@
 
 Entrepreneurs, SMEs and social businesses: resilience, innovation and adoption in small organisations, women entrepreneurship.
 
-6 publications.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [22] 2025 | *Tourism, consent, and resistance: A Gramscian lens* | Annals of Tourism Research | Mustafeed Zaman
+- [24] 2025 | *Surviving crisis: Building tourism entrepreneurial resilience as a woman in a sanctions-ravaged destination* | Tourism Management | Mustafeed Zaman
+- [25] 2025 | *Overcoming reactance to climate change: The business-ecology nexus* | Journal of Business Research | Florence Charton-Vachet
+- [48] 2024 | *Institutional forces, leapfrogging effects, and innovation status: Evidence from the adoption of a continuously evolving technology in small organizations* | Technological Forecasting & Social Change | Raffaele Filieri
+- [90] 2022 | *At the intersection of tourism social entrepreneurship and empathy: Development and validation of an empathy scale* | Journal of Business Research | Mustafeed Zaman
+- [101] 2021 | *How a mobile app can become a catalyst for sustainable social business: The case of Too Good To Go* | Technological Forecasting & Social Change | Mustafeed Zaman
+
+## Full records
 
 ### [22] Tourism, consent, and resistance: A Gramscian lens
 

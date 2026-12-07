@@ -2,7 +2,16 @@
 
 Corporate social responsibility, ethical tensions in consumption, prosocial behaviour and charitable giving.
 
-4 publications.
+4 publications, newest first.
+
+## All publications in this file set
+
+- [6] 2026 | *The virtue-value spectrum: Managing ethical and pragmatic tensions in virtual reality retail for consumer wellbeing* | Journal of Business Research | Fidan Kurtaliqi
+- [62] 2023 | *Understanding how virtuous lenders encourage support for peer-to-peer platforms’ prosocial initiatives* | Journal of Business Research | Raffaele Filieri
+- [128] 2018 | *Retailers’ communication on ugly fruits and vegetables: What are consumers’ perceptions?* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [142] 2014 | *A study of the impact of Corporate Social Responsibility and price image on retailer personality and consumers' reactions (satisfaction, trust and loyalty to the retailer)* | Journal of Retailing and Consumer Services | Cindy Lombart
+
+## Full records
 
 ### [6] The virtue-value spectrum: Managing ethical and pragmatic tensions in virtual reality retail for consumer wellbeing
 

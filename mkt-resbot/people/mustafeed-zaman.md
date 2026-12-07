@@ -1,6 +1,23 @@
 # Mustafeed Zaman
 
-12 publications in the catalogue.
+12 publications, newest first.
+
+## All publications in this file set
+
+- [4] 2026 | *Unpacking women's tourism work in a sanctioned destination* | Annals of Tourism Research | Mustafeed Zaman
+- [22] 2025 | *Tourism, consent, and resistance: A Gramscian lens* | Annals of Tourism Research | Mustafeed Zaman
+- [24] 2025 | *Surviving crisis: Building tourism entrepreneurial resilience as a woman in a sanctions-ravaged destination* | Tourism Management | Mustafeed Zaman
+- [32] 2025 | *Brand affiliations toward business relationships, communication, and performance in B2B food SCM settings: Conceptualization and validation* | Industrial Marketing Management | Mustafeed Zaman
+- [33] 2025 | *Beyond borders, beyond bills: Unpacking the universal pain of medical expenditures* | Journal of Business Research | Mustafeed Zaman
+- [51] 2024 | *Hospitality customer intentions to write fake online reviews: A cross-cultural approach* | International Journal of Hospitality Management | Mustafeed Zaman
+- [70] 2023 | *Motives for posting fake reviews: Evidence from a cross-cultural comparison* | Journal of Business Research | Mustafeed Zaman
+- [82] 2022 | *The psychological reassurance effect of mobile tracing apps in Covid-19 Era* | Computers in Human Behavior | Fidan Kurtaliqi, Mustafeed Zaman
+- [90] 2022 | *At the intersection of tourism social entrepreneurship and empathy: Development and validation of an empathy scale* | Journal of Business Research | Mustafeed Zaman
+- [101] 2021 | *How a mobile app can become a catalyst for sustainable social business: The case of Too Good To Go* | Technological Forecasting & Social Change | Mustafeed Zaman
+- [123] 2019 | *Destination branding and overtourism* | Journal of Hospitality and Tourism Management | Mustafeed Zaman
+- [125] 2019 | *Community based festivals as a tool to tackle tourismphobia and antitourism movements* | Journal of Hospitality and Tourism Management | Mustafeed Zaman
+
+## Full records
 
 ### [4] Unpacking women's tourism work in a sanctioned destination
 

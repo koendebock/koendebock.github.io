@@ -2,7 +2,21 @@
 
 Perceived value, satisfaction, trust and loyalty or repurchase behaviour toward a firm, retailer or service.
 
-9 publications.
+9 publications, newest first.
+
+## All publications in this file set
+
+- [77] 2023 | *Customer satisfaction and loyalty with online consumer reviews: Factors affecting revisit intentions* | International Journal of Hospitality Management | Raffaele Filieri
+- [99] 2021 | *Packaging-free products: A lever of proximity and loyalty between consumers and grocery stores* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [104] 2021 | *Do myriad e-channels always create value for customers? A dynamic analysis of the perceived value of a digital information product during the usage phase* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [129] 2018 | *Regional product assortment and merchandising in grocery stores: Strategies and target customer segments* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [134] 2017 | *Understanding omni-channel shopping value: A mixed-method study* | Journal of Retailing and Consumer Services | Claire-Lise Ackermann
+- [136] 2017 | *Influences of the perceived value on actual repurchasing behavior: Empirical exploration in a retailing context* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [139] 2015 | *Sources of retailer personality: Private brand perceptions* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [140] 2015 | *Price image consequences* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [142] 2014 | *A study of the impact of Corporate Social Responsibility and price image on retailer personality and consumers' reactions (satisfaction, trust and loyalty to the retailer)* | Journal of Retailing and Consumer Services | Cindy Lombart
+
+## Full records
 
 ### [77] Customer satisfaction and loyalty with online consumer reviews: Factors affecting revisit intentions
 

@@ -1,6 +1,22 @@
 # Wassili Lasarov
 
-11 publications in the catalogue.
+11 publications, newest first.
+
+## All publications in this file set
+
+- [1] 2026 | *With a little help from my artificial friend: Functional and parasocial value in ChatGPT use* | Technology in Society | Wassili Lasarov
+- [2] 2026 | *Validating tourism modeling with real data* | Annals of Tourism Research | Wassili Lasarov
+- [9] 2026 | *Invasive rapid innovation: An introduction and exploration of their acceptance* | Technology in Society | Wassili Lasarov
+- [14] 2026 | *Familiarity backfire effects? Disentangling the competing effects of repetition and fact-checking corrections of brand misinformation* | International Journal of Research in Marketing | Wassili Lasarov
+- [29] 2025 | *How practitioners can leverage GenAI to bridge the research-practice gap* | Tourism Management | Wassili Lasarov, Melanie Trabandt
+- [47] 2024 | *It’s a pleasure to stay sustainably: Leveraging hedonic appeals in tourism and hospitality* | Tourism Management | Melanie Trabandt, Wassili Lasarov
+- [50] 2024 | *How consumer animosity drives anti-consumption: A multi-country examination of social animosity* | Journal of Retailing and Consumer Services | Wassili Lasarov
+- [56] 2024 | *Carbon footprint tracking apps: The spillover effects of feedback and goal-activating appeals* | Ecological Economics | Wassili Lasarov
+- [57] 2024 | *Carbon footprint tracking apps. Does feedback help reduce carbon emissions?* | Journal of Cleaner Production | Wassili Lasarov, Melanie Trabandt
+- [61] 2024 | *AI-empowered scale development: Testing the potential of ChatGPT* | Technological Forecasting & Social Change | Wassili Lasarov
+- [73] 2023 | *Exploring the nonlinear influence of nonverbal dominance in marketing communicators: Instrumental outcomes, social outcomes, and persuasion* | Journal of Business Research | Wassili Lasarov
+
+## Full records
 
 ### [1] With a little help from my artificial friend: Functional and parasocial value in ChatGPT use
 

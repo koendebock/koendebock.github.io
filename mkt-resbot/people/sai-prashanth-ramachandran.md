@@ -1,6 +1,12 @@
 # Sai Prashanth Ramachandran
 
-1 publications in the catalogue.
+1 publications, newest first.
+
+## All publications in this file set
+
+- [7] 2026 | *The self-control conflict for sustainability: why uncertainty diminishes pro-environmental behavior and how to restore it* | Journal of Business Research | Sai Prashanth Ramachandran
+
+## Full records
 
 ### [7] The self-control conflict for sustainability: why uncertainty diminishes pro-environmental behavior and how to restore it
 

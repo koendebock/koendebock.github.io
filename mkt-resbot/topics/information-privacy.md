@@ -2,7 +2,23 @@
 
 Privacy concerns, the privacy calculus, data disclosure, falsification and withholding, privacy regulation, privacy cynicism and privacy paradoxes.
 
-11 publications.
+11 publications, newest first.
+
+## All publications in this file set
+
+- [6] 2026 | *The virtue-value spectrum: Managing ethical and pragmatic tensions in virtual reality retail for consumer wellbeing* | Journal of Business Research | Fidan Kurtaliqi
+- [11] 2026 | *How to mitigate privacy cynicism? The role of dual-list design in activating users' privacy-protective behaviors* | International Journal of Information Management | Caroline Lancelot Miltgen
+- [31] 2025 | *Exploring the association between cultural values and the intention to use digital data wallets* | International Journal of Information Management Data Insights | Melanie Trabandt
+- [35] 2024 | *When powerful artificial intelligence backfires* | International Journal of Hospitality Management | Caroline Lancelot Miltgen
+- [36] 2024 | *Virtual influencers and data privacy: Introducing the multi-privacy paradox* | Journal of Business Research | Matthieu Mifsud
+- [60] 2024 | *Addressing challenges of digital transformation with modified blockchain* | Technological Forecasting & Social Change | Fidan Kurtaliqi
+- [80] 2023 | *A construal level theory approach to privacy protection: The conjoint impact of benefits and risks of information disclosure* | Journal of Business Research | Caroline Lancelot Miltgen
+- [87] 2022 | *Disclosure decisions and the moderating effects of privacy feedback and choice* | Decision Support Systems | Caroline Lancelot Miltgen
+- [122] 2019 | *Falsifying and withholding: exploring individuals’ contextual privacy-related decision-making* | Information & Management | Caroline Lancelot Miltgen
+- [138] 2016 | *Introducing new products that affect consumer privacy: A mediation model* | Journal of Business Research | Caroline Lancelot Miltgen
+- [141] 2015 | *Exploring information privacy regulation, risks, trust, and behavior* | Information & Management | Caroline Lancelot Miltgen
+
+## Full records
 
 ### [6] The virtue-value spectrum: Managing ethical and pragmatic tensions in virtual reality retail for consumer wellbeing
 

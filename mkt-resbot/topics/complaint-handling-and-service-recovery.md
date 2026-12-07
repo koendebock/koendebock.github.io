@@ -2,7 +2,16 @@
 
 Service failures, customer complaints and how firms respond, including public complaint handling on social media and management responses to reviews.
 
-4 publications.
+4 publications, newest first.
+
+## All publications in this file set
+
+- [18] 2026 | *Anthropomorphic service robots in service failure: The roles of warmth, competence, and failure severity in shaping complaint intentions* | International Journal of Hospitality Management | Raffaele Filieri
+- [28] 2025 | *Impact of virtual presence of others on social media service recovery evaluations: A cross-cultural perspective* | Journal of Business Research | Raffaele Filieri
+- [59] 2024 | *All words have consequences: Concrete versus abstract language in management response to hotel guest reviews* | Tourism Management | Raffaele Filieri
+- [109] 2020 | *“Don't Forget that Others Are Watching, Too!” The Effect of Conversational Human Voice and Reply Length on Observers' Perceptions of Complaint Handling in Social Media* | Journal of Interactive Marketing | Raffaele Filieri
+
+## Full records
 
 ### [18] Anthropomorphic service robots in service failure: The roles of warmth, competence, and failure severity in shaping complaint intentions
 

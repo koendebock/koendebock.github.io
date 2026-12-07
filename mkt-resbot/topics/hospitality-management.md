@@ -2,7 +2,27 @@
 
 Hotels and accommodation: guest behaviour and experience, hotel reviews and ratings, booking and cancellation, hotel services.
 
-15 publications.
+15 publications, newest first.
+
+## All publications in this file set
+
+- [18] 2026 | *Anthropomorphic service robots in service failure: The roles of warmth, competence, and failure severity in shaping complaint intentions* | International Journal of Hospitality Management | Raffaele Filieri
+- [27] 2025 | *It is very traditional, you must try it! The role of traditional breakfast in family-run hotels* | International Journal of Hospitality Management | Olga Untilov
+- [35] 2024 | *When powerful artificial intelligence backfires* | International Journal of Hospitality Management | Caroline Lancelot Miltgen
+- [47] 2024 | *It’s a pleasure to stay sustainably: Leveraging hedonic appeals in tourism and hospitality* | Tourism Management | Melanie Trabandt, Wassili Lasarov
+- [51] 2024 | *Hospitality customer intentions to write fake online reviews: A cross-cultural approach* | International Journal of Hospitality Management | Mustafeed Zaman
+- [53] 2024 | *Explainable profit-driven hotel booking cancellation prediction based on heterogeneous stacking-based ensemble classification* | European Journal of Operational Research | Koen De Bock
+- [59] 2024 | *All words have consequences: Concrete versus abstract language in management response to hotel guest reviews* | Tourism Management | Raffaele Filieri
+- [69] 2023 | *Negative signals on Peer-to-Peer platforms: The impact of cancellations on host performance across different property types* | International Journal of Hospitality Management | Raffaele Filieri
+- [72] 2023 | *Hotels’ environmentally-framed eWOM. The moderating role of environmental culture* | Tourism Management | Raffaele Filieri
+- [77] 2023 | *Customer satisfaction and loyalty with online consumer reviews: Factors affecting revisit intentions* | International Journal of Hospitality Management | Raffaele Filieri
+- [78] 2023 | *Customer experience with standard and premium Peer-To-Peer offerings: A mixed-method combining text analytics and qualitative analysis* | Journal of Business Research | Raffaele Filieri
+- [81] 2023 | *A big data analysis of COVID-19 impacts on Airbnbs’ bookings behavior applying construal level and signaling theories* | International Journal of Hospitality Management | Raffaele Filieri
+- [94] 2021 | *The impact of service attributes and category on eWOM helpfulness: An investigation of extremely negative and positive ratings using latent semantic analytics and regression analysis* | Computers in Human Behavior | Raffaele Filieri
+- [118] 2019 | *What moderates the influence of extremely negative ratings? The role of review and reviewer characteristics* | International Journal of Hospitality Management | Raffaele Filieri
+- [126] 2018 | *When are extreme ratings more helpful? Empirical evidence on the moderating effects of review characteristics and product type* | Computers in Human Behavior | Raffaele Filieri
+
+## Full records
 
 ### [18] Anthropomorphic service robots in service failure: The roles of warmth, competence, and failure severity in shaping complaint intentions
 

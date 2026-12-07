@@ -2,7 +2,15 @@
 
 Television and cross-media advertising and viewing: ratings, commercial slots, multiscreen and sequential viewing.
 
-3 publications.
+3 publications, newest first.
+
+## All publications in this file set
+
+- [38] 2024 | *Understanding and forecasting consumer sequential multiscreen viewing behavior* | Electronic Commerce Research and Applications | Yang Shi
+- [102] 2021 | *Forecasting week-to-week television ratings using reduced-form and structural dynamic models* | International Journal of Forecasting | Yang Shi
+- [120] 2019 | *Modeling Advertisers' Willingness to Pay in TV Commercial Slot Auctions* | Journal of Interactive Marketing | Yang Shi
+
+## Full records
 
 ### [38] Understanding and forecasting consumer sequential multiscreen viewing behavior
 

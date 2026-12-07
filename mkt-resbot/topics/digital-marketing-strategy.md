@@ -2,7 +2,15 @@
 
 Firm-level digital marketing: capabilities such as growth hacking, research agendas and overviews of digital, social media and AI-driven marketing.
 
-3 publications.
+3 publications, newest first.
+
+## All publications in this file set
+
+- [19] 2026 | *A taxonomy of machine learning, AI, and generative AI in marketing: Recent applications and future directions* | Journal of Business Research | Koen De Bock, Raffaele Filieri
+- [30] 2025 | *Growth hacking capability: Conceptualization, survey instrument development, and empirical study of its impact on firm performance* | Journal of Business Research | Raffaele Filieri
+- [98] 2021 | *Setting the future of digital and social media marketing research: Perspectives and research propositions* | International Journal of Information Management | Raffaele Filieri
+
+## Full records
 
 ### [19] A taxonomy of machine learning, AI, and generative AI in marketing: Recent applications and future directions
 

@@ -2,7 +2,16 @@
 
 Luxury brands, luxury retail and luxury consumers, including luxury brands on social media and luxury sales staff.
 
-4 publications.
+4 publications, newest first.
+
+## All publications in this file set
+
+- [65] 2023 | *Social media content aesthetic quality and customer engagement: The mediating role of entertainment and impacts on brand love and loyalty* | Journal of Business Research | Raffaele Filieri
+- [111] 2020 | *Unpacking the relationship between social media marketing and brand equity: The mediating role of consumers’ benefits and experience* | Journal of Business Research | Raffaele Filieri
+- [116] 2020 | *Customers’ motivation to engage with luxury brands on social media* | Journal of Business Research | Raffaele Filieri
+- [119] 2019 | *The dark side of salesperson brand identification in the luxury sector: When brand orientation generates management issues and negative customer perception* | Journal of Business Research | Michaela Merk
+
+## Full records
 
 ### [65] Social media content aesthetic quality and customer engagement: The mediating role of entertainment and impacts on brand love and loyalty
 

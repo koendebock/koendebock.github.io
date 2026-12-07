@@ -2,7 +2,18 @@
 
 Construal level theory and temporal, spatial, social or hypothetical distance, including abstract versus concrete language and representations.
 
-6 publications.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [11] 2026 | *How to mitigate privacy cynicism? The role of dual-list design in activating users' privacy-protective behaviors* | International Journal of Information Management | Caroline Lancelot Miltgen
+- [27] 2025 | *It is very traditional, you must try it! The role of traditional breakfast in family-run hotels* | International Journal of Hospitality Management | Olga Untilov
+- [59] 2024 | *All words have consequences: Concrete versus abstract language in management response to hotel guest reviews* | Tourism Management | Raffaele Filieri
+- [67] 2023 | *Product information and green consumption: An integrated perspective of regulatory focus, self-construal, and temporal distance* | Information & Management | Raffaele Filieri
+- [80] 2023 | *A construal level theory approach to privacy protection: The conjoint impact of benefits and risks of information disclosure* | Journal of Business Research | Caroline Lancelot Miltgen
+- [81] 2023 | *A big data analysis of COVID-19 impacts on Airbnbs’ bookings behavior applying construal level and signaling theories* | International Journal of Hospitality Management | Raffaele Filieri
+
+## Full records
 
 ### [11] How to mitigate privacy cynicism? The role of dual-list design in activating users' privacy-protective behaviors
 

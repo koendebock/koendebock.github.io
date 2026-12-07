@@ -2,7 +2,21 @@
 
 Papers whose main contribution is methodological: experiments versus surveys, stated intentions, mixed methods, scale development, synthetic data and validation of models with real data.
 
-9 publications.
+9 publications, newest first.
+
+## All publications in this file set
+
+- [2] 2026 | *Validating tourism modeling with real data* | Annals of Tourism Research | Wassili Lasarov
+- [3] 2026 | *Valid uses of stated intentions in tourism research* | Annals of Tourism Research | Fidan Kurtaliqi
+- [13] 2026 | *Field experiments: Overcoming the limitations of survey experiments for actionable behavioural insights* | Annals of Tourism Research | Fidan Kurtaliqi
+- [20] 2026 | *A consumption dimension-based approach to product perceived newness: concept, measurement, and validation* | International Journal of Research in Marketing | Claire-Lise Ackermann
+- [37] 2024 | *Using advanced mixed methods approaches: Combining PLS-SEM and qualitative studies* | Journal of Business Research | Fidan Kurtaliqi, Caroline Lancelot Miltgen
+- [40] 2024 | *The use of synthetic data in tourism* | Annals of Tourism Research | Caroline Lancelot Miltgen
+- [61] 2024 | *AI-empowered scale development: Testing the potential of ChatGPT* | Technological Forecasting & Social Change | Wassili Lasarov
+- [90] 2022 | *At the intersection of tourism social entrepreneurship and empathy: Development and validation of an empathy scale* | Journal of Business Research | Mustafeed Zaman
+- [96] 2021 | *Still work and/or fun? Corroboration of the hedonic and utilitarian shopping value scale* | Journal of Business Research | Claire-Lise Ackermann
+
+## Full records
 
 ### [2] Validating tourism modeling with real data
 

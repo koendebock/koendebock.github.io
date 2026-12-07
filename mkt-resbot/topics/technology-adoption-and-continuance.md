@@ -2,7 +2,25 @@
 
 Why consumers or organisations adopt new technologies and keep using them: apps, digital wallets, cryptocurrency, voice assistants, blockchain, generative AI tools.
 
-13 publications.
+13 publications, newest first.
+
+## All publications in this file set
+
+- [1] 2026 | *With a little help from my artificial friend: Functional and parasocial value in ChatGPT use* | Technology in Society | Wassili Lasarov
+- [9] 2026 | *Invasive rapid innovation: An introduction and exploration of their acceptance* | Technology in Society | Wassili Lasarov
+- [31] 2025 | *Exploring the association between cultural values and the intention to use digital data wallets* | International Journal of Information Management Data Insights | Melanie Trabandt
+- [41] 2024 | *The role of embodiment, experience, and self-image expression in creating continuance intention in the metaverse* | Technological Forecasting & Social Change | Koen De Bock
+- [42] 2024 | *The power of electronic Word of Mouth in inducing adoption of emerging technologies* | Technology in Society | Raffaele Filieri
+- [48] 2024 | *Institutional forces, leapfrogging effects, and innovation status: Evidence from the adoption of a continuously evolving technology in small organizations* | Technological Forecasting & Social Change | Raffaele Filieri
+- [63] 2023 | *Toward an integration of blockchain technology in the food supply chain* | Journal of Business Research | Linda Lemarié
+- [74] 2023 | *Examining the role of consumer motivations to use voice assistants for fashion shopping: The mediating role of awe experience and eWOM* | Technological Forecasting & Social Change | Raffaele Filieri
+- [82] 2022 | *The psychological reassurance effect of mobile tracing apps in Covid-19 Era* | Computers in Human Behavior | Fidan Kurtaliqi, Mustafeed Zaman
+- [84] 2022 | *Is the shopper always the king/queen? Study of omnichannel retail technology use and shopping orientations* | Journal of Retailing and Consumer Services | Caroline Lancelot Miltgen
+- [100] 2021 | *Mobile apps for healthy living: Factors influencing continuance intention for health apps* | Technological Forecasting & Social Change | Raffaele Filieri
+- [106] 2021 | *Continuance intention of online technologies: A systematic literature review* | International Journal of Information Management | Raffaele Filieri
+- [138] 2016 | *Introducing new products that affect consumer privacy: A mediation model* | Journal of Business Research | Caroline Lancelot Miltgen
+
+## Full records
 
 ### [1] With a little help from my artificial friend: Functional and parasocial value in ChatGPT use
 

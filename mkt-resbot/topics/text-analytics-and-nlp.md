@@ -2,7 +2,19 @@
 
 Analysing text with computational methods: text mining, sentiment analysis, semantic analysis of reviews, language models used as analysis tools.
 
-7 publications.
+7 publications, newest first.
+
+## All publications in this file set
+
+- [5] 2026 | *Unpacking the effects of pro-environmental attitudes on green eWOM from a big data– and LLM-driven perspective: moderating roles of product characteristics* | Journal of Business Research | Raffaele Filieri
+- [15] 2026 | *Exploring Zero-Shot SLM ensembles as an alternative to LLMs for sentiment analysis* | Information Fusion | Koen De Bock
+- [39] 2024 | *Towards the development of an explainable e-commerce fake review index: An attribute analytics approach* | European Journal of Operational Research | Raffaele Filieri
+- [46] 2024 | *Key drivers and priorities of consumer decisions for refurbished electronics: A mix-method approach* | Heliyon | Raffaele Filieri
+- [78] 2023 | *Customer experience with standard and premium Peer-To-Peer offerings: A mixed-method combining text analytics and qualitative analysis* | Journal of Business Research | Raffaele Filieri
+- [94] 2021 | *The impact of service attributes and category on eWOM helpfulness: An investigation of extremely negative and positive ratings using latent semantic analytics and regression analysis* | Computers in Human Behavior | Raffaele Filieri
+- [114] 2020 | *Incorporating textual information in customer churn prediction models based on a convolutional neural network* | International Journal of Forecasting | Koen De Bock
+
+## Full records
 
 ### [5] Unpacking the effects of pro-environmental attitudes on green eWOM from a big data– and LLM-driven perspective: moderating roles of product characteristics
 

@@ -1,6 +1,12 @@
 # Jose Carlos Romero Moreno
 
-1 publications in the catalogue.
+1 publications, newest first.
+
+## All publications in this file set
+
+- [8] 2026 | *Strategic tensions in organizational GenAI adoption: A game theory modeling of internal resource competition, workforce dynamics, and value management* | Technological Forecasting & Social Change | Jose Carlos Romero Moreno
+
+## Full records
 
 ### [8] Strategic tensions in organizational GenAI adoption: A game theory modeling of internal resource competition, workforce dynamics, and value management
 

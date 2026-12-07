@@ -1,6 +1,16 @@
 # Linda Lemarié
 
-5 publications in the catalogue.
+5 publications, newest first.
+
+## All publications in this file set
+
+- [26] 2025 | *Not my responsibility: The framing of autonomous systems impacts sustainable choices* | Computers in Human Behavior | Linda Lemarié
+- [63] 2023 | *Toward an integration of blockchain technology in the food supply chain* | Journal of Business Research | Linda Lemarié
+- [71] 2023 | *How to enhance the sustainable disposal of harmful products* | Technological Forecasting & Social Change | Linda Lemarié
+- [91] 2021 | *The young and the reckless: Social and physical warning messages reduce dangerous driving behavior in a simulator* | Journal of Retailing and Consumer Services | Linda Lemarié
+- [110] 2020 | *When saving the planet is worth more than avoiding destruction: The importance of message framing when speaking to egoistic individuals* | Journal of Business Research | Linda Lemarié
+
+## Full records
 
 ### [26] Not my responsibility: The framing of autonomous systems impacts sustainable choices
 

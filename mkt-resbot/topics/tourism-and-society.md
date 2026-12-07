@@ -2,7 +2,18 @@
 
 Social, political and gender dimensions of tourism: overtourism and tourismphobia, sanctions, women's tourism work and entrepreneurship, social entrepreneurship.
 
-6 publications.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [4] 2026 | *Unpacking women's tourism work in a sanctioned destination* | Annals of Tourism Research | Mustafeed Zaman
+- [22] 2025 | *Tourism, consent, and resistance: A Gramscian lens* | Annals of Tourism Research | Mustafeed Zaman
+- [24] 2025 | *Surviving crisis: Building tourism entrepreneurial resilience as a woman in a sanctions-ravaged destination* | Tourism Management | Mustafeed Zaman
+- [90] 2022 | *At the intersection of tourism social entrepreneurship and empathy: Development and validation of an empathy scale* | Journal of Business Research | Mustafeed Zaman
+- [123] 2019 | *Destination branding and overtourism* | Journal of Hospitality and Tourism Management | Mustafeed Zaman
+- [125] 2019 | *Community based festivals as a tool to tackle tourismphobia and antitourism movements* | Journal of Hospitality and Tourism Management | Mustafeed Zaman
+
+## Full records
 
 ### [4] Unpacking women's tourism work in a sanctioned destination
 

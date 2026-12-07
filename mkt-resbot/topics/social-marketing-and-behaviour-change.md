@@ -2,7 +2,18 @@
 
 Interventions that change behaviour for individual or societal benefit: nudges, feedback, goal appeals and warnings for safety, health or the environment.
 
-6 publications.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [7] 2026 | *The self-control conflict for sustainability: why uncertainty diminishes pro-environmental behavior and how to restore it* | Journal of Business Research | Sai Prashanth Ramachandran
+- [12] 2026 | *Fostering consumers’ climate (change) engagement* | Journal of Business Research | Raffaele Filieri
+- [56] 2024 | *Carbon footprint tracking apps: The spillover effects of feedback and goal-activating appeals* | Ecological Economics | Wassili Lasarov
+- [57] 2024 | *Carbon footprint tracking apps. Does feedback help reduce carbon emissions?* | Journal of Cleaner Production | Wassili Lasarov, Melanie Trabandt
+- [71] 2023 | *How to enhance the sustainable disposal of harmful products* | Technological Forecasting & Social Change | Linda Lemarié
+- [91] 2021 | *The young and the reckless: Social and physical warning messages reduce dangerous driving behavior in a simulator* | Journal of Retailing and Consumer Services | Linda Lemarié
+
+## Full records
 
 ### [7] The self-control conflict for sustainability: why uncertainty diminishes pro-environmental behavior and how to restore it
 

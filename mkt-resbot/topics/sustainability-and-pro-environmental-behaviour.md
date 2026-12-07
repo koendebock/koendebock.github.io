@@ -2,7 +2,29 @@
 
 Environmentally responsible behaviour by consumers, guests and firms: green purchasing, carbon footprints, disposal and recycling, packaging-free and refurbished products, climate engagement and green eWOM.
 
-17 publications.
+17 publications, newest first.
+
+## All publications in this file set
+
+- [5] 2026 | *Unpacking the effects of pro-environmental attitudes on green eWOM from a big data– and LLM-driven perspective: moderating roles of product characteristics* | Journal of Business Research | Raffaele Filieri
+- [7] 2026 | *The self-control conflict for sustainability: why uncertainty diminishes pro-environmental behavior and how to restore it* | Journal of Business Research | Sai Prashanth Ramachandran
+- [12] 2026 | *Fostering consumers’ climate (change) engagement* | Journal of Business Research | Raffaele Filieri
+- [23] 2025 | *The Gen Z attitude-behavior gap in sustainability-framed eWOM: A generational cohort theory perspective* | International Journal of Hospitality Management | Raffaele Filieri
+- [25] 2025 | *Overcoming reactance to climate change: The business-ecology nexus* | Journal of Business Research | Florence Charton-Vachet
+- [26] 2025 | *Not my responsibility: The framing of autonomous systems impacts sustainable choices* | Computers in Human Behavior | Linda Lemarié
+- [43] 2024 | *Package-free products: How to improve pro-environmental buying behaviors among consumers* | Technological Forecasting & Social Change | Cindy Lombart
+- [46] 2024 | *Key drivers and priorities of consumer decisions for refurbished electronics: A mix-method approach* | Heliyon | Raffaele Filieri
+- [47] 2024 | *It’s a pleasure to stay sustainably: Leveraging hedonic appeals in tourism and hospitality* | Tourism Management | Melanie Trabandt, Wassili Lasarov
+- [56] 2024 | *Carbon footprint tracking apps: The spillover effects of feedback and goal-activating appeals* | Ecological Economics | Wassili Lasarov
+- [57] 2024 | *Carbon footprint tracking apps. Does feedback help reduce carbon emissions?* | Journal of Cleaner Production | Wassili Lasarov, Melanie Trabandt
+- [67] 2023 | *Product information and green consumption: An integrated perspective of regulatory focus, self-construal, and temporal distance* | Information & Management | Raffaele Filieri
+- [71] 2023 | *How to enhance the sustainable disposal of harmful products* | Technological Forecasting & Social Change | Linda Lemarié
+- [72] 2023 | *Hotels’ environmentally-framed eWOM. The moderating role of environmental culture* | Tourism Management | Raffaele Filieri
+- [88] 2022 | *Clean labeling: Is it about the presence of benefits or the absence of detriments? Consumer response to personal care claims* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [99] 2021 | *Packaging-free products: A lever of proximity and loyalty between consumers and grocery stores* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [110] 2020 | *When saving the planet is worth more than avoiding destruction: The importance of message framing when speaking to egoistic individuals* | Journal of Business Research | Linda Lemarié
+
+## Full records
 
 ### [5] Unpacking the effects of pro-environmental attitudes on green eWOM from a big data– and LLM-driven perspective: moderating roles of product characteristics
 

@@ -1,6 +1,12 @@
 # Changxu (Victor) Li
 
-1 publications in the catalogue.
+1 publications, newest first.
+
+## All publications in this file set
+
+- [64] 2023 | *The more extroverted the better? Unraveling the complex relationship between service robots' personality and the service robot experience* | Psychology & Marketing | Changxu (Victor) Li
+
+## Full records
 
 ### [64] The more extroverted the better? Unraveling the complex relationship between service robots' personality and the service robot experience
 

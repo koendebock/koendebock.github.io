@@ -2,7 +2,30 @@
 
 Building and evaluating predictive, forecasting or prescriptive models for business decisions: ensembles, cost- and profit-sensitive learning, business failure prediction, demand and ratings forecasting, efficiency analysis.
 
-18 publications.
+18 publications, newest first.
+
+## All publications in this file set
+
+- [10] 2026 | *Integrating e-commerce and social media metrics in prescriptive multichannel retail store efficiency analysis: A case study in do-it-yourself retailing* | Information & Management | Koen De Bock
+- [19] 2026 | *A taxonomy of machine learning, AI, and generative AI in marketing: Recent applications and future directions* | Journal of Business Research | Koen De Bock, Raffaele Filieri
+- [34] 2025 | *Adaptively aggregated forecast for exponential family panel model* | International Journal of Forecasting | Yang Shi
+- [38] 2024 | *Understanding and forecasting consumer sequential multiscreen viewing behavior* | Electronic Commerce Research and Applications | Yang Shi
+- [49] 2024 | *Hybrid black-box classification for customer churn prediction with segmented interpretability analysis* | Decision Support Systems | Koen De Bock
+- [52] 2024 | *Extreme gradient boosting trees with efficient Bayesian optimization for profit-driven customer churn prediction* | Technological Forecasting & Social Change | Koen De Bock
+- [53] 2024 | *Explainable profit-driven hotel booking cancellation prediction based on heterogeneous stacking-based ensemble classification* | European Journal of Operational Research | Koen De Bock
+- [54] 2024 | *Explainable Analytics for Operational Research* | European Journal of Operational Research | Koen De Bock
+- [55] 2024 | *Explainable AI for Operational Research: A defining framework, methods, applications, and a research agenda* | European Journal of Operational Research | Koen De Bock
+- [95] 2021 | *Targeting customers for profit: An ensemble learning framework to support marketing decision-making* | Information Sciences | Koen De Bock
+- [97] 2021 | *Spline-rule ensemble classifiers with structured sparsity regularization for interpretable customer churn modeling* | Decision Support Systems | Koen De Bock
+- [102] 2021 | *Forecasting week-to-week television ratings using reduced-form and structural dynamic models* | International Journal of Forecasting | Yang Shi
+- [113] 2020 | *Leveraging fine-grained transaction data for customer life event predictions* | Decision Support Systems | Koen De Bock
+- [114] 2020 | *Incorporating textual information in customer churn prediction models based on a convolutional neural network* | International Journal of Forecasting | Koen De Bock
+- [117] 2020 | *Cost-sensitive business failure prediction when misclassification costs are uncertain: A heterogeneous ensemble selection approach* | European Journal of Operational Research | Koen De Bock
+- [132] 2018 | *A new hybrid classification algorithm for customer churn prediction based on logistic regression and decision trees* | European Journal of Operational Research | Koen De Bock
+- [133] 2018 | *A framework for configuring collaborative filtering-based recommendations derived from purchase data* | European Journal of Operational Research | Koen De Bock
+- [135] 2017 | *The best of two worlds: Balancing model strength and comprehensibility in business failure prediction using spline-rule ensembles* | Expert Systems With Applications | Koen De Bock
+
+## Full records
 
 ### [10] Integrating e-commerce and social media metrics in prescriptive multichannel retail store efficiency analysis: A case study in do-it-yourself retailing
 

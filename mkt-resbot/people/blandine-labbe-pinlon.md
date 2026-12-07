@@ -1,6 +1,16 @@
 # Blandine Labbé-Pinlon
 
-5 publications in the catalogue.
+5 publications, newest first.
+
+## All publications in this file set
+
+- [105] 2021 | *Depicting eaters and non-eaters of abnormal fruits and vegetables: Reflections of self-identity and food culture* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [115] 2020 | *Effects of physical, non-immersive virtual, and immersive virtual store environments on consumers’ perceptions and purchase behavior* | Computers in Human Behavior | Cindy Lombart, Blandine Labbé-Pinlon
+- [124] 2019 | *Consumer perceptions and purchase behavior toward imperfect fruits and vegetables in an immersive virtual reality grocery store* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [129] 2018 | *Regional product assortment and merchandising in grocery stores: Strategies and target customer segments* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [140] 2015 | *Price image consequences* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+
+## Full records
 
 ### [105] Depicting eaters and non-eaters of abnormal fruits and vegetables: Reflections of self-identity and food culture
 

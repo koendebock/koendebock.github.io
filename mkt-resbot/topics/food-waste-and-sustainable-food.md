@@ -2,7 +2,17 @@
 
 Food waste and imperfect produce, food-waste apps, local and traceable food supply chains.
 
-5 publications.
+5 publications, newest first.
+
+## All publications in this file set
+
+- [63] 2023 | *Toward an integration of blockchain technology in the food supply chain* | Journal of Business Research | Linda Lemarié
+- [101] 2021 | *How a mobile app can become a catalyst for sustainable social business: The case of Too Good To Go* | Technological Forecasting & Social Change | Mustafeed Zaman
+- [105] 2021 | *Depicting eaters and non-eaters of abnormal fruits and vegetables: Reflections of self-identity and food culture* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [124] 2019 | *Consumer perceptions and purchase behavior toward imperfect fruits and vegetables in an immersive virtual reality grocery store* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [128] 2018 | *Retailers’ communication on ugly fruits and vegetables: What are consumers’ perceptions?* | Journal of Retailing and Consumer Services | Cindy Lombart
+
+## Full records
 
 ### [63] Toward an integration of blockchain technology in the food supply chain
 

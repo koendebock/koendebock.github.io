@@ -2,7 +2,23 @@
 
 Physical and grocery retail: retailer image and personality, assortment, merchandising, store environment, private brands and store performance.
 
-11 publications.
+11 publications, newest first.
+
+## All publications in this file set
+
+- [10] 2026 | *Integrating e-commerce and social media metrics in prescriptive multichannel retail store efficiency analysis: A case study in do-it-yourself retailing* | Information & Management | Koen De Bock
+- [84] 2022 | *Is the shopper always the king/queen? Study of omnichannel retail technology use and shopping orientations* | Journal of Retailing and Consumer Services | Caroline Lancelot Miltgen
+- [99] 2021 | *Packaging-free products: A lever of proximity and loyalty between consumers and grocery stores* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [115] 2020 | *Effects of physical, non-immersive virtual, and immersive virtual store environments on consumers’ perceptions and purchase behavior* | Computers in Human Behavior | Cindy Lombart, Blandine Labbé-Pinlon
+- [124] 2019 | *Consumer perceptions and purchase behavior toward imperfect fruits and vegetables in an immersive virtual reality grocery store* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [128] 2018 | *Retailers’ communication on ugly fruits and vegetables: What are consumers’ perceptions?* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [129] 2018 | *Regional product assortment and merchandising in grocery stores: Strategies and target customer segments* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [136] 2017 | *Influences of the perceived value on actual repurchasing behavior: Empirical exploration in a retailing context* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [139] 2015 | *Sources of retailer personality: Private brand perceptions* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [140] 2015 | *Price image consequences* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [142] 2014 | *A study of the impact of Corporate Social Responsibility and price image on retailer personality and consumers' reactions (satisfaction, trust and loyalty to the retailer)* | Journal of Retailing and Consumer Services | Cindy Lombart
+
+## Full records
 
 ### [10] Integrating e-commerce and social media metrics in prescriptive multichannel retail store efficiency analysis: A case study in do-it-yourself retailing
 

@@ -1,6 +1,25 @@
 # Cindy Lombart
 
-14 publications in the catalogue.
+14 publications, newest first.
+
+## All publications in this file set
+
+- [43] 2024 | *Package-free products: How to improve pro-environmental buying behaviors among consumers* | Technological Forecasting & Social Change | Cindy Lombart
+- [88] 2022 | *Clean labeling: Is it about the presence of benefits or the absence of detriments? Consumer response to personal care claims* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [99] 2021 | *Packaging-free products: A lever of proximity and loyalty between consumers and grocery stores* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [104] 2021 | *Do myriad e-channels always create value for customers? A dynamic analysis of the perceived value of a digital information product during the usage phase* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [105] 2021 | *Depicting eaters and non-eaters of abnormal fruits and vegetables: Reflections of self-identity and food culture* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [115] 2020 | *Effects of physical, non-immersive virtual, and immersive virtual store environments on consumers’ perceptions and purchase behavior* | Computers in Human Behavior | Cindy Lombart, Blandine Labbé-Pinlon
+- [124] 2019 | *Consumer perceptions and purchase behavior toward imperfect fruits and vegetables in an immersive virtual reality grocery store* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [128] 2018 | *Retailers’ communication on ugly fruits and vegetables: What are consumers’ perceptions?* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [129] 2018 | *Regional product assortment and merchandising in grocery stores: Strategies and target customer segments* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [130] 2018 | *Impact of the link between individuals and their region on the customer-regional brand relationship* | Journal of Retailing and Consumer Services | Florence Charton-Vachet, Cindy Lombart
+- [136] 2017 | *Influences of the perceived value on actual repurchasing behavior: Empirical exploration in a retailing context* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [139] 2015 | *Sources of retailer personality: Private brand perceptions* | Journal of Retailing and Consumer Services | Cindy Lombart
+- [140] 2015 | *Price image consequences* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+- [142] 2014 | *A study of the impact of Corporate Social Responsibility and price image on retailer personality and consumers' reactions (satisfaction, trust and loyalty to the retailer)* | Journal of Retailing and Consumer Services | Cindy Lombart
+
+## Full records
 
 ### [43] Package-free products: How to improve pro-environmental buying behaviors among consumers
 

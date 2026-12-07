@@ -1,6 +1,17 @@
 # Fidan Kurtaliqi
 
-6 publications in the catalogue.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [3] 2026 | *Valid uses of stated intentions in tourism research* | Annals of Tourism Research | Fidan Kurtaliqi
+- [6] 2026 | *The virtue-value spectrum: Managing ethical and pragmatic tensions in virtual reality retail for consumer wellbeing* | Journal of Business Research | Fidan Kurtaliqi
+- [13] 2026 | *Field experiments: Overcoming the limitations of survey experiments for actionable behavioural insights* | Annals of Tourism Research | Fidan Kurtaliqi
+- [37] 2024 | *Using advanced mixed methods approaches: Combining PLS-SEM and qualitative studies* | Journal of Business Research | Fidan Kurtaliqi, Caroline Lancelot Miltgen
+- [60] 2024 | *Addressing challenges of digital transformation with modified blockchain* | Technological Forecasting & Social Change | Fidan Kurtaliqi
+- [82] 2022 | *The psychological reassurance effect of mobile tracing apps in Covid-19 Era* | Computers in Human Behavior | Fidan Kurtaliqi, Mustafeed Zaman
+
+## Full records
 
 ### [3] Valid uses of stated intentions in tourism research
 

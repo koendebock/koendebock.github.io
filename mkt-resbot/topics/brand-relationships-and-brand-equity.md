@@ -2,7 +2,21 @@
 
 How consumers relate to brands: brand love, hate, betrayal, attachment, identification, brand equity, private and regional brands, and destination brand love.
 
-9 publications.
+9 publications, newest first.
+
+## All publications in this file set
+
+- [32] 2025 | *Brand affiliations toward business relationships, communication, and performance in B2B food SCM settings: Conceptualization and validation* | Industrial Marketing Management | Mustafeed Zaman
+- [58] 2024 | *An empirical examination of brand hate influence on negative consumer behaviors through NeWOM intensity. Does consumer personality matter?* | Journal of Business Research | Raffaele Filieri
+- [65] 2023 | *Social media content aesthetic quality and customer engagement: The mediating role of entertainment and impacts on brand love and loyalty* | Journal of Business Research | Raffaele Filieri
+- [89] 2022 | *Brand betrayal, post-purchase regret, and consumer responses to hedonic versus utilitarian products: The moderating role of betrayal discovery mode* | Journal of Business Research | Raffaele Filieri
+- [108] 2021 | *#ILoveLondon: An exploration of the declaration of love towards a destination on Instagram* | Tourism Management | Raffaele Filieri
+- [111] 2020 | *Unpacking the relationship between social media marketing and brand equity: The mediating role of consumers’ benefits and experience* | Journal of Business Research | Raffaele Filieri
+- [119] 2019 | *The dark side of salesperson brand identification in the luxury sector: When brand orientation generates management issues and negative customer perception* | Journal of Business Research | Michaela Merk
+- [130] 2018 | *Impact of the link between individuals and their region on the customer-regional brand relationship* | Journal of Retailing and Consumer Services | Florence Charton-Vachet, Cindy Lombart
+- [139] 2015 | *Sources of retailer personality: Private brand perceptions* | Journal of Retailing and Consumer Services | Cindy Lombart
+
+## Full records
 
 ### [32] Brand affiliations toward business relationships, communication, and performance in B2B food SCM settings: Conceptualization and validation
 

@@ -2,7 +2,16 @@
 
 Communication by brands, destinations or organisations during crises (COVID-19, product harm), and brand misinformation and its correction.
 
-4 publications.
+4 publications, newest first.
+
+## All publications in this file set
+
+- [14] 2026 | *Familiarity backfire effects? Disentangling the competing effects of repetition and fact-checking corrections of brand misinformation* | International Journal of Research in Marketing | Wassili Lasarov
+- [68] 2023 | *Pictures of a crisis. Destination marketing organizations’ Instagram communication before and during a global health crisis* | Journal of Business Research | Raffaele Filieri
+- [86] 2022 | *Eliciting positive emotion through strategic responses to COVID-19 crisis: Evidence from the tourism sector* | Tourism Management | Raffaele Filieri
+- [112] 2020 | *Managing the product-harm crisis in the digital era: The role of consumer online brand community engagement* | Journal of Business Research | Raffaele Filieri
+
+## Full records
 
 ### [14] Familiarity backfire effects? Disentangling the competing effects of repetition and fact-checking corrections of brand misinformation
 

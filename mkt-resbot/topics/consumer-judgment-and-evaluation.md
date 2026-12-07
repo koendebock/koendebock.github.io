@@ -2,7 +2,20 @@
 
 How consumers perceive and evaluate products, brands and consumption experiences: perceived newness, anticipation and delayed consumption, implicit brand meaning, hedonic and utilitarian value. Prefer a more specific theme (pricing, persuasion, brand relationships) when one fits.
 
-8 publications.
+8 publications, newest first.
+
+## All publications in this file set
+
+- [20] 2026 | *A consumption dimension-based approach to product perceived newness: concept, measurement, and validation* | International Journal of Research in Marketing | Claire-Lise Ackermann
+- [21] 2025 | *When waiting makes sense: How consumer anticipation affects later evaluations* | International Journal of Research in Marketing | Claire-Lise Ackermann
+- [89] 2022 | *Brand betrayal, post-purchase regret, and consumer responses to hedonic versus utilitarian products: The moderating role of betrayal discovery mode* | Journal of Business Research | Raffaele Filieri
+- [93] 2021 | *The role of legitimacy and reputation judgments in users’ selection of service providers on sharing economy platforms* | Information & Management | Claire-Lise Ackermann
+- [96] 2021 | *Still work and/or fun? Corroboration of the hedonic and utilitarian shopping value scale* | Journal of Business Research | Claire-Lise Ackermann
+- [107] 2021 | *Consumer response to service brand physical elements: Using a semantic priming task to explore implicit understanding of service brand meaning* | Journal of Retailing and Consumer Services | Claire-Lise Ackermann
+- [115] 2020 | *Effects of physical, non-immersive virtual, and immersive virtual store environments on consumers’ perceptions and purchase behavior* | Computers in Human Behavior | Cindy Lombart, Blandine Labbé-Pinlon
+- [124] 2019 | *Consumer perceptions and purchase behavior toward imperfect fruits and vegetables in an immersive virtual reality grocery store* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+
+## Full records
 
 ### [20] A consumption dimension-based approach to product perceived newness: concept, measurement, and validation
 

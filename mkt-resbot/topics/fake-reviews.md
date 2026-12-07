@@ -2,7 +2,15 @@
 
 Deceptive or fraudulent online reviews: motives for writing them, cross-cultural differences, and methods to detect them or assess the risk they pose.
 
-3 publications.
+3 publications, newest first.
+
+## All publications in this file set
+
+- [39] 2024 | *Towards the development of an explainable e-commerce fake review index: An attribute analytics approach* | European Journal of Operational Research | Raffaele Filieri
+- [51] 2024 | *Hospitality customer intentions to write fake online reviews: A cross-cultural approach* | International Journal of Hospitality Management | Mustafeed Zaman
+- [70] 2023 | *Motives for posting fake reviews: Evidence from a cross-cultural comparison* | Journal of Business Research | Mustafeed Zaman
+
+## Full records
 
 ### [39] Towards the development of an explainable e-commerce fake review index: An attribute analytics approach
 

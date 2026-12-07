@@ -2,7 +2,16 @@
 
 How organisations transform with digital technology: agile leadership, generative AI adoption inside firms, blockchain redesign, institutional pressures.
 
-4 publications.
+4 publications, newest first.
+
+## All publications in this file set
+
+- [8] 2026 | *Strategic tensions in organizational GenAI adoption: A game theory modeling of internal resource competition, workforce dynamics, and value management* | Technological Forecasting & Social Change | Jose Carlos Romero Moreno
+- [45] 2024 | *Leaders, let’s get agile! Observing agile leadership in successful digital transformation projects* | Business Horizons | Raffaele Filieri
+- [48] 2024 | *Institutional forces, leapfrogging effects, and innovation status: Evidence from the adoption of a continuously evolving technology in small organizations* | Technological Forecasting & Social Change | Raffaele Filieri
+- [60] 2024 | *Addressing challenges of digital transformation with modified blockchain* | Technological Forecasting & Social Change | Fidan Kurtaliqi
+
+## Full records
 
 ### [8] Strategic tensions in organizational GenAI adoption: A game theory modeling of internal resource competition, workforce dynamics, and value management
 

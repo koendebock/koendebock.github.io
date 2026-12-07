@@ -2,7 +2,26 @@
 
 Consumer-generated reviews, ratings and electronic word of mouth: what makes them helpful or credible, why people write them, and how they affect choices and ratings. Fake reviews have their own theme; firm replies to reviews belong to complaint handling.
 
-14 publications.
+14 publications, newest first.
+
+## All publications in this file set
+
+- [5] 2026 | *Unpacking the effects of pro-environmental attitudes on green eWOM from a big data– and LLM-driven perspective: moderating roles of product characteristics* | Journal of Business Research | Raffaele Filieri
+- [17] 2026 | *Biased or credible? Investigating perceived persuasiveness of AI-generated review summaries in online travel platforms* | Tourism Management | Raffaele Filieri
+- [23] 2025 | *The Gen Z attitude-behavior gap in sustainability-framed eWOM: A generational cohort theory perspective* | International Journal of Hospitality Management | Raffaele Filieri
+- [42] 2024 | *The power of electronic Word of Mouth in inducing adoption of emerging technologies* | Technology in Society | Raffaele Filieri
+- [59] 2024 | *All words have consequences: Concrete versus abstract language in management response to hotel guest reviews* | Tourism Management | Raffaele Filieri
+- [72] 2023 | *Hotels’ environmentally-framed eWOM. The moderating role of environmental culture* | Tourism Management | Raffaele Filieri
+- [76] 2023 | *Electronic word-of-mouth from video bloggers: The role of content quality and source homophily across hedonic and utilitarian products* | Journal of Business Research | Raffaele Filieri
+- [77] 2023 | *Customer satisfaction and loyalty with online consumer reviews: Factors affecting revisit intentions* | International Journal of Hospitality Management | Raffaele Filieri
+- [92] 2021 | *The role of visual cues in eWOM on consumers’ behavioral intention and decisions* | Journal of Business Research | Raffaele Filieri
+- [94] 2021 | *The impact of service attributes and category on eWOM helpfulness: An investigation of extremely negative and positive ratings using latent semantic analytics and regression analysis* | Computers in Human Behavior | Raffaele Filieri
+- [118] 2019 | *What moderates the influence of extremely negative ratings? The role of review and reviewer characteristics* | International Journal of Hospitality Management | Raffaele Filieri
+- [126] 2018 | *When are extreme ratings more helpful? Empirical evidence on the moderating effects of review characteristics and product type* | Computers in Human Behavior | Raffaele Filieri
+- [127] 2018 | *What makes information in online consumer reviews diagnostic over time? The role of review relevancy, factuality, currency, source credibility and ranking score* | Computers in Human Behavior | Raffaele Filieri
+- [131] 2018 | *Consumer perceptions of information helpfulness and determinants of purchase intention in online consumer reviews of services* | Information & Management | Raffaele Filieri
+
+## Full records
 
 ### [5] Unpacking the effects of pro-environmental attitudes on green eWOM from a big data– and LLM-driven perspective: moderating roles of product characteristics
 

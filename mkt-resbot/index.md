@@ -7,7 +7,7 @@ If a publication is not listed here, it is not in the catalogue.
 
 ## Department colleagues in the catalogue
 
-- **Raffaele Filieri** (48) -> https://koendebock.github.io/mkt-resbot/people/raffaele-filieri.md
+- **Raffaele Filieri** (48, 3 parts) -> https://koendebock.github.io/mkt-resbot/people/raffaele-filieri.md
 - **Koen De Bock** (17) -> https://koendebock.github.io/mkt-resbot/people/koen-de-bock.md
 - **Cindy Lombart** (14) -> https://koendebock.github.io/mkt-resbot/people/cindy-lombart.md
 - **Mustafeed Zaman** (12) -> https://koendebock.github.io/mkt-resbot/people/mustafeed-zaman.md
@@ -46,6 +46,7 @@ co-authors; papers with no department author are marked ADJUNCT ONLY.
 
 Controlled vocabulary. Map the question onto these themes before fetching.
 Format: T<number> **theme** (papers) -> url. Definition.
+Long files are split into parts; the first part lists every paper and links the rest.
 
 - T1 **business analytics and machine learning** (18) -> https://koendebock.github.io/mkt-resbot/topics/business-analytics-and-machine-learning.md. Building and evaluating predictive, forecasting or prescriptive models for business decisions: ensembles, cost- and profit-sensitive learning, business failure prediction, demand and ratings forecasting, efficiency analysis.
 - T2 **sustainability and pro-environmental behaviour** (17) -> https://koendebock.github.io/mkt-resbot/topics/sustainability-and-pro-environmental-behaviour.md. Environmentally responsible behaviour by consumers, guests and firms: green purchasing, carbon footprints, disposal and recycling, packaging-free and refurbished products, climate engagement and green eWOM.

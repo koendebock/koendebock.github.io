@@ -2,7 +2,18 @@
 
 Cross-cultural differences, cultural values, generational cohorts, consumer animosity and country-of-origin effects. Only when culture, country or generation is a variable the paper studies, not merely where the data were collected.
 
-6 publications.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [23] 2025 | *The Gen Z attitude-behavior gap in sustainability-framed eWOM: A generational cohort theory perspective* | International Journal of Hospitality Management | Raffaele Filieri
+- [28] 2025 | *Impact of virtual presence of others on social media service recovery evaluations: A cross-cultural perspective* | Journal of Business Research | Raffaele Filieri
+- [31] 2025 | *Exploring the association between cultural values and the intention to use digital data wallets* | International Journal of Information Management Data Insights | Melanie Trabandt
+- [50] 2024 | *How consumer animosity drives anti-consumption: A multi-country examination of social animosity* | Journal of Retailing and Consumer Services | Wassili Lasarov
+- [51] 2024 | *Hospitality customer intentions to write fake online reviews: A cross-cultural approach* | International Journal of Hospitality Management | Mustafeed Zaman
+- [70] 2023 | *Motives for posting fake reviews: Evidence from a cross-cultural comparison* | Journal of Business Research | Mustafeed Zaman
+
+## Full records
 
 ### [23] The Gen Z attitude-behavior gap in sustainability-framed eWOM: A generational cohort theory perspective
 

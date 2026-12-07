@@ -2,7 +2,17 @@
 
 Airbnb and other peer-to-peer platforms for accommodation or lending: hosts, guests, signals, cancellations and platform initiatives.
 
-5 publications.
+5 publications, newest first.
+
+## All publications in this file set
+
+- [62] 2023 | *Understanding how virtuous lenders encourage support for peer-to-peer platforms’ prosocial initiatives* | Journal of Business Research | Raffaele Filieri
+- [69] 2023 | *Negative signals on Peer-to-Peer platforms: The impact of cancellations on host performance across different property types* | International Journal of Hospitality Management | Raffaele Filieri
+- [78] 2023 | *Customer experience with standard and premium Peer-To-Peer offerings: A mixed-method combining text analytics and qualitative analysis* | Journal of Business Research | Raffaele Filieri
+- [81] 2023 | *A big data analysis of COVID-19 impacts on Airbnbs’ bookings behavior applying construal level and signaling theories* | International Journal of Hospitality Management | Raffaele Filieri
+- [93] 2021 | *The role of legitimacy and reputation judgments in users’ selection of service providers on sharing economy platforms* | Information & Management | Claire-Lise Ackermann
+
+## Full records
 
 ### [62] Understanding how virtuous lenders encourage support for peer-to-peer platforms’ prosocial initiatives
 

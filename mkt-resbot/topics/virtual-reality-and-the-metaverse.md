@@ -2,7 +2,18 @@
 
 Immersive virtual stores, gamified VR, the metaverse, avatars and embodiment.
 
-6 publications.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [6] 2026 | *The virtue-value spectrum: Managing ethical and pragmatic tensions in virtual reality retail for consumer wellbeing* | Journal of Business Research | Fidan Kurtaliqi
+- [16] 2026 | *Engaging minds, driving action: How gamified virtual reality interactions boost consumer preferences for experiential products* | Decision Support Systems | Raffaele Filieri
+- [36] 2024 | *Virtual influencers and data privacy: Introducing the multi-privacy paradox* | Journal of Business Research | Matthieu Mifsud
+- [41] 2024 | *The role of embodiment, experience, and self-image expression in creating continuance intention in the metaverse* | Technological Forecasting & Social Change | Koen De Bock
+- [115] 2020 | *Effects of physical, non-immersive virtual, and immersive virtual store environments on consumers’ perceptions and purchase behavior* | Computers in Human Behavior | Cindy Lombart, Blandine Labbé-Pinlon
+- [124] 2019 | *Consumer perceptions and purchase behavior toward imperfect fruits and vegetables in an immersive virtual reality grocery store* | Journal of Retailing and Consumer Services | Cindy Lombart, Blandine Labbé-Pinlon
+
+## Full records
 
 ### [6] The virtue-value spectrum: Managing ethical and pragmatic tensions in virtual reality retail for consumer wellbeing
 

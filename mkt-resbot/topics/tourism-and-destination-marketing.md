@@ -2,7 +2,23 @@
 
 Destination branding and marketing, DMOs, tourist decision making and travel intentions, tourism promotion and tourism modelling.
 
-11 publications.
+11 publications, newest first.
+
+## All publications in this file set
+
+- [2] 2026 | *Validating tourism modeling with real data* | Annals of Tourism Research | Wassili Lasarov
+- [3] 2026 | *Valid uses of stated intentions in tourism research* | Annals of Tourism Research | Fidan Kurtaliqi
+- [13] 2026 | *Field experiments: Overcoming the limitations of survey experiments for actionable behavioural insights* | Annals of Tourism Research | Fidan Kurtaliqi
+- [17] 2026 | *Biased or credible? Investigating perceived persuasiveness of AI-generated review summaries in online travel platforms* | Tourism Management | Raffaele Filieri
+- [29] 2025 | *How practitioners can leverage GenAI to bridge the research-practice gap* | Tourism Management | Wassili Lasarov, Melanie Trabandt
+- [66] 2023 | *Short video marketing and travel intentions: The interplay between visual perspective, visual content, and narration appeal* | Tourism Management | Raffaele Filieri
+- [68] 2023 | *Pictures of a crisis. Destination marketing organizations’ Instagram communication before and during a global health crisis* | Journal of Business Research | Raffaele Filieri
+- [86] 2022 | *Eliciting positive emotion through strategic responses to COVID-19 crisis: Evidence from the tourism sector* | Tourism Management | Raffaele Filieri
+- [92] 2021 | *The role of visual cues in eWOM on consumers’ behavioral intention and decisions* | Journal of Business Research | Raffaele Filieri
+- [108] 2021 | *#ILoveLondon: An exploration of the declaration of love towards a destination on Instagram* | Tourism Management | Raffaele Filieri
+- [123] 2019 | *Destination branding and overtourism* | Journal of Hospitality and Tourism Management | Mustafeed Zaman
+
+## Full records
 
 ### [2] Validating tourism modeling with real data
 

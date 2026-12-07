@@ -2,7 +2,18 @@
 
 Customer and stakeholder engagement (cognitive, emotional, behavioural), online brand communities and value co-creation in service ecosystems.
 
-6 publications.
+6 publications, newest first.
+
+## All publications in this file set
+
+- [12] 2026 | *Fostering consumers’ climate (change) engagement* | Journal of Business Research | Raffaele Filieri
+- [65] 2023 | *Social media content aesthetic quality and customer engagement: The mediating role of entertainment and impacts on brand love and loyalty* | Journal of Business Research | Raffaele Filieri
+- [75] 2023 | *Engagement and value cocreation within a multi-stakeholder service ecosystem* | Journal of Business Research | Matthieu Mifsud
+- [83] 2022 | *Social media interactions, purchase intention, and behavioural engagement: The mediating role of source and content factors* | Journal of Business Research | Raffaele Filieri
+- [112] 2020 | *Managing the product-harm crisis in the digital era: The role of consumer online brand community engagement* | Journal of Business Research | Raffaele Filieri
+- [116] 2020 | *Customers’ motivation to engage with luxury brands on social media* | Journal of Business Research | Raffaele Filieri
+
+## Full records
 
 ### [12] Fostering consumers’ climate (change) engagement
 

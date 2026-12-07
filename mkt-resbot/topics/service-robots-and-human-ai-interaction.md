@@ -2,7 +2,17 @@
 
 Consumers interacting with service robots, voice assistants and AI agents: anthropomorphism, robot personality, warmth and competence, parasocial value and AI power.
 
-5 publications.
+5 publications, newest first.
+
+## All publications in this file set
+
+- [1] 2026 | *With a little help from my artificial friend: Functional and parasocial value in ChatGPT use* | Technology in Society | Wassili Lasarov
+- [18] 2026 | *Anthropomorphic service robots in service failure: The roles of warmth, competence, and failure severity in shaping complaint intentions* | International Journal of Hospitality Management | Raffaele Filieri
+- [35] 2024 | *When powerful artificial intelligence backfires* | International Journal of Hospitality Management | Caroline Lancelot Miltgen
+- [64] 2023 | *The more extroverted the better? Unraveling the complex relationship between service robots' personality and the service robot experience* | Psychology & Marketing | Changxu (Victor) Li
+- [74] 2023 | *Examining the role of consumer motivations to use voice assistants for fashion shopping: The mediating role of awe experience and eWOM* | Technological Forecasting & Social Change | Raffaele Filieri
+
+## Full records
 
 ### [1] With a little help from my artificial friend: Functional and parasocial value in ChatGPT use
 

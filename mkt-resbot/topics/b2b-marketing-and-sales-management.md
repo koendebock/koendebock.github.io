@@ -2,7 +2,15 @@
 
 Business-to-business relationships and supply chains, salesforce management, sales incentives and salesperson behaviour.
 
-3 publications.
+3 publications, newest first.
+
+## All publications in this file set
+
+- [32] 2025 | *Brand affiliations toward business relationships, communication, and performance in B2B food SCM settings: Conceptualization and validation* | Industrial Marketing Management | Mustafeed Zaman
+- [79] 2023 | *Choosing the discount size in the software industry: How to incentivise the salesforce* | Industrial Marketing Management | Raffaele Filieri
+- [119] 2019 | *The dark side of salesperson brand identification in the luxury sector: When brand orientation generates management issues and negative customer perception* | Journal of Business Research | Michaela Merk
+
+## Full records
 
 ### [32] Brand affiliations toward business relationships, communication, and performance in B2B food SCM settings: Conceptualization and validation
 
