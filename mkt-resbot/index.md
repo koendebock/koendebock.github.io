@@ -28,6 +28,13 @@ If a publication is not listed here, it is not in the catalogue.
 - **Changxu (Victor) Li** (1) -> https://koendebock.github.io/mkt-resbot/people/changxu-victor-li.md
 - **Michaela Merk** (1) -> https://koendebock.github.io/mkt-resbot/people/michaela-merk.md
 
+## Department colleagues with no papers in the catalogue yet
+
+They are department members; their work has simply not been added yet.
+Say exactly that if asked about them. Do not guess what they publish.
+
+Latchezar Hristov, Michaël Roux, Adeline Ochs, Vincent Balusseau, Erwann Gueperoux, Jean-Christophe Pineau, Florence Zammit Dumazert
+
 ## Adjunct (FIA, external) faculty
 
 Not department colleagues. Never present them as such. They appear as
