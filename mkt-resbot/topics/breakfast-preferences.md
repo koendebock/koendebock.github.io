@@ -1,0 +1,20 @@
+# Topic: breakfast preferences
+
+1 publications.
+
+### [27] It is very traditional, you must try it! The role of traditional breakfast in family-run hotels
+
+- **Department authors:** Olga Untilov
+- **All authors:** Giuseppe Vecchietti, Shynar Dyussembayeva, Giampaolo Viglia, Olga Untilov, Mona Nassar
+- **Year:** 2025
+- **Published in:** International Journal of Hospitality Management
+- **DOI:** 10.1016/j.ijhm.2025.104120
+- **Method:** experiment / survey
+- **Setting:** family-run hotels
+- **Topics:** family run hotels, breakfast preferences, construal level theory, local food, authenticity
+- **Concepts studied:** construal level, authenticity, traditional breakfast, continental breakfast
+- **Suitable for:** Consumer Behaviour, Hospitality Management, Marketing
+
+**Summary.** This paper investigates how offering a traditional breakfast impacts guests’ decisions to stay at family-run hotels.  The study finds that a traditional, local breakfast increases the likelihood of guests staying, particularly for leisure travelers, and that perceived authenticity explains this effect.
+
+**Teaching use.** This paper is a great illustration of how framing and psychological distance can influence consumer choices. It demonstrates how seemingly small details, like the type of breakfast offered, can tap into deeper psychological needs for authenticity and connection to place, impacting guest behavior.
