@@ -5,13 +5,15 @@
 ### [27] It is very traditional, you must try it! The role of traditional breakfast in family-run hotels
 
 - **Department authors:** Olga Untilov
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Giuseppe Vecchietti, Shynar Dyussembayeva, Giampaolo Viglia, Olga Untilov, Mona Nassar
 - **Year:** 2025
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2025.104120
 - **Method:** experiment / survey
 - **Setting:** family-run hotels
-- **Topics:** family run hotels, breakfast preferences, construal level theory, local food, authenticity
+- **DOI:** [10.1016/j.ijhm.2025.104120](https://doi.org/10.1016/j.ijhm.2025.104120)
+- **Themes:** hospitality management, construal level and psychological distance
+- **Keywords:** family run hotels, breakfast preferences, construal level theory, local food, authenticity
 - **Concepts studied:** construal level, authenticity, traditional breakfast, continental breakfast
 - **Suitable for:** Consumer Behaviour, Hospitality Management, Marketing
 

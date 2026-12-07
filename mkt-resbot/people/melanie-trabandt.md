@@ -5,13 +5,15 @@
 ### [29] How practitioners can leverage GenAI to bridge the research-practice gap
 
 - **Department authors:** Wassili Lasarov, Melanie Trabandt
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Wassili Lasarov, Melanie Trabandt, Stefan Hoffmann, Giampaolo Viglia
 - **Year:** 2025
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2025.105309
 - **Method:** review
 - **Setting:** tourism and hospitality
-- **Topics:** generative ai, research translation, knowledge transfer, tourism management
+- **DOI:** [10.1016/j.tourman.2025.105309](https://doi.org/10.1016/j.tourman.2025.105309)
+- **Themes:** artificial intelligence and generative ai, tourism and destination marketing
+- **Keywords:** generative ai, research translation, knowledge transfer, tourism management
 - **Concepts studied:** research-practice gap, knowledge translation process, synthetic data, responsible ai
 - **Suitable for:** Tourism Management, Marketing, Innovation Management
 
@@ -25,10 +27,11 @@
 - **All authors:** Varvara Keba, Tiago Oliveira, Melanie Trabandt
 - **Year:** 2025
 - **Published in:** International Journal of Information Management Data Insights
-- **DOI:** 10.1016/j.jjimei.2025.100363
 - **Method:** survey
 - **Setting:** European countries (Austria, Romania, Spain)
-- **Topics:** digital data wallets, privacy calculus, cultural values, privacy concerns, information privacy
+- **DOI:** [10.1016/j.jjimei.2025.100363](https://doi.org/10.1016/j.jjimei.2025.100363)
+- **Themes:** information privacy, culture and consumer behaviour, technology adoption and continuance
+- **Keywords:** digital data wallets, privacy calculus, cultural values, privacy concerns, information privacy
 - **Concepts studied:** intention to use digital data wallets, privacy calculus, cultural values (power distance, collectivism, uncertainty avoidance), perceived benefits, perceived risks
 - **Suitable for:** Consumer Behaviour, Information Systems, Cross-Cultural Management
 
@@ -39,13 +42,15 @@
 ### [47] It’s a pleasure to stay sustainably: Leveraging hedonic appeals in tourism and hospitality
 
 - **Department authors:** Melanie Trabandt, Wassili Lasarov
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Melanie Trabandt, Wassili Lasarov, Giampaolo Viglia
 - **Year:** 2024
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2024.104907
 - **Method:** experiment
 - **Setting:** hotel setting, field and lab experiments
-- **Topics:** sustainable tourism, hedonic appeals, guest behavior, pro-environmental behavior
+- **DOI:** [10.1016/j.tourman.2024.104907](https://doi.org/10.1016/j.tourman.2024.104907)
+- **Themes:** hospitality management, sustainability and pro-environmental behaviour, persuasion and message framing
+- **Keywords:** sustainable tourism, hedonic appeals, guest behavior, pro-environmental behavior
 - **Concepts studied:** room cleaning requests, guest value, financial incentives, sustainability rating
 - **Suitable for:** Sustainable Tourism, Consumer Behaviour, Marketing Management
 
@@ -59,10 +64,11 @@
 - **All authors:** Stefan Hoffmann, Wassili Lasarov, Hanna Reimers, Melanie Trabandt
 - **Year:** 2024
 - **Published in:** Journal of Cleaner Production
-- **DOI:** 10.1016/j.jclepro.2023.139981
 - **Method:** survey
 - **Setting:** Germany and France
-- **Topics:** sustainable consumption, carbon emissions, digital tools, green self-efficacy, green self-identity
+- **DOI:** [10.1016/j.jclepro.2023.139981](https://doi.org/10.1016/j.jclepro.2023.139981)
+- **Themes:** sustainability and pro-environmental behaviour, social marketing and behaviour change
+- **Keywords:** sustainable consumption, carbon emissions, digital tools, green self-efficacy, green self-identity
 - **Concepts studied:** carbon footprint tracking, feedback, green self-efficacy, green self-identity, carbon emissions
 - **Suitable for:** Consumer Behaviour, Sustainable Marketing, Digital Marketing
 

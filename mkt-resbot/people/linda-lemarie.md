@@ -8,10 +8,11 @@
 - **All authors:** Michael Puntiroli, Giovanni Pino, Valéry Bezençon, Linda Lemarie
 - **Year:** 2025
 - **Published in:** Computers in Human Behavior
-- **DOI:** 10.1016/j.chb.2025.108685
 - **Method:** experiment
 - **Setting:** autonomous systems, three studies
-- **Topics:** autonomous systems, message framing, sustainable consumption, personal responsibility
+- **DOI:** [10.1016/j.chb.2025.108685](https://doi.org/10.1016/j.chb.2025.108685)
+- **Themes:** persuasion and message framing, sustainability and pro-environmental behaviour
+- **Keywords:** autonomous systems, message framing, sustainable consumption, personal responsibility
 - **Concepts studied:** autonomy frame, energy efficiency frame, sense of responsibility, sustainable choices
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Sustainability Marketing
 
@@ -22,13 +23,15 @@
 ### [63] Toward an integration of blockchain technology in the food supply chain
 
 - **Department authors:** Linda Lemarié
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Claudia Cozzio, Giampaolo Viglia, Linda Lemarie, Stefania Cerutti
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.113909
 - **Method:** mixed
 - **Setting:** food supply chain
-- **Topics:** blockchain technology, food traceability, supply chain, consumer trust, local food
+- **DOI:** [10.1016/j.jbusres.2023.113909](https://doi.org/10.1016/j.jbusres.2023.113909)
+- **Themes:** food waste and sustainable food, technology adoption and continuance
+- **Keywords:** blockchain technology, food traceability, supply chain, consumer trust, local food
 - **Concepts studied:** trust, attitudes, behaviors, perceived traceability, data sharing
 - **Suitable for:** Supply Chain Management, Consumer Behaviour, Digital Marketing
 
@@ -39,13 +42,15 @@
 ### [71] How to enhance the sustainable disposal of harmful products
 
 - **Department authors:** Linda Lemarié
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Diletta Acuti, Linda Lemarié, Giampaolo Viglia
 - **Year:** 2023
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2022.122151
 - **Method:** experiment
 - **Setting:** e-waste disposal
-- **Topics:** sustainable disposal, e-waste, consumer behaviour, recycling behaviour
+- **DOI:** [10.1016/j.techfore.2022.122151](https://doi.org/10.1016/j.techfore.2022.122151)
+- **Themes:** sustainability and pro-environmental behaviour, social marketing and behaviour change, persuasion and message framing
+- **Keywords:** sustainable disposal, e-waste, consumer behaviour, recycling behaviour
 - **Concepts studied:** physical proximity, processing fluency, metaphor use, disposal behaviour
 - **Suitable for:** Consumer Behaviour, Sustainable Marketing, Marketing Communications
 
@@ -59,10 +64,11 @@
 - **All authors:** Daniel-Robert Chebat, Linda Lemarié, Batya Rotnemer, Tzviel Talbi, Michael Wagner
 - **Year:** 2021
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2021.102701
 - **Method:** experiment
 - **Setting:** driving simulator, israel
-- **Topics:** reckless driving, social warnings, physical warnings, driving simulator
+- **DOI:** [10.1016/j.jretconser.2021.102701](https://doi.org/10.1016/j.jretconser.2021.102701)
+- **Themes:** social marketing and behaviour change, persuasion and message framing
+- **Keywords:** reckless driving, social warnings, physical warnings, driving simulator
 - **Concepts studied:** collisions, speed excesses, non-compliance with traffic lights, reckless driving behavior
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Psychology of Persuasion
 
@@ -76,10 +82,11 @@
 - **All authors:** Maria Lagomarsino, Linda Lemarié, Michael Puntiroli
 - **Year:** 2020
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2020.06.046
 - **Method:** experiment
 - **Setting:** three experiments
-- **Topics:** pro-environmental behaviors, egoistic values, message framing, regulatory focus
+- **DOI:** [10.1016/j.jbusres.2020.06.046](https://doi.org/10.1016/j.jbusres.2020.06.046)
+- **Themes:** persuasion and message framing, sustainability and pro-environmental behaviour
+- **Keywords:** pro-environmental behaviors, egoistic values, message framing, regulatory focus
 - **Concepts studied:** egoistic values, prevention-focused messages, promotion-focused messages, willingness to take environmental action
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Sustainability Marketing
 

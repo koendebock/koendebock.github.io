@@ -5,13 +5,15 @@
 ### [36] Virtual influencers and data privacy: Introducing the multi-privacy paradox
 
 - **Department authors:** Matthieu Mifsud
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Gajendra Liyanaarachchi, Matthieu Mifsud, Giampaolo Viglia
 - **Year:** 2024
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2024.114584
 - **Method:** qualitative
 - **Setting:** virtual influencer followers
-- **Topics:** virtual influencers, data privacy, privacy paradox, metaverse
+- **DOI:** [10.1016/j.jbusres.2024.114584](https://doi.org/10.1016/j.jbusres.2024.114584)
+- **Themes:** influencer marketing, information privacy, virtual reality and the metaverse
+- **Keywords:** virtual influencers, data privacy, privacy paradox, metaverse
 - **Concepts studied:** privacy concerns, data vulnerability, unbalanced privacy risk, multi-privacy paradox
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Ethics
 
@@ -22,13 +24,15 @@
 ### [75] Engagement and value cocreation within a multi-stakeholder service ecosystem
 
 - **Department authors:** Matthieu Mifsud
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Giampaolo Viglia, Rebecca Pera, Shynar Dyussembayeva, Matthieu Mifsud, Linda D. Hollebeek
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2022.113584
 - **Method:** qualitative
 - **Setting:** Universal Expositions 2015 & 2020
-- **Topics:** stakeholder engagement, value cocreation, service ecosystems, multi-stakeholder systems, cooperation, collaboration
+- **DOI:** [10.1016/j.jbusres.2022.113584](https://doi.org/10.1016/j.jbusres.2022.113584)
+- **Themes:** customer engagement and co-creation
+- **Keywords:** stakeholder engagement, value cocreation, service ecosystems, multi-stakeholder systems, cooperation, collaboration
 - **Concepts studied:** stakeholder engagement (SE), behavioral engagement, cognitive engagement, emotional engagement, cooperation, collaboration, value cocreation
 - **Suitable for:** Service Marketing, Marketing Management, Consumer Behaviour
 
@@ -42,10 +46,11 @@
 - **All authors:** Matthieu Mifsud, Mathieu Molines, Anne-Sophie Cases, Gilles N'Goala
 - **Year:** 2019
 - **Published in:** Social Science & Medicine
-- **DOI:** 10.1016/j.socscimed.2019.05.015
 - **Method:** survey
 - **Setting:** diabetes patients in France
-- **Topics:** patient adherence, psychological ownership, chronic illness, health care
+- **DOI:** [10.1016/j.socscimed.2019.05.015](https://doi.org/10.1016/j.socscimed.2019.05.015)
+- **Themes:** health and healthcare
+- **Keywords:** patient adherence, psychological ownership, chronic illness, health care
 - **Concepts studied:** psychological ownership, patient participation, patient control, patient knowledge, medical adherence, physical adherence, dietary adherence
 - **Suitable for:** Consumer Behaviour, Health Marketing, Service Management
 

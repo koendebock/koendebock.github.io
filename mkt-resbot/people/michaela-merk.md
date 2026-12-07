@@ -8,10 +8,11 @@
 - **All authors:** Michaela Merk, Géraldine Michel
 - **Year:** 2019
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2019.01.037
 - **Method:** qualitative
 - **Setting:** luxury retail (watches/jewelry, fashion/accessories, perfumes/cosmetics)
-- **Topics:** luxury retail, brand identification, salesforce management, luxury consumption
+- **DOI:** [10.1016/j.jbusres.2019.01.037](https://doi.org/10.1016/j.jbusres.2019.01.037)
+- **Themes:** luxury marketing, b2b marketing and sales management, brand relationships and brand equity
+- **Keywords:** luxury retail, brand identification, salesforce management, luxury consumption
 - **Concepts studied:** salesperson brand identification, brand orientation, customer orientation, brand centricity, resistance to change, brand distortion
 - **Suitable for:** Retail Management, Consumer Behaviour
 

@@ -8,10 +8,11 @@
 - **All authors:** Céline Del Bucchia, Caroline Lancelot Miltgen, Cristel Antonia Russell, Claire Burlat
 - **Year:** 2021
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2020.03.014
 - **Method:** qualitative
 - **Setting:** consumer journeys with digital technology
-- **Topics:** techno-mediated consumption, consumer vulnerability, digital empowerment, narrative analysis, cultural vulnerability
+- **DOI:** [10.1016/j.jbusres.2020.03.014](https://doi.org/10.1016/j.jbusres.2020.03.014)
+- **Themes:** digital wellbeing and consumer vulnerability
+- **Keywords:** techno-mediated consumption, consumer vulnerability, digital empowerment, narrative analysis, cultural vulnerability
 - **Concepts studied:** empowerment, vulnerability, self-efficacy, narrative transportation, latent vulnerability
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Theory
 
@@ -25,10 +26,11 @@
 - **All authors:** Céline Del Bucchia, Lisa Peñaloza
 - **Year:** 2016
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2015.07.028
 - **Method:** qualitative
 - **Setting:** family consumption practices
-- **Topics:** parental roles, self-transformation, family consumption, gender roles, meal practices
+- **DOI:** [10.1016/j.jbusres.2015.07.028](https://doi.org/10.1016/j.jbusres.2015.07.028)
+- **Themes:** consumer identity and family
+- **Keywords:** parental roles, self-transformation, family consumption, gender roles, meal practices
 - **Concepts studied:** self-transformation, role enactment, family identity, gendered roles, consumption practices
 - **Suitable for:** Consumer Behaviour, Marketing Theory, Family Studies
 

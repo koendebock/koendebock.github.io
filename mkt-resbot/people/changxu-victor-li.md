@@ -8,10 +8,11 @@
 - **All authors:** Changxu (Victor) Li, Bart Larivière
 - **Year:** 2023
 - **Published in:** Psychology & Marketing
-- **DOI:** 10.1002/mar.21896
 - **Method:** experiment
 - **Setting:** hedonic vs. utilitarian service settings, 1 experiment
-- **Topics:** service robots, robot personality, customer experience, human-robot interaction
+- **DOI:** [10.1002/mar.21896](https://doi.org/10.1002/mar.21896)
+- **Themes:** service robots and human-ai interaction
+- **Keywords:** service robots, robot personality, customer experience, human-robot interaction
 - **Concepts studied:** service robot personality, customer personality, service settings, warmth, competence, discomfort, overall service robot experience
 - **Suitable for:** Consumer Behaviour, Digital Marketing
 

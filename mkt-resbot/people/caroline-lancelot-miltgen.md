@@ -8,10 +8,11 @@
 - **All authors:** Bailing Liu, Xiaofang Lei, Caroline Lancelot Miltgen, Dan Wu
 - **Year:** 2026
 - **Published in:** International Journal of Information Management
-- **DOI:** 10.1016/j.ijinfomgt.2026.103105
 - **Method:** experiment
 - **Setting:** mobile apps, China
-- **Topics:** privacy cynicism, dual lists, privacy transparency, information privacy
+- **DOI:** [10.1016/j.ijinfomgt.2026.103105](https://doi.org/10.1016/j.ijinfomgt.2026.103105)
+- **Themes:** information privacy, construal level and psychological distance
+- **Keywords:** privacy cynicism, dual lists, privacy transparency, information privacy
 - **Concepts studied:** privacy cynicism, privacy uncertainty, privacy-protective behavior, psychological distance
 - **Suitable for:** Consumer Behaviour, Information Systems, Digital Marketing
 
@@ -22,13 +23,15 @@
 ### [35] When powerful artificial intelligence backfires
 
 - **Department authors:** Caroline Lancelot Miltgen
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Saleh Shuqair, Diego Costa Pinto, Caroline Lancelot Miltgen, Giampaolo Viglia
 - **Year:** 2024
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2024.103778
 - **Method:** mixed
 - **Setting:** hospitality industry
-- **Topics:** artificial intelligence, privacy concerns, human-ai interaction, power dynamics, hospitality, ai control
+- **DOI:** [10.1016/j.ijhm.2024.103778](https://doi.org/10.1016/j.ijhm.2024.103778)
+- **Themes:** service robots and human-ai interaction, information privacy, hospitality management
+- **Keywords:** artificial intelligence, privacy concerns, human-ai interaction, power dynamics, hospitality, ai control
 - **Concepts studied:** ai power, privacy concerns, ai-control, perceived control, data privacy
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Service Management
 
@@ -39,13 +42,15 @@
 ### [37] Using advanced mixed methods approaches: Combining PLS-SEM and qualitative studies
 
 - **Department authors:** Fidan Kurtaliqi, Caroline Lancelot Miltgen
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Fidan Kurtaliqi, Caroline Lancelot Miltgen, Giampaolo Viglia, Gaëlle Pantin-Sohier
 - **Year:** 2024
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114464
 - **Method:** mixed
 - **Setting:** retail context
-- **Topics:** mixed methods, pls-sem, qualitative research, intervention design, theory development
+- **DOI:** [10.1016/j.jbusres.2023.114464](https://doi.org/10.1016/j.jbusres.2023.114464)
+- **Themes:** research methods
+- **Keywords:** mixed methods, pls-sem, qualitative research, intervention design, theory development
 - **Concepts studied:** perceived value, mobile app integration, ecological validity
 - **Suitable for:** Consumer Behaviour, Marketing Research, Qualitative Research Methods
 
@@ -56,13 +61,15 @@
 ### [40] The use of synthetic data in tourism
 
 - **Department authors:** Caroline Lancelot Miltgen
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Giampaolo Viglia, Susanne J. Adler, Caroline Lancelot Miltgen, Marko Sarstedt
 - **Year:** 2024
 - **Published in:** Annals of Tourism Research
-- **DOI:** 10.1016/j.annals.2024.103819
 - **Method:** conceptual
 - **Setting:** tourism research
-- **Topics:** synthetic data, large language models, tourism research, data validity, ai applications
+- **DOI:** [10.1016/j.annals.2024.103819](https://doi.org/10.1016/j.annals.2024.103819)
+- **Themes:** research methods, artificial intelligence and generative ai
+- **Keywords:** synthetic data, large language models, tourism research, data validity, ai applications
 - **Concepts studied:** synthetic data validity, human response comparison, prompt tuning, data representation, training data impact
 - **Suitable for:** Research Methods, Tourism Research, Marketing Research
 
@@ -76,10 +83,11 @@
 - **All authors:** Raphaëlle Butori, Caroline Lancelot Miltgen
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114205
 - **Method:** experiment
 - **Setting:** unspecified
-- **Topics:** privacy, information disclosure, construal level theory, privacy calculus
+- **DOI:** [10.1016/j.jbusres.2023.114205](https://doi.org/10.1016/j.jbusres.2023.114205)
+- **Themes:** information privacy, construal level and psychological distance
+- **Keywords:** privacy, information disclosure, construal level theory, privacy calculus
 - **Concepts studied:** construal level, privacy risks, benefits of disclosure, vulnerability, information sensitivity
 - **Suitable for:** Consumer Behaviour, Marketing Management, Digital Marketing
 
@@ -93,10 +101,11 @@
 - **All authors:** Mohamed Slim Ben Mimoun, Caroline Lancelot Miltgen, Boulbeba Slama
 - **Year:** 2022
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2021.102844
 - **Method:** experiment
 - **Setting:** do-it-yourself retail, field study
-- **Topics:** omnichannel retailing, technology adoption, shopping orientations, consumer experience
+- **DOI:** [10.1016/j.jretconser.2021.102844](https://doi.org/10.1016/j.jretconser.2021.102844)
+- **Themes:** omnichannel retailing and e-commerce, technology adoption and continuance, retailing and store management
+- **Keywords:** omnichannel retailing, technology adoption, shopping orientations, consumer experience
 - **Concepts studied:** performance expectancy, effort expectancy, decision quality, perceived experience, perceived value, retail patronage intentions, task orientation, recreational orientation
 - **Suitable for:** Consumer Behaviour, Retail Management, Digital Marketing
 
@@ -110,10 +119,11 @@
 - **All authors:** Bailing Liu, Caroline Lancelot Miltgen, Huimin Xia
 - **Year:** 2022
 - **Published in:** Decision Support Systems
-- **DOI:** 10.1016/j.dss.2021.113717
 - **Method:** experiment
 - **Setting:** m-commerce in China
-- **Topics:** privacy protection, information disclosure, justice theory, privacy feedback
+- **DOI:** [10.1016/j.dss.2021.113717](https://doi.org/10.1016/j.dss.2021.113717)
+- **Themes:** information privacy
+- **Keywords:** privacy protection, information disclosure, justice theory, privacy feedback
 - **Concepts studied:** perceived privacy, perceived justice, disclosure intentions, trust propensity, privacy invasion experience
 - **Suitable for:** Information Systems, Consumer Behaviour, Digital Marketing
 
@@ -127,10 +137,11 @@
 - **All authors:** Céline Del Bucchia, Caroline Lancelot Miltgen, Cristel Antonia Russell, Claire Burlat
 - **Year:** 2021
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2020.03.014
 - **Method:** qualitative
 - **Setting:** consumer journeys with digital technology
-- **Topics:** techno-mediated consumption, consumer vulnerability, digital empowerment, narrative analysis, cultural vulnerability
+- **DOI:** [10.1016/j.jbusres.2020.03.014](https://doi.org/10.1016/j.jbusres.2020.03.014)
+- **Themes:** digital wellbeing and consumer vulnerability
+- **Keywords:** techno-mediated consumption, consumer vulnerability, digital empowerment, narrative analysis, cultural vulnerability
 - **Concepts studied:** empowerment, vulnerability, self-efficacy, narrative transportation, latent vulnerability
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Theory
 
@@ -144,10 +155,11 @@
 - **All authors:** Caroline Lancelot Miltgen, H. Jeff Smith
 - **Year:** 2019
 - **Published in:** Information & Management
-- **DOI:** 10.1016/j.im.2018.11.004
 - **Method:** experiment
 - **Setting:** online data requests from commercial websites
-- **Topics:** information privacy, data falsification, privacy calculus, online disclosure, privacy tradeoffs
+- **DOI:** [10.1016/j.im.2018.11.004](https://doi.org/10.1016/j.im.2018.11.004)
+- **Themes:** information privacy
+- **Keywords:** information privacy, data falsification, privacy calculus, online disclosure, privacy tradeoffs
 - **Concepts studied:** perceived risks, perceived benefits, trust, relevance, data disclosure, withholding, falsification
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Information Systems
 
@@ -161,10 +173,11 @@
 - **All authors:** Caroline Lancelot Miltgen, Jörg Henseler, Carsten Gelhard, Aleš Popovič
 - **Year:** 2016
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2016.04.015
 - **Method:** modelling
 - **Setting:** European consumers, pervasive IT innovations
-- **Topics:** consumer privacy, technology adoption, information privacy, trust and risk
+- **DOI:** [10.1016/j.jbusres.2016.04.015](https://doi.org/10.1016/j.jbusres.2016.04.015)
+- **Themes:** information privacy, technology adoption and continuance
+- **Keywords:** consumer privacy, technology adoption, information privacy, trust and risk
 - **Concepts studied:** privacy concerns, trust, risk, behavioral intention, technology acceptance
 - **Suitable for:** Consumer Behaviour, Marketing Management, Information Systems
 
@@ -178,10 +191,11 @@
 - **All authors:** Caroline Lancelot Miltgen, H. Jeff Smith
 - **Year:** 2015
 - **Published in:** Information & Management
-- **DOI:** 10.1016/j.im.2015.06.006
 - **Method:** survey
 - **Setting:** young UK consumers
-- **Topics:** information privacy, privacy regulation, consumer trust, privacy concerns
+- **DOI:** [10.1016/j.im.2015.06.006](https://doi.org/10.1016/j.im.2015.06.006)
+- **Themes:** information privacy
+- **Keywords:** information privacy, privacy regulation, consumer trust, privacy concerns
 - **Concepts studied:** regulatory knowledge, perceived privacy regulatory protection, trust, privacy risk concerns, protection behavior, regulatory preferences
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Information Systems
 

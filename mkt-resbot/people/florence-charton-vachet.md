@@ -5,13 +5,15 @@
 ### [25] Overcoming reactance to climate change: The business-ecology nexus
 
 - **Department authors:** Florence Charton-Vachet
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Gajendra Liyanaarachchi, Thilini Chathurika Gamage, Giampaolo Viglia, Florence Charton-Vachet
 - **Year:** 2025
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2025.115229
 - **Method:** qualitative
 - **Setting:** small business owners across four countries
-- **Topics:** climate change, customer engagement, psychological reactance, small business, business ecology
+- **DOI:** [10.1016/j.jbusres.2025.115229](https://doi.org/10.1016/j.jbusres.2025.115229)
+- **Themes:** sustainability and pro-environmental behaviour, entrepreneurship and small business
+- **Keywords:** climate change, customer engagement, psychological reactance, small business, business ecology
 - **Concepts studied:** psychological reactance, customer engagement, information risk
 - **Suitable for:** Consumer Behaviour, Marketing, Sustainability
 
@@ -25,10 +27,11 @@
 - **All authors:** Florence Charton-Vachet, Cindy Lombart
 - **Year:** 2018
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2018.03.016
 - **Method:** survey
 - **Setting:** French consumers, supermarket setting
-- **Topics:** regional branding, place attachment, consumer behavior, regional identity, brand trust
+- **DOI:** [10.1016/j.jretconser.2018.03.016](https://doi.org/10.1016/j.jretconser.2018.03.016)
+- **Themes:** brand relationships and brand equity, consumer identity and family
+- **Keywords:** regional branding, place attachment, consumer behavior, regional identity, brand trust
 - **Concepts studied:** regional belonging, trust, attachment, affective commitment, attitude, behavioral intentions
 - **Suitable for:** Consumer Behaviour, Marketing, Retail Management
 

@@ -8,10 +8,11 @@
 - **All authors:** Koen W. De Bock, Kristof Coussement, Arno De Caigny, Cristina Ciobanu
 - **Year:** 2026
 - **Published in:** Information & Management
-- **DOI:** 10.1016/j.im.2026.104381
 - **Method:** case study
 - **Setting:** European do-it-yourself retail, 102 outlets
-- **Topics:** multichannel retailing, store efficiency, ecommerce analytics, data envelopment analysis
+- **DOI:** [10.1016/j.im.2026.104381](https://doi.org/10.1016/j.im.2026.104381)
+- **Themes:** retailing and store management, omnichannel retailing and e-commerce, business analytics and machine learning
+- **Keywords:** multichannel retailing, store efficiency, ecommerce analytics, data envelopment analysis
 - **Concepts studied:** store efficiency, ecommerce metrics, cross-channel interaction, contextual variables
 - **Suitable for:** Retail Management, Marketing Analytics, Supply Chain Management
 
@@ -25,10 +26,11 @@
 - **All authors:** Davy Cielen, Koen W. De Bock, Laurent Florès
 - **Year:** 2026
 - **Published in:** Information Fusion
-- **DOI:** 10.1016/j.inffus.2025.103666
 - **Method:** experiment
 - **Setting:** sentiment analysis across seven English-language datasets
-- **Topics:** sentiment analysis, small language models, zero-shot learning, ensemble methods
+- **DOI:** [10.1016/j.inffus.2025.103666](https://doi.org/10.1016/j.inffus.2025.103666)
+- **Themes:** text analytics and nlp, artificial intelligence and generative ai
+- **Keywords:** sentiment analysis, small language models, zero-shot learning, ensemble methods
 - **Concepts studied:** sentiment, accuracy, precision, F1 score, inference time
 - **Suitable for:** Natural Language Processing, Machine Learning, Data Mining
 
@@ -42,10 +44,11 @@
 - **All authors:** Koen W. De Bock, Ronnie Das, Raffaele Filieri
 - **Year:** 2026
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2026.116346
 - **Method:** conceptual
 - **Setting:** marketing and business research
-- **Topics:** artificial intelligence, machine learning, generative ai, digital marketing, customer understanding
+- **DOI:** [10.1016/j.jbusres.2026.116346](https://doi.org/10.1016/j.jbusres.2026.116346)
+- **Themes:** artificial intelligence and generative ai, business analytics and machine learning, digital marketing strategy
+- **Keywords:** artificial intelligence, machine learning, generative ai, digital marketing, customer understanding
 - **Concepts studied:** customer understanding, predictive performance, data quality, algorithmic bias, explainable AI
 - **Suitable for:** Digital Marketing, Marketing Analytics, Consumer Behaviour
 
@@ -59,10 +62,11 @@
 - **All authors:** Yogesh K. Dwivedi, Janarthanan Balakrishnan, Anubhav Mishra, Koen W. De Bock, Adil S. Al-Busaidi
 - **Year:** 2024
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2024.123402
 - **Method:** mixed
 - **Setting:** metaverse explorations
-- **Topics:** metaverse, embodiment, user experience, self-image
+- **DOI:** [10.1016/j.techfore.2024.123402](https://doi.org/10.1016/j.techfore.2024.123402)
+- **Themes:** virtual reality and the metaverse, consumer identity and family, technology adoption and continuance
+- **Keywords:** metaverse, embodiment, user experience, self-image
 - **Concepts studied:** embodied presence, cognitive experience, self-expression, self-concept, continuance intention
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
@@ -76,10 +80,11 @@
 - **All authors:** Arno De Caigny, Koen W. De Bock, Sam Verboven
 - **Year:** 2024
 - **Published in:** Decision Support Systems
-- **DOI:** 10.1016/j.dss.2024.114217
 - **Method:** modelling
 - **Setting:** customer retention management
-- **Topics:** customer churn, hybrid models, explainable ai, customer retention
+- **DOI:** [10.1016/j.dss.2024.114217](https://doi.org/10.1016/j.dss.2024.114217)
+- **Themes:** customer churn and crm analytics, explainable ai, business analytics and machine learning
+- **Keywords:** customer churn, hybrid models, explainable ai, customer retention
 - **Concepts studied:** customer churn, predictive performance, model interpretability, segmentation
 - **Suitable for:** Marketing Analytics, Customer Relationship Management, Data Mining
 
@@ -93,10 +98,11 @@
 - **All authors:** Zhenkun Liu, Ping Jiang, Koen W. De Bock, Jianzhou Wang, Lifang Zhang, Xinsong Niu
 - **Year:** 2024
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2023.122945
 - **Method:** modelling
 - **Setting:** multiple markets, service providers
-- **Topics:** customer churn prediction, profit maximization, bayesian optimization, machine learning
+- **DOI:** [10.1016/j.techfore.2023.122945](https://doi.org/10.1016/j.techfore.2023.122945)
+- **Themes:** customer churn and crm analytics, business analytics and machine learning
+- **Keywords:** customer churn prediction, profit maximization, bayesian optimization, machine learning
 - **Concepts studied:** customer churn, profit, classification accuracy, hyperparameter optimization
 - **Suitable for:** Marketing Analytics, Customer Relationship Management, Data Mining
 
@@ -110,10 +116,11 @@
 - **All authors:** Zhenkun Liu, Koen W. De Bock, Lifang Zhang
 - **Year:** 2024
 - **Published in:** European Journal of Operational Research
-- **DOI:** 10.1016/j.ejor.2024.08.026
 - **Method:** modelling
 - **Setting:** hotel industry, real-world datasets
-- **Topics:** hotel booking, cancellation prediction, profit optimization, ensemble learning, explainable ai
+- **DOI:** [10.1016/j.ejor.2024.08.026](https://doi.org/10.1016/j.ejor.2024.08.026)
+- **Themes:** business analytics and machine learning, explainable ai, hospitality management
+- **Keywords:** hotel booking, cancellation prediction, profit optimization, ensemble learning, explainable ai
 - **Concepts studied:** hotel booking cancellation, profit, feature importance, classifier accuracy
 - **Suitable for:** Revenue Management, Data Mining, Marketing Analytics
 
@@ -127,10 +134,11 @@
 - **All authors:** Koen W. De Bock, Kristof Coussement, Arno De Caigny
 - **Year:** 2024
 - **Published in:** European Journal of Operational Research
-- **DOI:** 10.1016/j.ejor.2024.04.015
 - **Method:** review
 - **Setting:** operational research domains
-- **Topics:** explainable ai, operational research, machine learning, data analytics, decision making
+- **DOI:** [10.1016/j.ejor.2024.04.015](https://doi.org/10.1016/j.ejor.2024.04.015)
+- **Themes:** explainable ai, business analytics and machine learning
+- **Keywords:** explainable ai, operational research, machine learning, data analytics, decision making
 - **Concepts studied:** performance analytics, attributable analytics, responsible analytics, counterfactual explanations
 - **Suitable for:** Data Analytics, Decision Support Systems, Operations Management
 
@@ -144,10 +152,11 @@
 - **All authors:** Koen W. De Bock, Kristof Coussement, Arno De Caigny, Roman Słowiński, Bart Baesens, Robert N. Boute, Tsan-Ming Choi, Dursun Delen, Mathias Kraus, Stefan Lessmann, Sebastián Maldonado, David Martens, María Óskarsdóttir, Carla Vairetti, Wouter Verbeke, Richard Weber
 - **Year:** 2024
 - **Published in:** European Journal of Operational Research
-- **DOI:** 10.1016/j.ejor.2023.09.026
 - **Method:** review
 - **Setting:** operational research domain
-- **Topics:** explainable ai, operational research, data analytics, decision making, responsible analytics
+- **DOI:** [10.1016/j.ejor.2023.09.026](https://doi.org/10.1016/j.ejor.2023.09.026)
+- **Themes:** explainable ai, business analytics and machine learning
+- **Keywords:** explainable ai, operational research, data analytics, decision making, responsible analytics
 - **Concepts studied:** performance analytics, attributable analytics, responsible analytics, explainability, decision transparency
 - **Suitable for:** Data Mining, Business Analytics, Decision Support Systems
 
@@ -161,10 +170,11 @@
 - **All authors:** Stefan Lessmann, Johannes Haupt, Kristof Coussement, Koen W. De Bock
 - **Year:** 2021
 - **Published in:** Information Sciences
-- **DOI:** 10.1016/j.ins.2019.05.027
 - **Method:** modelling
 - **Setting:** twenty-five real-world marketing data sets
-- **Topics:** profit analytics, marketing decision support, machine learning, business value, customer targeting
+- **DOI:** [10.1016/j.ins.2019.05.027](https://doi.org/10.1016/j.ins.2019.05.027)
+- **Themes:** business analytics and machine learning, customer churn and crm analytics
+- **Keywords:** profit analytics, marketing decision support, machine learning, business value, customer targeting
 - **Concepts studied:** campaign profit, customer lifetime value, response models, statistical loss functions
 - **Suitable for:** Marketing Analytics, Predictive Modeling, Customer Relationship Management
 
@@ -178,10 +188,11 @@
 - **All authors:** Koen W. De Bock, Arno De Caigny
 - **Year:** 2021
 - **Published in:** Decision Support Systems
-- **DOI:** 10.1016/j.dss.2021.113523
 - **Method:** experiment
 - **Setting:** customer churn data sets in various sectors
-- **Topics:** customer churn, predictive modeling, interpretable machine learning, sparse regularization
+- **DOI:** [10.1016/j.dss.2021.113523](https://doi.org/10.1016/j.dss.2021.113523)
+- **Themes:** customer churn and crm analytics, explainable ai, business analytics and machine learning
+- **Keywords:** customer churn, predictive modeling, interpretable machine learning, sparse regularization
 - **Concepts studied:** customer churn prediction, model interpretability, predictive performance, sparse group lasso regularization
 - **Suitable for:** Marketing Analytics, Data Mining, Customer Relationship Management
 
@@ -195,10 +206,11 @@
 - **All authors:** Arno De Caigny, Kristof Coussement, Koen W. De Bock
 - **Year:** 2020
 - **Published in:** Decision Support Systems
-- **DOI:** 10.1016/j.dss.2019.113232
 - **Method:** modelling
 - **Setting:** financial services provider
-- **Topics:** customer life events, predictive modeling, transaction data, customer relationship management
+- **DOI:** [10.1016/j.dss.2019.113232](https://doi.org/10.1016/j.dss.2019.113232)
+- **Themes:** customer churn and crm analytics, business analytics and machine learning
+- **Keywords:** customer life events, predictive modeling, transaction data, customer relationship management
 - **Concepts studied:** customer life events, transaction data, behavioral similarity, RFM variables
 - **Suitable for:** Marketing Analytics, Customer Relationship Management, Data Mining
 
@@ -212,10 +224,11 @@
 - **All authors:** Arno De Caigny, Kristof Coussement, Koen W. De Bock, Stefan Lessmann
 - **Year:** 2020
 - **Published in:** International Journal of Forecasting
-- **DOI:** 10.1016/j.ijforecast.2019.03.029
 - **Method:** modelling
 - **Setting:** financial services provider
-- **Topics:** customer churn, text mining, predictive modeling, deep learning, financial services
+- **DOI:** [10.1016/j.ijforecast.2019.03.029](https://doi.org/10.1016/j.ijforecast.2019.03.029)
+- **Themes:** customer churn and crm analytics, text analytics and nlp, business analytics and machine learning
+- **Keywords:** customer churn, text mining, predictive modeling, deep learning, financial services
 - **Concepts studied:** customer churn prediction, textual data, convolutional neural networks
 - **Suitable for:** Customer Relationship Management, Marketing Analytics, Data Mining
 
@@ -229,10 +242,11 @@
 - **All authors:** Koen W. De Bock, Kristof Coussement, Stefan Lessmann
 - **Year:** 2020
 - **Published in:** European Journal of Operational Research
-- **DOI:** 10.1016/j.ejor.2020.01.052
 - **Method:** modelling
 - **Setting:** business failure prediction
-- **Topics:** business failure prediction, cost-sensitive learning, ensemble selection, cost uncertainty, multicriteria optimization
+- **DOI:** [10.1016/j.ejor.2020.01.052](https://doi.org/10.1016/j.ejor.2020.01.052)
+- **Themes:** business analytics and machine learning
+- **Keywords:** business failure prediction, cost-sensitive learning, ensemble selection, cost uncertainty, multicriteria optimization
 - **Concepts studied:** misclassification costs, cost ratios, ensemble classifiers
 - **Suitable for:** Data Mining, Business Analytics, Financial Modeling
 
@@ -246,10 +260,11 @@
 - **All authors:** Arno De Caigny, Kristof Coussement, Koen W. De Bock
 - **Year:** 2018
 - **Published in:** European Journal of Operational Research
-- **DOI:** 10.1016/j.ejor.2018.02.009
 - **Method:** modelling
 - **Setting:** customer churn prediction
-- **Topics:** customer churn, predictive modeling, data mining, logistic regression, decision trees
+- **DOI:** [10.1016/j.ejor.2018.02.009](https://doi.org/10.1016/j.ejor.2018.02.009)
+- **Themes:** customer churn and crm analytics, business analytics and machine learning, explainable ai
+- **Keywords:** customer churn, predictive modeling, data mining, logistic regression, decision trees
 - **Concepts studied:** customer churn probability, predictive performance, comprehensibility, customer segments
 - **Suitable for:** Marketing Analytics, Customer Relationship Management, Data Mining
 
@@ -263,10 +278,11 @@
 - **All authors:** Stijn Geuens, Kristof Coussement, Koen W. De Bock
 - **Year:** 2018
 - **Published in:** European Journal of Operational Research
-- **DOI:** 10.1016/j.ejor.2017.07.005
 - **Method:** experiment
 - **Setting:** e-commerce settings, binary purchase data
-- **Topics:** collaborative filtering, recommendation systems, e-commerce, purchase data, data mining
+- **DOI:** [10.1016/j.ejor.2017.07.005](https://doi.org/10.1016/j.ejor.2017.07.005)
+- **Themes:** omnichannel retailing and e-commerce, business analytics and machine learning
+- **Keywords:** collaborative filtering, recommendation systems, e-commerce, purchase data, data mining
 - **Concepts studied:** accuracy, diversity, computation time, sparsity, purchase distribution, item–user ratio
 - **Suitable for:** Marketing Analytics, Data Mining, Digital Marketing
 
@@ -280,10 +296,11 @@
 - **All authors:** Koen W. De Bock
 - **Year:** 2017
 - **Published in:** Expert Systems With Applications
-- **DOI:** 10.1016/j.eswa.2017.07.036
 - **Method:** modelling
 - **Setting:** European companies, various sectors
-- **Topics:** business failure prediction, ensemble learning, model comprehensibility, risk management
+- **DOI:** [10.1016/j.eswa.2017.07.036](https://doi.org/10.1016/j.eswa.2017.07.036)
+- **Themes:** business analytics and machine learning, explainable ai
+- **Keywords:** business failure prediction, ensemble learning, model comprehensibility, risk management
 - **Concepts studied:** business failure, financial ratios, predictive performance, model accuracy, comprehensibility
 - **Suitable for:** Data Mining, Business Intelligence, Financial Modeling
 

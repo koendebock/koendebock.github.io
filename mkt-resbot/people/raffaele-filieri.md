@@ -8,10 +8,11 @@
 - **All authors:** Yi Feng, Raffaele Filieri, Dujuan Wang
 - **Year:** 2026
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2026.116450
 - **Method:** modelling
 - **Setting:** cosmetics industry, online reviews
-- **Topics:** green ewom, pro-environmental attitudes, digital marketing, consumer behavior, large language models
+- **DOI:** [10.1016/j.jbusres.2026.116450](https://doi.org/10.1016/j.jbusres.2026.116450)
+- **Themes:** online reviews and ewom, sustainability and pro-environmental behaviour, text analytics and nlp
+- **Keywords:** green ewom, pro-environmental attitudes, digital marketing, consumer behavior, large language models
 - **Concepts studied:** pro-environmental attitudes, green eWOM, environmental disclosure, product popularity
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Sustainable Marketing
 
@@ -25,10 +26,11 @@
 - **All authors:** Linda D. Hollebeek, Raffaele Filieri, David E. Sprott
 - **Year:** 2026
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2026.116349
 - **Method:** conceptual
 - **Setting:** not specified
-- **Topics:** consumer engagement, climate change, self-determination theory
+- **DOI:** [10.1016/j.jbusres.2026.116349](https://doi.org/10.1016/j.jbusres.2026.116349)
+- **Themes:** sustainability and pro-environmental behaviour, customer engagement and co-creation, social marketing and behaviour change
+- **Keywords:** consumer engagement, climate change, self-determination theory
 - **Concepts studied:** climate (change) engagement, extrinsic financial rewards, social rewards, recognition rewards, autonomous engagement behavior, relatedness engagement behavior, competence engagement behavior
 - **Suitable for:** Consumer Behaviour, Marketing Management, Sustainability Marketing
 
@@ -42,10 +44,11 @@
 - **All authors:** Yannan Zhang, Si Shi, Raffaele Filieri, Wilson K.S. Leung
 - **Year:** 2026
 - **Published in:** Decision Support Systems
-- **DOI:** 10.1016/j.dss.2026.114649
 - **Method:** experiment
 - **Setting:** tourism decision-support
-- **Topics:** virtual reality, gamification, cognitive absorption, consumer behaviour
+- **DOI:** [10.1016/j.dss.2026.114649](https://doi.org/10.1016/j.dss.2026.114649)
+- **Themes:** virtual reality and the metaverse
+- **Keywords:** virtual reality, gamification, cognitive absorption, consumer behaviour
 - **Concepts studied:** cognitive absorption, behavioral intention, motivational goals, achievement orientation, narrative orientation
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Retail Management
 
@@ -59,10 +62,11 @@
 - **All authors:** Si Shi, Yannan Zhang, Xiaowei Xu, Raffaele Filieri, Rongyang Jia
 - **Year:** 2026
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2026.105446
 - **Method:** mixed
 - **Setting:** online travel platforms
-- **Topics:** ai-generated content, online reviews, persuasiveness, credibility, digital marketing
+- **DOI:** [10.1016/j.tourman.2026.105446](https://doi.org/10.1016/j.tourman.2026.105446)
+- **Themes:** online reviews and ewom, artificial intelligence and generative ai, tourism and destination marketing
+- **Keywords:** ai-generated content, online reviews, persuasiveness, credibility, digital marketing
 - **Concepts studied:** AI identity disclosure, platform transparency, review factuality, AI attitude, perceived credibility, persuasiveness
 - **Suitable for:** Digital Marketing, Consumer Behaviour, Tourism Management
 
@@ -76,10 +80,11 @@
 - **All authors:** Peyman Ajdari, Fereshte Rasty, Raffaele Filieri
 - **Year:** 2026
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2026.104624
 - **Method:** experiment
 - **Setting:** hospitality settings
-- **Topics:** service robots, service failure, complaint intention, anthropomorphism, warmth and competence
+- **DOI:** [10.1016/j.ijhm.2026.104624](https://doi.org/10.1016/j.ijhm.2026.104624)
+- **Themes:** service robots and human-ai interaction, complaint handling and service recovery, hospitality management
+- **Keywords:** service robots, service failure, complaint intention, anthropomorphism, warmth and competence
 - **Concepts studied:** warmth, competence, complaint intention, failure severity
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Service Management
 
@@ -93,10 +98,11 @@
 - **All authors:** Koen W. De Bock, Ronnie Das, Raffaele Filieri
 - **Year:** 2026
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2026.116346
 - **Method:** conceptual
 - **Setting:** marketing and business research
-- **Topics:** artificial intelligence, machine learning, generative ai, digital marketing, customer understanding
+- **DOI:** [10.1016/j.jbusres.2026.116346](https://doi.org/10.1016/j.jbusres.2026.116346)
+- **Themes:** artificial intelligence and generative ai, business analytics and machine learning, digital marketing strategy
+- **Keywords:** artificial intelligence, machine learning, generative ai, digital marketing, customer understanding
 - **Concepts studied:** customer understanding, predictive performance, data quality, algorithmic bias, explainable AI
 - **Suitable for:** Digital Marketing, Marketing Analytics, Consumer Behaviour
 
@@ -110,10 +116,11 @@
 - **All authors:** David D’Acunto, Raffaele Filieri, Fevzi Okumus
 - **Year:** 2025
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2025.104194
 - **Method:** modelling
 - **Setting:** hotel online reviews
-- **Topics:** generational cohorts, ewom, sustainability, gen z, online reviews
+- **DOI:** [10.1016/j.ijhm.2025.104194](https://doi.org/10.1016/j.ijhm.2025.104194)
+- **Themes:** online reviews and ewom, sustainability and pro-environmental behaviour, culture and consumer behaviour
+- **Keywords:** generational cohorts, ewom, sustainability, gen z, online reviews
 - **Concepts studied:** attitude-behavior gap, sustainability-framed eWOM, online reviews, generational cohort
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Retail Management
 
@@ -127,10 +134,11 @@
 - **All authors:** Sanchayan Sengupta, Md Rokonuzzaman, Anand Kumar Jaiswal, Raffaele Filieri
 - **Year:** 2025
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2025.115245
 - **Method:** experiment
 - **Setting:** social media service recovery, cross-cultural comparison
-- **Topics:** social media, service recovery, virtual presence, cultural orientation, face concern
+- **DOI:** [10.1016/j.jbusres.2025.115245](https://doi.org/10.1016/j.jbusres.2025.115245)
+- **Themes:** complaint handling and service recovery, social media marketing, culture and consumer behaviour
+- **Keywords:** social media, service recovery, virtual presence, cultural orientation, face concern
 - **Concepts studied:** social impact, cultural orientation, face concern, service recovery satisfaction, brand loyalty
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Cross-Cultural Marketing
 
@@ -144,10 +152,11 @@
 - **All authors:** Manjul Gupta, Arman Ghafoori, Eunyoung Kim, Mohammad I. Merhi, Raffaele Filieri
 - **Year:** 2025
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2025.115446
 - **Method:** survey
 - **Setting:** unspecified, empirical study with 275 marketing professionals
-- **Topics:** growth hacking, digital marketing, firm performance, data analysis
+- **DOI:** [10.1016/j.jbusres.2025.115446](https://doi.org/10.1016/j.jbusres.2025.115446)
+- **Themes:** digital marketing strategy
+- **Keywords:** growth hacking, digital marketing, firm performance, data analysis
 - **Concepts studied:** growth hacking capability, digital marketing, data analytics, coding and automation, firm performance
 - **Suitable for:** Digital Marketing, Marketing Management, Business Analytics
 
@@ -161,10 +170,11 @@
 - **All authors:** Ronnie Das, Wasim Ahmed, Kshitij Sharma, Mariann Hardey, Yogesh K. Dwivedi, Ziqi Zhang, Chrysostomos Apostolidis, Raffaele Filieri
 - **Year:** 2024
 - **Published in:** European Journal of Operational Research
-- **DOI:** 10.1016/j.ejor.2024.03.008
 - **Method:** conceptual
 - **Setting:** e-commerce, Amazon platform
-- **Topics:** fake reviews, e-commerce, risk assessment, online reputation, explainable ai
+- **DOI:** [10.1016/j.ejor.2024.03.008](https://doi.org/10.1016/j.ejor.2024.03.008)
+- **Themes:** fake reviews, explainable ai, text analytics and nlp
+- **Keywords:** fake reviews, e-commerce, risk assessment, online reputation, explainable ai
 - **Concepts studied:** fake reviews, review metadata, semantic topic index, confidence score, enterprise risk
 - **Suitable for:** Digital Marketing, Operations Management, Business Analytics
 
@@ -178,10 +188,11 @@
 - **All authors:** Dušan Mladenović, Roberto Bruni, Raffaele Filieri, Elvira Ismagilova, Prateek Kalia, Michal Jirásek
 - **Year:** 2024
 - **Published in:** Technology in Society
-- **DOI:** 10.1016/j.techsoc.2024.102724
 - **Method:** modelling
 - **Setting:** cryptocurrency payment methods
-- **Topics:** electronic word of mouth, cryptocurrency adoption, technology adoption, online reviews
+- **DOI:** [10.1016/j.techsoc.2024.102724](https://doi.org/10.1016/j.techsoc.2024.102724)
+- **Themes:** online reviews and ewom, technology adoption and continuance
+- **Keywords:** electronic word of mouth, cryptocurrency adoption, technology adoption, online reviews
 - **Concepts studied:** argument quality, review consistency, review volume, expectations, adoption intentions, time spent online, shopping frequency
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
@@ -192,13 +203,15 @@
 ### [44] Leveraging online selling through social media influencers
 
 - **Department authors:** Raffaele Filieri
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Saleh Shuqair, Raffaele Filieri, Giampaolo Viglia, Anna S. Mattila, Diego Costa Pinto
 - **Year:** 2024
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114391
 - **Method:** experiment
 - **Setting:** social media marketing
-- **Topics:** social media marketing, influencer marketing, facial expressions, emotional contagion, endorsement types
+- **DOI:** [10.1016/j.jbusres.2023.114391](https://doi.org/10.1016/j.jbusres.2023.114391)
+- **Themes:** influencer marketing, social media marketing
+- **Keywords:** social media marketing, influencer marketing, facial expressions, emotional contagion, endorsement types
 - **Concepts studied:** facial expression (broad vs. slight smile), endorsement type (hedonic vs. utilitarian), emotional contagion, purchase intent, customer engagement
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
@@ -212,10 +225,11 @@
 - **All authors:** Riccardo Rialti, Raffaele Filieri
 - **Year:** 2024
 - **Published in:** Business Horizons
-- **DOI:** 10.1016/j.bushor.2024.04.003
 - **Method:** qualitative
 - **Setting:** Italian company, LEM Industries
-- **Topics:** agile leadership, digital transformation, leadership styles, organizational change
+- **DOI:** [10.1016/j.bushor.2024.04.003](https://doi.org/10.1016/j.bushor.2024.04.003)
+- **Themes:** digital transformation and organizational change
+- **Keywords:** agile leadership, digital transformation, leadership styles, organizational change
 - **Concepts studied:** agile leadership, digital transformation, strategic flexibility, knowledge management, dynamic capabilities
 - **Suitable for:** Leadership, Digital Transformation, Organizational Change
 
@@ -229,10 +243,11 @@
 - **All authors:** Fatemeh Barkhi, Sadra Ahmadi, Sajad Shokouhyar, Raffaele Filieri, Masoud Ramezaninia
 - **Year:** 2024
 - **Published in:** Heliyon
-- **DOI:** 10.1016/j.heliyon.2024.e40977
 - **Method:** mixed
 - **Setting:** refurbished electronics, social media data from X (formerly Twitter)
-- **Topics:** refurbished products, consumer attitudes, social media, consumer behaviour, sustainable consumption
+- **DOI:** [10.1016/j.heliyon.2024.e40977](https://doi.org/10.1016/j.heliyon.2024.e40977)
+- **Themes:** sustainability and pro-environmental behaviour, text analytics and nlp
+- **Keywords:** refurbished products, consumer attitudes, social media, consumer behaviour, sustainable consumption
 - **Concepts studied:** consumer attitudes, perceived value, brand reputation, price sensitivity, warranty, product quality, retailer reputation
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Sustainable Marketing
 
@@ -246,10 +261,11 @@
 - **All authors:** Wenshin Chen, Raffaele Filieri
 - **Year:** 2024
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2024.123529
 - **Method:** case study
 - **Setting:** small organizations
-- **Topics:** technology adoption, institutional theory, sme innovation, leapfrogging, digital transformation
+- **DOI:** [10.1016/j.techfore.2024.123529](https://doi.org/10.1016/j.techfore.2024.123529)
+- **Themes:** technology adoption and continuance, entrepreneurship and small business, digital transformation and organizational change
+- **Keywords:** technology adoption, institutional theory, sme innovation, leapfrogging, digital transformation
 - **Concepts studied:** institutional forces, innovation status, technology adoption process
 - **Suitable for:** Digital Marketing, Innovation Management, Strategic Management
 
@@ -263,10 +279,11 @@
 - **All authors:** Maleeha Shahid Sameeni, Faisal Qadeer, Wasim Ahmad, Raffaele Filieri
 - **Year:** 2024
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114469
 - **Method:** survey
 - **Setting:** unspecified, survey with 391 participants
-- **Topics:** brand hate, negative word-of-mouth, consumer behavior, personality traits
+- **DOI:** [10.1016/j.jbusres.2023.114469](https://doi.org/10.1016/j.jbusres.2023.114469)
+- **Themes:** brand relationships and brand equity
+- **Keywords:** brand hate, negative word-of-mouth, consumer behavior, personality traits
 - **Concepts studied:** brand hate, NeWOM intensity, boycott, brand sabotage, Big Five personality traits
 - **Suitable for:** Consumer Behaviour, Marketing Management, Digital Marketing
 
@@ -280,10 +297,11 @@
 - **All authors:** Chunyu Li, Yiheng Yu, Raffaele Filieri, Geng Cui
 - **Year:** 2024
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2024.105032
 - **Method:** mixed
 - **Setting:** hotel guest reviews
-- **Topics:** management response, word-of-mouth, abstract language, concrete language, customer satisfaction
+- **DOI:** [10.1016/j.tourman.2024.105032](https://doi.org/10.1016/j.tourman.2024.105032)
+- **Themes:** complaint handling and service recovery, online reviews and ewom, construal level and psychological distance, hospitality management
+- **Keywords:** management response, word-of-mouth, abstract language, concrete language, customer satisfaction
 - **Concepts studied:** perceived warmth, perceived competence, construal level
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Service Marketing
 
@@ -294,13 +312,15 @@
 ### [62] Understanding how virtuous lenders encourage support for peer-to-peer platforms’ prosocial initiatives
 
 - **Department authors:** Raffaele Filieri
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Giovanni Pino, Marta Nieto Garcia, Alessandro M. Peluso, Giampaolo Viglia, Raffaele Filieri
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114251
 - **Method:** experiment
 - **Setting:** peer-to-peer platforms
-- **Topics:** prosocial behavior, peer-to-peer platforms, virtuous lenders, charitable giving
+- **DOI:** [10.1016/j.jbusres.2023.114251](https://doi.org/10.1016/j.jbusres.2023.114251)
+- **Themes:** sharing economy and peer-to-peer platforms, csr and consumer ethics
+- **Keywords:** prosocial behavior, peer-to-peer platforms, virtuous lenders, charitable giving
 - **Concepts studied:** virtuousness, donation efficacy, moral disengagement, prosocial appeals
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Digital Marketing
 
@@ -314,10 +334,11 @@
 - **All authors:** Saleh Bazi, Raffaele Filieri, Matthew Gorton
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.113778
 - **Method:** mixed
 - **Setting:** luxury fashion brands
-- **Topics:** social media marketing, customer engagement, luxury brands, content marketing, brand love, entertainment
+- **DOI:** [10.1016/j.jbusres.2023.113778](https://doi.org/10.1016/j.jbusres.2023.113778)
+- **Themes:** social media marketing, luxury marketing, customer engagement and co-creation, brand relationships and brand equity
+- **Keywords:** social media marketing, customer engagement, luxury brands, content marketing, brand love, entertainment
 - **Concepts studied:** content aesthetic quality, customer engagement, entertainment, brand love, brand loyalty, celebrity endorsement
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Brand Management
 
@@ -331,10 +352,11 @@
 - **All authors:** Jianhong Gan, Si Shi, Raffaele Filieri, Wilson K.S. Leung
 - **Year:** 2023
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2023.104795
 - **Method:** experiment
 - **Setting:** tourism short videos
-- **Topics:** short video marketing, tourism promotion, visual perspective, message framing, construal level theory
+- **DOI:** [10.1016/j.tourman.2023.104795](https://doi.org/10.1016/j.tourman.2023.104795)
+- **Themes:** tourism and destination marketing, social media marketing, persuasion and message framing
+- **Keywords:** short video marketing, tourism promotion, visual perspective, message framing, construal level theory
 - **Concepts studied:** visual perspective, visual content, narration appeal, travel intention, imagery fluency, affect intensity
 - **Suitable for:** Tourism Marketing, Consumer Behaviour, Digital Marketing
 
@@ -348,10 +370,11 @@
 - **All authors:** Jing Luan, Raffaele Filieri, Jie Xiao, Qingqing Han, Bing Zhu, Tao Wang
 - **Year:** 2023
 - **Published in:** Information & Management
-- **DOI:** 10.1016/j.im.2022.103746
 - **Method:** experiment
 - **Setting:** green consumption, two studies using eye-tracking
-- **Topics:** green consumption, message framing, regulatory focus, self-construal, temporal distance
+- **DOI:** [10.1016/j.im.2022.103746](https://doi.org/10.1016/j.im.2022.103746)
+- **Themes:** persuasion and message framing, sustainability and pro-environmental behaviour, construal level and psychological distance
+- **Keywords:** green consumption, message framing, regulatory focus, self-construal, temporal distance
 - **Concepts studied:** regulatory focus, self-construal, temporal distance, message framing, visual attention
 - **Suitable for:** Consumer Behaviour, Marketing, Sustainability Marketing
 
@@ -365,10 +388,11 @@
 - **All authors:** Emanuele Mele, Raffaele Filieri, Manuela De Carlo
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.113931
 - **Method:** mixed
 - **Setting:** Milan and Paris destination marketing
-- **Topics:** crisis communication, social media marketing, destination marketing, tourism management, instagram marketing
+- **DOI:** [10.1016/j.jbusres.2023.113931](https://doi.org/10.1016/j.jbusres.2023.113931)
+- **Themes:** crisis communication and misinformation, social media marketing, tourism and destination marketing
+- **Keywords:** crisis communication, social media marketing, destination marketing, tourism management, instagram marketing
 - **Concepts studied:** visual categories, communication themes, social media engagement, destination image, pro-social behavior
 - **Suitable for:** Digital Marketing, Tourism Management, Marketing Communications
 
@@ -382,10 +406,11 @@
 - **All authors:** Raffaele Filieri, Elisabetta Raguseo, Francesco Galati
 - **Year:** 2023
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2023.103564
 - **Method:** modelling
 - **Setting:** london airbnb listings
-- **Topics:** peer-to-peer platforms, host cancellations, negative signals, occupancy rate, signaling theory
+- **DOI:** [10.1016/j.ijhm.2023.103564](https://doi.org/10.1016/j.ijhm.2023.103564)
+- **Themes:** sharing economy and peer-to-peer platforms, hospitality management
+- **Keywords:** peer-to-peer platforms, host cancellations, negative signals, occupancy rate, signaling theory
 - **Concepts studied:** cancellation rate, occupancy rate, host reputation, product involvement
 - **Suitable for:** Consumer Behaviour, Marketing Management, Service Marketing
 
@@ -399,10 +424,11 @@
 - **All authors:** David D'Acunto, Raffaele Filieri, Stefano Amato
 - **Year:** 2023
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2023.104776
 - **Method:** modelling
 - **Setting:** hotel online reviews, 150 countries
-- **Topics:** electronic word-of-mouth, environmental sustainability, hotel reviews, consumer behavior, green hotels
+- **DOI:** [10.1016/j.tourman.2023.104776](https://doi.org/10.1016/j.tourman.2023.104776)
+- **Themes:** online reviews and ewom, sustainability and pro-environmental behaviour, hospitality management
+- **Keywords:** electronic word-of-mouth, environmental sustainability, hotel reviews, consumer behavior, green hotels
 - **Concepts studied:** environmentally-framed reviews, rating score, reviewer country’s environmental performance, environmental culture
 - **Suitable for:** Sustainable Tourism, Hospitality Marketing, Consumer Behaviour
 
@@ -416,10 +442,11 @@
 - **All authors:** Pradeep Kautish, Sonal Purohit, Raffaele Filieri, Yogesh K. Dwivedi
 - **Year:** 2023
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2023.122407
 - **Method:** modelling
 - **Setting:** fashion shopping, online shoppers
-- **Topics:** voice assistants, fashion shopping, consumer motivations, awe experience, electronic word-of-mouth
+- **DOI:** [10.1016/j.techfore.2023.122407](https://doi.org/10.1016/j.techfore.2023.122407)
+- **Themes:** service robots and human-ai interaction, technology adoption and continuance
+- **Keywords:** voice assistants, fashion shopping, consumer motivations, awe experience, electronic word-of-mouth
 - **Concepts studied:** motivated consumer innovativeness, awe experience, electronic word-of-mouth, purchase intention
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Retail Management
 
@@ -433,10 +460,11 @@
 - **All authors:** Raffaele Filieri, Fulya Acikgoz, Hao Du
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.113774
 - **Method:** survey
 - **Setting:** hedonic and utilitarian products
-- **Topics:** electronic word-of-mouth, influencer marketing, content quality, source credibility, hedonic products, utilitarian products
+- **DOI:** [10.1016/j.jbusres.2023.113774](https://doi.org/10.1016/j.jbusres.2023.113774)
+- **Themes:** influencer marketing, online reviews and ewom
+- **Keywords:** electronic word-of-mouth, influencer marketing, content quality, source credibility, hedonic products, utilitarian products
 - **Concepts studied:** source expertise, source trustworthiness, source homophily, source popularity, content quality, behavioral intention
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
@@ -450,10 +478,11 @@
 - **All authors:** Mark Anthony Camilleri, Raffaele Filieri
 - **Year:** 2023
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2023.103575
 - **Method:** survey
 - **Setting:** hospitality services
-- **Topics:** online reviews, customer satisfaction, customer loyalty, information usefulness, service quality
+- **DOI:** [10.1016/j.ijhm.2023.103575](https://doi.org/10.1016/j.ijhm.2023.103575)
+- **Themes:** online reviews and ewom, customer satisfaction and loyalty, hospitality management
+- **Keywords:** online reviews, customer satisfaction, customer loyalty, information usefulness, service quality
 - **Concepts studied:** information quality, source credibility, information usefulness, customer satisfaction, customer loyalty
 - **Suitable for:** Consumer Behaviour, Marketing Management, Digital Marketing
 
@@ -467,10 +496,11 @@
 - **All authors:** Raffaele Filieri, Salma Alguezaui, Francesco Galati, Elisabetta Raguseo
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114128
 - **Method:** mixed
 - **Setting:** Airbnb accommodations
-- **Topics:** customer experience, sharing economy, peer-to-peer, text analytics, qualitative analysis
+- **DOI:** [10.1016/j.jbusres.2023.114128](https://doi.org/10.1016/j.jbusres.2023.114128)
+- **Themes:** sharing economy and peer-to-peer platforms, hospitality management, text analytics and nlp
+- **Keywords:** customer experience, sharing economy, peer-to-peer, text analytics, qualitative analysis
 - **Concepts studied:** customer experience, service quality, value co-creation, emotional experience, aesthetic experience
 - **Suitable for:** Consumer Behaviour, Service Marketing, Digital Marketing
 
@@ -481,13 +511,15 @@
 ### [79] Choosing the discount size in the software industry: How to incentivise the salesforce
 
 - **Department authors:** Raffaele Filieri
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Dominic Bergers, Mahsa Ghaffari, Giampaolo Viglia, Raffaele Filieri
 - **Year:** 2023
 - **Published in:** Industrial Marketing Management
-- **DOI:** 10.1016/j.indmarman.2023.02.002
 - **Method:** mixed
 - **Setting:** software industry
-- **Topics:** b2b sales, pricing strategy, sales incentives, anchoring effect
+- **DOI:** [10.1016/j.indmarman.2023.02.002](https://doi.org/10.1016/j.indmarman.2023.02.002)
+- **Themes:** b2b marketing and sales management, pricing and price perception
+- **Keywords:** b2b sales, pricing strategy, sales incentives, anchoring effect
 - **Concepts studied:** reference discount, discount level, monetary incentives, non-monetary incentives
 - **Suitable for:** Sales Management, Pricing Strategy, Industrial Marketing
 
@@ -501,10 +533,11 @@
 - **All authors:** Raffaele Filieri, Francesco Luigi Milone, Emilio Paolucci, Elisabetta Raguseo
 - **Year:** 2023
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2023.103461
 - **Method:** modelling
 - **Setting:** airbnb rentals, italy
-- **Topics:** covid-19, consumer behavior, airbnb, psychological distance, spatial distance
+- **DOI:** [10.1016/j.ijhm.2023.103461](https://doi.org/10.1016/j.ijhm.2023.103461)
+- **Themes:** sharing economy and peer-to-peer platforms, hospitality management, construal level and psychological distance
+- **Keywords:** covid-19, consumer behavior, airbnb, psychological distance, spatial distance
 - **Concepts studied:** price premium, spatial distance, social distance, psychological distance
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Retail Management
 
@@ -518,10 +551,11 @@
 - **All authors:** George Onofrei, Raffaele Filieri, Lorraine Kennedy
 - **Year:** 2022
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2021.12.031
 - **Method:** modelling
 - **Setting:** social media platforms (Facebook and Instagram)
-- **Topics:** social media, consumer behaviour, purchase intention, behavioural engagement, value co-creation
+- **DOI:** [10.1016/j.jbusres.2021.12.031](https://doi.org/10.1016/j.jbusres.2021.12.031)
+- **Themes:** social media marketing, customer engagement and co-creation
+- **Keywords:** social media, consumer behaviour, purchase intention, behavioural engagement, value co-creation
 - **Concepts studied:** purchase intention, behavioural engagement, source credibility, source homophily, content quality
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
@@ -535,10 +569,11 @@
 - **All authors:** Pallavi Singh, Hillol Bala, Bidit Lal Dey, Raffaele Filieri
 - **Year:** 2022
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2022.07.002
 - **Method:** survey
 - **Setting:** enforced remote work, covid-19 pandemic
-- **Topics:** remote work, technostress, digital platforms, wellbeing, technology exhaustion
+- **DOI:** [10.1016/j.jbusres.2022.07.002](https://doi.org/10.1016/j.jbusres.2022.07.002)
+- **Themes:** digital wellbeing and consumer vulnerability
+- **Keywords:** remote work, technostress, digital platforms, wellbeing, technology exhaustion
 - **Concepts studied:** technostress, technology exhaustion, subjective wellbeing, remote working experience
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Organizational Behaviour
 
@@ -552,10 +587,11 @@
 - **All authors:** Shuyang Li, Yichuan Wang, Raffaele Filieri, Yuzhen Zhu
 - **Year:** 2022
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2021.104485
 - **Method:** qualitative
 - **Setting:** tourism sector, COVID-19 crisis
-- **Topics:** crisis communication, consumer emotion, social media, tourism crisis, signalling theory
+- **DOI:** [10.1016/j.tourman.2021.104485](https://doi.org/10.1016/j.tourman.2021.104485)
+- **Themes:** crisis communication and misinformation, tourism and destination marketing, social media marketing
+- **Keywords:** crisis communication, consumer emotion, social media, tourism crisis, signalling theory
 - **Concepts studied:** COVID-19 response strategies, linguistic cues, positive emotions
 - **Suitable for:** Tourism Management, Marketing, Crisis Communication
 
@@ -569,10 +605,11 @@
 - **All authors:** Maleeha Shahid Sameeni, Wasim Ahmad, Raffaele Filieri
 - **Year:** 2022
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2021.12.019
 - **Method:** survey
 - **Setting:** consumer behaviour, hedonic and utilitarian products
-- **Topics:** brand betrayal, post-purchase regret, hedonic products, utilitarian products, negative word-of-mouth
+- **DOI:** [10.1016/j.jbusres.2021.12.019](https://doi.org/10.1016/j.jbusres.2021.12.019)
+- **Themes:** brand relationships and brand equity, consumer judgment and evaluation
+- **Keywords:** brand betrayal, post-purchase regret, hedonic products, utilitarian products, negative word-of-mouth
 - **Concepts studied:** post-purchase regret, brand betrayal, regret regulation, brand avoidance, negative word-of-mouth, vindictive complaining
 - **Suitable for:** Consumer Behaviour, Marketing Management, Retail Management
 
@@ -586,10 +623,11 @@
 - **All authors:** Raffaele Filieri, Zhibin Lin, Giovanni Pino, Salma Alguezaui, Alessandro Inversini
 - **Year:** 2021
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2021.06.055
 - **Method:** mixed
 - **Setting:** tourism destinations
-- **Topics:** ewom, visual cues, tourism, consumer behavior
+- **DOI:** [10.1016/j.jbusres.2021.06.055](https://doi.org/10.1016/j.jbusres.2021.06.055)
+- **Themes:** online reviews and ewom, tourism and destination marketing
+- **Keywords:** ewom, visual cues, tourism, consumer behavior
 - **Concepts studied:** information quality, popularity cues, performance cues, user-generated pictures
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Tourism Management
 
@@ -603,10 +641,11 @@
 - **All authors:** Raffaele Filieri, Francesco Galati, Elisabetta Raguseo
 - **Year:** 2021
 - **Published in:** Computers in Human Behavior
-- **DOI:** 10.1016/j.chb.2020.106527
 - **Method:** regression analysis
 - **Setting:** hotel industry, online reviews from TripAdvisor
-- **Topics:** online reviews, ewom, service attributes, hotel ratings, text analytics
+- **DOI:** [10.1016/j.chb.2020.106527](https://doi.org/10.1016/j.chb.2020.106527)
+- **Themes:** online reviews and ewom, text analytics and nlp, hospitality management
+- **Keywords:** online reviews, ewom, service attributes, hotel ratings, text analytics
 - **Concepts studied:** review helpfulness, extreme ratings, hotel attributes, service category
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Services Marketing
 
@@ -620,10 +659,11 @@
 - **All authors:** Yogesh K. Dwivedi, Elvira Ismagilova, D. Laurie Hughes, Jamie Carlson, Raffaele Filieri, Jenna Jacobson, Varsha Jain, Heikki Karjaluoto, Hajer Kefi, Anjala S. Krishen, Vikram Kumar, Mohammad M. Rahman, Ramakrishnan Raman, Philipp A. Rauschnabel, Jennifer Rowley, Jari Salo, Gina A. Tran, Yichuan Wang
 - **Year:** 2021
 - **Published in:** International Journal of Information Management
-- **DOI:** 10.1016/j.ijinfomgt.2020.102168
 - **Method:** conceptual
 - **Setting:** digital and social media marketing
-- **Topics:** digital marketing, social media marketing, ewom, artificial intelligence, mobile marketing, ethical issues
+- **DOI:** [10.1016/j.ijinfomgt.2020.102168](https://doi.org/10.1016/j.ijinfomgt.2020.102168)
+- **Themes:** digital marketing strategy, social media marketing
+- **Keywords:** digital marketing, social media marketing, ewom, artificial intelligence, mobile marketing, ethical issues
 - **Concepts studied:** consumer behavior, brand awareness, electronic word-of-mouth, online brand presence
 - **Suitable for:** Digital Marketing, Social Media Marketing, Consumer Behaviour
 
@@ -637,10 +677,11 @@
 - **All authors:** Min Yan, Raffaele Filieri, Elisabetta Raguseo, Matthew Gorton
 - **Year:** 2021
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2021.120644
 - **Method:** modelling
 - **Setting:** health app users in China
-- **Topics:** health apps, mobile health, continuance intention, behavior change, technology adoption
+- **DOI:** [10.1016/j.techfore.2021.120644](https://doi.org/10.1016/j.techfore.2021.120644)
+- **Themes:** technology adoption and continuance, health and healthcare
+- **Keywords:** health apps, mobile health, continuance intention, behavior change, technology adoption
 - **Concepts studied:** continuance intention, perceived usefulness, perceived ease of use, flow experience, health consciousness, behavior change techniques, satisfaction, subjective norms
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Health Marketing
 
@@ -654,10 +695,11 @@
 - **All authors:** Min Yan, Raffaele Filieri, Matthew Gorton
 - **Year:** 2021
 - **Published in:** International Journal of Information Management
-- **DOI:** 10.1016/j.ijinfomgt.2021.102315
 - **Method:** review
 - **Setting:** systematic literature review of online technologies
-- **Topics:** technology continuance, online technologies, systematic literature review, user intention
+- **DOI:** [10.1016/j.ijinfomgt.2021.102315](https://doi.org/10.1016/j.ijinfomgt.2021.102315)
+- **Themes:** technology adoption and continuance
+- **Keywords:** technology continuance, online technologies, systematic literature review, user intention
 - **Concepts studied:** continuance intention, expectation confirmation, technology acceptance, psychological factors, technological factors, social factors, behavioral factors
 - **Suitable for:** Information Systems, Digital Marketing, Consumer Behaviour
 
@@ -671,10 +713,11 @@
 - **All authors:** Raffaele Filieri, Dorothy A. Yen, Qionglei Yu
 - **Year:** 2021
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2021.104291
 - **Method:** mixed
 - **Setting:** Instagram, London
-- **Topics:** destination brand love, social media, instagram, visual content analysis, emotional attachment
+- **DOI:** [10.1016/j.tourman.2021.104291](https://doi.org/10.1016/j.tourman.2021.104291)
+- **Themes:** tourism and destination marketing, social media marketing, brand relationships and brand equity
+- **Keywords:** destination brand love, social media, instagram, visual content analysis, emotional attachment
 - **Concepts studied:** destination brand love, emotional solidarity, positive emotions, destination attributes
 - **Suitable for:** Tourism Management, Marketing, Consumer Behaviour
 
@@ -688,10 +731,11 @@
 - **All authors:** Ana Javornik, Raffaele Filieri, Ralph Gumann
 - **Year:** 2020
 - **Published in:** Journal of Interactive Marketing
-- **DOI:** 10.1016/j.intmar.2020.02.002
 - **Method:** experiment
 - **Setting:** social media complaint handling
-- **Topics:** social media, complaint handling, customer service, signaling theory, justice theory
+- **DOI:** [10.1016/j.intmar.2020.02.002](https://doi.org/10.1016/j.intmar.2020.02.002)
+- **Themes:** complaint handling and service recovery, social media marketing
+- **Keywords:** social media, complaint handling, customer service, signaling theory, justice theory
 - **Concepts studied:** conversational human voice, reply length, interactional justice, procedural justice, corporate image, word-of-mouth intention
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
@@ -705,10 +749,11 @@
 - **All authors:** Lamberto Zollo, Raffaele Filieri, Riccardo Rialti, Sukki Yoon
 - **Year:** 2020
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2020.05.001
 - **Method:** modelling
 - **Setting:** luxury fashion brands, millennials following brands on social media
-- **Topics:** social media marketing, brand equity, luxury brands, brand experience, consumer benefits
+- **DOI:** [10.1016/j.jbusres.2020.05.001](https://doi.org/10.1016/j.jbusres.2020.05.001)
+- **Themes:** social media marketing, brand relationships and brand equity, luxury marketing
+- **Keywords:** social media marketing, brand equity, luxury brands, brand experience, consumer benefits
 - **Concepts studied:** social media marketing (SMM), consumer-based brand equity (CBBE), cognitive benefits, personal integrative benefits, social integrative benefits, hedonic benefits, emotional brand experience, rational brand experience
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Management
 
@@ -722,10 +767,11 @@
 - **All authors:** Denghua Yuan, Zhibin Lin, Raffaele Filieri, Ran Liu, Mengqin Zheng
 - **Year:** 2020
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2020.04.044
 - **Method:** survey
 - **Setting:** Samsung Galaxy Note 7 crisis, China
-- **Topics:** product harm crisis, online brand community, consumer forgiveness, crisis management, digital marketing
+- **DOI:** [10.1016/j.jbusres.2020.04.044](https://doi.org/10.1016/j.jbusres.2020.04.044)
+- **Themes:** crisis communication and misinformation, customer engagement and co-creation
+- **Keywords:** product harm crisis, online brand community, consumer forgiveness, crisis management, digital marketing
 - **Concepts studied:** online brand community engagement, super-recovery effort, forgiveness, repurchase intention
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Crisis Communication
 
@@ -739,10 +785,11 @@
 - **All authors:** Saleh Bazi, Raffaele Filieri, Matthew Gorton
 - **Year:** 2020
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2020.02.032
 - **Method:** qualitative
 - **Setting:** luxury brands on social media
-- **Topics:** luxury brands, social media, consumer engagement, brand motivation, social sharing
+- **DOI:** [10.1016/j.jbusres.2020.02.032](https://doi.org/10.1016/j.jbusres.2020.02.032)
+- **Themes:** luxury marketing, social media marketing, customer engagement and co-creation
+- **Keywords:** luxury brands, social media, consumer engagement, brand motivation, social sharing
 - **Concepts studied:** cognitive engagement, emotional engagement, behavioral engagement, brand love, self-brand connection, brand usage intention
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Luxury Brand Management
 
@@ -756,10 +803,11 @@
 - **All authors:** Raffaele Filieri, Elisabetta Raguseo, Claudio Vitari
 - **Year:** 2019
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2018.07.013
 - **Method:** survey
 - **Setting:** hotel online reviews
-- **Topics:** online reviews, negative reviews, review helpfulness, consumer behavior, hotel reviews
+- **DOI:** [10.1016/j.ijhm.2018.07.013](https://doi.org/10.1016/j.ijhm.2018.07.013)
+- **Themes:** online reviews and ewom, hospitality management
+- **Keywords:** online reviews, negative reviews, review helpfulness, consumer behavior, hotel reviews
 - **Concepts studied:** review helpfulness, extremely negative ratings, review length, review readability, reviewer expertise, reviewer identity disclosure
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Hospitality Management
 
@@ -773,10 +821,11 @@
 - **All authors:** Raffaele Filieri, Elisabetta Raguseo, Claudio Vitari
 - **Year:** 2018
 - **Published in:** Computers in Human Behavior
-- **DOI:** 10.1016/j.chb.2018.05.042
 - **Method:** modelling
 - **Setting:** 90 French hotels from TripAdvisor.com
-- **Topics:** online reviews, extreme ratings, hotel reviews, consumer behaviour, e-word-of-mouth
+- **DOI:** [10.1016/j.chb.2018.05.042](https://doi.org/10.1016/j.chb.2018.05.042)
+- **Themes:** online reviews and ewom, hospitality management
+- **Keywords:** online reviews, extreme ratings, hotel reviews, consumer behaviour, e-word-of-mouth
 - **Concepts studied:** review helpfulness, extreme ratings, review length, hotel size, reviewer’s country of origin
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Tourism Management
 
@@ -790,10 +839,11 @@
 - **All authors:** Raffaele Filieri, Charles F. Hofacker, Salma Alguezaui
 - **Year:** 2018
 - **Published in:** Computers in Human Behavior
-- **DOI:** 10.1016/j.chb.2017.10.039
 - **Method:** survey
 - **Setting:** online consumer reviews
-- **Topics:** online consumer reviews, information diagnosticity, e-word-of-mouth, information quality, consumer behaviour
+- **DOI:** [10.1016/j.chb.2017.10.039](https://doi.org/10.1016/j.chb.2017.10.039)
+- **Themes:** online reviews and ewom
+- **Keywords:** online consumer reviews, information diagnosticity, e-word-of-mouth, information quality, consumer behaviour
 - **Concepts studied:** review relevancy, review factuality, review currency, source credibility, ranking score, information diagnosticity, consumer involvement
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
@@ -807,10 +857,11 @@
 - **All authors:** Raffaele Filieri, Fraser McLeay, Bruce Tsui, Zhibin Lin
 - **Year:** 2018
 - **Published in:** Information & Management
-- **DOI:** 10.1016/j.im.2018.04.010
 - **Method:** survey
 - **Setting:** tourism services
-- **Topics:** electronic word of mouth, online reviews, information helpfulness, purchase intention, dual process theory
+- **DOI:** [10.1016/j.im.2018.04.010](https://doi.org/10.1016/j.im.2018.04.010)
+- **Themes:** online reviews and ewom
+- **Keywords:** electronic word of mouth, online reviews, information helpfulness, purchase intention, dual process theory
 - **Concepts studied:** information helpfulness, purchase intention, popularity signals, source homophily, source expertise, trustworthiness
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Services Marketing
 

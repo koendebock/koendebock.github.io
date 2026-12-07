@@ -5,13 +5,15 @@
 ### [43] Package-free products: How to improve pro-environmental buying behaviors among consumers
 
 - **Department authors:** Cindy Lombart
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Francesca De Canio, Giampaolo Viglia, Cindy Lombart
 - **Year:** 2024
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2023.122995
 - **Method:** mixed
 - **Setting:** French and Italian consumers
-- **Topics:** sustainable consumption, package-free products, consumer behavior, environmental concern
+- **DOI:** [10.1016/j.techfore.2023.122995](https://doi.org/10.1016/j.techfore.2023.122995)
+- **Themes:** sustainability and pro-environmental behaviour
+- **Keywords:** sustainable consumption, package-free products, consumer behavior, environmental concern
 - **Concepts studied:** environmental concern, purchase intention, personal norms, social norms, willingness to pay
 - **Suitable for:** Consumer Behaviour, Sustainable Marketing, Retail Management
 
@@ -25,10 +27,11 @@
 - **All authors:** Cindy G. Grappe, Cindy Lombart, Didier Louis, Fabien Durif
 - **Year:** 2022
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2021.102893
 - **Method:** survey
 - **Setting:** personal care product market
-- **Topics:** clean labeling, personal care, message framing, health claims, environmental claims
+- **DOI:** [10.1016/j.jretconser.2021.102893](https://doi.org/10.1016/j.jretconser.2021.102893)
+- **Themes:** persuasion and message framing, sustainability and pro-environmental behaviour
+- **Keywords:** clean labeling, personal care, message framing, health claims, environmental claims
 - **Concepts studied:** attitude, purchase intention, claim credibility, personal concerns (health, environment), behavioral intention
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Retail Management
 
@@ -42,10 +45,11 @@
 - **All authors:** Didier Louis, Cindy Lombart, Fabien Durif
 - **Year:** 2021
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2021.102499
 - **Method:** survey
 - **Setting:** grocery stores, convenience store
-- **Topics:** sustainable consumption, packaging-free products, consumer loyalty, perceived proximity, retail marketing
+- **DOI:** [10.1016/j.jretconser.2021.102499](https://doi.org/10.1016/j.jretconser.2021.102499)
+- **Themes:** sustainability and pro-environmental behaviour, retailing and store management, customer satisfaction and loyalty
+- **Keywords:** sustainable consumption, packaging-free products, consumer loyalty, perceived proximity, retail marketing
 - **Concepts studied:** perceived proximity (identity, process, relational), transactional loyalty (satisfaction–loyalty), relational loyalty (satisfaction–trust–loyalty)
 - **Suitable for:** Retail Management, Consumer Behaviour, Marketing Management
 
@@ -59,10 +63,11 @@
 - **All authors:** Rémi Mencarelli, Arnaud Rivière, Cindy Lombart
 - **Year:** 2021
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2021.102674
 - **Method:** longitudinal
 - **Setting:** newspaper industry
-- **Topics:** omnichannel strategy, digital information product, e-channel, customer value, channel combinations
+- **DOI:** [10.1016/j.jretconser.2021.102674](https://doi.org/10.1016/j.jretconser.2021.102674)
+- **Themes:** omnichannel retailing and e-commerce, customer satisfaction and loyalty
+- **Keywords:** omnichannel strategy, digital information product, e-channel, customer value, channel combinations
 - **Concepts studied:** perceived value, sacrifices, channel similarity, omnichannel integration quality
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Retail Management
 
@@ -76,10 +81,11 @@
 - **All authors:** Gervaise Debucquet, Cindy Lombart, Blandine Labbé-Pinlon
 - **Year:** 2021
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2021.102673
 - **Method:** qualitative
 - **Setting:** French consumers and abnormal fruits and vegetables
-- **Topics:** food identity, sustainable consumption, consumer behaviour, food waste
+- **DOI:** [10.1016/j.jretconser.2021.102673](https://doi.org/10.1016/j.jretconser.2021.102673)
+- **Themes:** food waste and sustainable food, consumer identity and family
+- **Keywords:** food identity, sustainable consumption, consumer behaviour, food waste
 - **Concepts studied:** self-identity, food identity, representations of consumers, attitudes towards imperfect produce
 - **Suitable for:** Consumer Behaviour, Marketing, Sustainability Marketing
 
@@ -93,10 +99,11 @@
 - **All authors:** Cindy Lombart, Elena Millan, Jean-Marie Normand, Adrien Verhulst, Blandine Labbé-Pinlon, Guillaume Moreau
 - **Year:** 2020
 - **Published in:** Computers in Human Behavior
-- **DOI:** 10.1016/j.chb.2020.106374
 - **Method:** experiment
 - **Setting:** fruit and vegetable shopping
-- **Topics:** virtual reality, consumer behavior, food shopping, store environment, purchase intention
+- **DOI:** [10.1016/j.chb.2020.106374](https://doi.org/10.1016/j.chb.2020.106374)
+- **Themes:** virtual reality and the metaverse, retailing and store management, consumer judgment and evaluation
+- **Keywords:** virtual reality, consumer behavior, food shopping, store environment, purchase intention
 - **Concepts studied:** perceived appearance, perceived quality, price fairness, purchase behavior, extrinsic cues, intrinsic cues
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing Research
 
@@ -110,10 +117,11 @@
 - **All authors:** Cindy Lombart, Elena Millan, Jean-Marie Normand, Adrien Verhulst, Blandine Labbé-Pinlon, Guillaume Moreau
 - **Year:** 2019
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2019.01.010
 - **Method:** experiment
 - **Setting:** immersive virtual reality grocery store
-- **Topics:** food waste, consumer perceptions, purchase behavior, virtual reality, imperfect produce
+- **DOI:** [10.1016/j.jretconser.2019.01.010](https://doi.org/10.1016/j.jretconser.2019.01.010)
+- **Themes:** food waste and sustainable food, virtual reality and the metaverse, retailing and store management, consumer judgment and evaluation
+- **Keywords:** food waste, consumer perceptions, purchase behavior, virtual reality, imperfect produce
 - **Concepts studied:** appearance perceptions, quality perceptions, price fairness, purchase intentions, shape abnormality
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing
 
@@ -127,10 +135,11 @@
 - **All authors:** Didier Louis, Cindy Lombart
 - **Year:** 2018
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2018.01.006
 - **Method:** experiment
 - **Setting:** French retail, experimental study
-- **Topics:** food waste, consumer perception, corporate social responsibility, retail marketing, suboptimal produce
+- **DOI:** [10.1016/j.jretconser.2018.01.006](https://doi.org/10.1016/j.jretconser.2018.01.006)
+- **Themes:** food waste and sustainable food, retailing and store management, csr and consumer ethics
+- **Keywords:** food waste, consumer perception, corporate social responsibility, retail marketing, suboptimal produce
 - **Concepts studied:** retailer legitimacy, message credibility, attitude toward the ad, CSR policy, trust in the retailer, price image
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing Communications
 
@@ -144,10 +153,11 @@
 - **All authors:** Cindy Lombart, Blandine Labbé-Pinlon, Marc Filser, Blandine Antéblian, Didier Louis
 - **Year:** 2018
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2018.02.002
 - **Method:** survey
 - **Setting:** grocery stores, two stores in France
-- **Topics:** regional products, product assortment, visual merchandising, retailer image, consumer loyalty
+- **DOI:** [10.1016/j.jretconser.2018.02.002](https://doi.org/10.1016/j.jretconser.2018.02.002)
+- **Themes:** retailing and store management, customer satisfaction and loyalty
+- **Keywords:** regional products, product assortment, visual merchandising, retailer image, consumer loyalty
 - **Concepts studied:** regional products assortment, visual merchandising, retailer's local image, loyalty toward regional products, loyalty toward the store
 - **Suitable for:** Retail Management, Consumer Behaviour, Marketing
 
@@ -161,10 +171,11 @@
 - **All authors:** Florence Charton-Vachet, Cindy Lombart
 - **Year:** 2018
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2018.03.016
 - **Method:** survey
 - **Setting:** French consumers, supermarket setting
-- **Topics:** regional branding, place attachment, consumer behavior, regional identity, brand trust
+- **DOI:** [10.1016/j.jretconser.2018.03.016](https://doi.org/10.1016/j.jretconser.2018.03.016)
+- **Themes:** brand relationships and brand equity, consumer identity and family
+- **Keywords:** regional branding, place attachment, consumer behavior, regional identity, brand trust
 - **Concepts studied:** regional belonging, trust, attachment, affective commitment, attitude, behavioral intentions
 - **Suitable for:** Consumer Behaviour, Marketing, Retail Management
 
@@ -178,10 +189,11 @@
 - **All authors:** Rémi Mencarelli, Cindy Lombart
 - **Year:** 2017
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2017.04.008
 - **Method:** survey
 - **Setting:** retail setting
-- **Topics:** customer loyalty, perceived value, repurchase behavior, customer satisfaction
+- **DOI:** [10.1016/j.jretconser.2017.04.008](https://doi.org/10.1016/j.jretconser.2017.04.008)
+- **Themes:** customer satisfaction and loyalty, retailing and store management
+- **Keywords:** customer loyalty, perceived value, repurchase behavior, customer satisfaction
 - **Concepts studied:** perceived value, satisfaction, attitudinal loyalty, behavioral loyalty
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing Management
 
@@ -195,10 +207,11 @@
 - **All authors:** Cindy Lombart, Didier Louis
 - **Year:** 2015
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2015.09.002
 - **Method:** survey
 - **Setting:** French grocery retail
-- **Topics:** retailer personality, private brands, consumer trust, brand loyalty, corporate social responsibility
+- **DOI:** [10.1016/j.jretconser.2015.09.002](https://doi.org/10.1016/j.jretconser.2015.09.002)
+- **Themes:** retailing and store management, brand relationships and brand equity, customer satisfaction and loyalty
+- **Keywords:** retailer personality, private brands, consumer trust, brand loyalty, corporate social responsibility
 - **Concepts studied:** retailer personality traits (introversion, conscientiousness, agreeableness, sophistication, disingenuousness), trust in private brand, attitude toward private brand, loyalty to the retailer
 - **Suitable for:** Retail Management, Consumer Behaviour, Marketing Management
 
@@ -212,10 +225,11 @@
 - **All authors:** Cindy Lombart, Didier Louis, Blandine Labbé-Pinlon
 - **Year:** 2015
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2015.09.001
 - **Method:** experiment
 - **Setting:** french retail, store laboratory
-- **Topics:** price image, consumer satisfaction, consumer trust, retail marketing, consumer behavior
+- **DOI:** [10.1016/j.jretconser.2015.09.001](https://doi.org/10.1016/j.jretconser.2015.09.001)
+- **Themes:** pricing and price perception, retailing and store management, customer satisfaction and loyalty
+- **Keywords:** price image, consumer satisfaction, consumer trust, retail marketing, consumer behavior
 - **Concepts studied:** price image, satisfaction, trust, attitude, behavioral intentions, price conscientiousness, retailer motives, retailer familiarity
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing Management
 
@@ -229,10 +243,11 @@
 - **All authors:** Cindy Lombart, Didier Louis
 - **Year:** 2014
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2013.11.009
 - **Method:** modelling
 - **Setting:** French grocery retail
-- **Topics:** retailer personality, corporate social responsibility, price image, consumer satisfaction, consumer trust, consumer loyalty
+- **DOI:** [10.1016/j.jretconser.2013.11.009](https://doi.org/10.1016/j.jretconser.2013.11.009)
+- **Themes:** retailing and store management, csr and consumer ethics, customer satisfaction and loyalty, pricing and price perception
+- **Keywords:** retailer personality, corporate social responsibility, price image, consumer satisfaction, consumer trust, consumer loyalty
 - **Concepts studied:** retailer personality, corporate social responsibility, price image, consumer satisfaction, consumer trust, consumer loyalty, agreeableness, sophistication, conscientiousness, disingenuousness, introversion
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing Management
 

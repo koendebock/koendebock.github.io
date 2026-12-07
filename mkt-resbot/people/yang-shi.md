@@ -8,10 +8,11 @@
 - **All authors:** Dalei Yu, Nian-Sheng Tang, Yang Shi
 - **Year:** 2025
 - **Published in:** International Journal of Forecasting
-- **DOI:** 10.1016/j.ijforecast.2024.06.005
 - **Method:** modelling
 - **Setting:** television viewers’ binary decision sequence
-- **Topics:** panel data, forecasting, model aggregation, exponential family, statistical modelling
+- **DOI:** [10.1016/j.ijforecast.2024.06.005](https://doi.org/10.1016/j.ijforecast.2024.06.005)
+- **Themes:** business analytics and machine learning
+- **Keywords:** panel data, forecasting, model aggregation, exponential family, statistical modelling
 - **Concepts studied:** conditional mean, cumulative risk, correlation structure, canonical parameter
 - **Suitable for:** Time Series Analysis, Statistical Modelling, Econometrics
 
@@ -25,10 +26,11 @@
 - **All authors:** Yang Shi, Yuqing Yang, Lianlian Song
 - **Year:** 2024
 - **Published in:** Electronic Commerce Research and Applications
-- **DOI:** 10.1016/j.elerap.2024.101443
 - **Method:** modelling
 - **Setting:** Hong Kong, TV and online video viewing data
-- **Topics:** multiscreen viewing, sequential viewing, advertising, consumer behavior, media consumption
+- **DOI:** [10.1016/j.elerap.2024.101443](https://doi.org/10.1016/j.elerap.2024.101443)
+- **Themes:** advertising and media, business analytics and machine learning
+- **Keywords:** multiscreen viewing, sequential viewing, advertising, consumer behavior, media consumption
 - **Concepts studied:** sequential multiscreen viewing frequency, device concentration ratio, media factors, audience factors
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Analytics
 
@@ -42,10 +44,11 @@
 - **All authors:** Lianlian Song, Yang Shi, Geoffrey Kwok Fai Tso, Hing Po Lo
 - **Year:** 2021
 - **Published in:** International Journal of Forecasting
-- **DOI:** 10.1016/j.ijforecast.2020.06.002
 - **Method:** modelling
 - **Setting:** hong kong tv industry
-- **Topics:** tv ratings, dynamic models, forecasting, viewing behavior
+- **DOI:** [10.1016/j.ijforecast.2020.06.002](https://doi.org/10.1016/j.ijforecast.2020.06.002)
+- **Themes:** advertising and media, business analytics and machine learning
+- **Keywords:** tv ratings, dynamic models, forecasting, viewing behavior
 - **Concepts studied:** tv ratings, viewing records, quality assessment, assessment variance
 - **Suitable for:** Marketing Analytics, Consumer Behaviour, Marketing Modelling
 
@@ -59,10 +62,11 @@
 - **All authors:** Yang Shi, Ying Zhao
 - **Year:** 2019
 - **Published in:** Journal of Interactive Marketing
-- **DOI:** 10.1016/j.intmar.2019.05.005
 - **Method:** modelling
 - **Setting:** Hong Kong television commercial slot auctions
-- **Topics:** auction design, tv advertising, willingness to pay, bidding strategy
+- **DOI:** [10.1016/j.intmar.2019.05.005](https://doi.org/10.1016/j.intmar.2019.05.005)
+- **Themes:** advertising and media, pricing and price perception
+- **Keywords:** auction design, tv advertising, willingness to pay, bidding strategy
 - **Concepts studied:** willingness to pay (WTP), commercial slot valuation, bidding experience, auction environment, bidder surplus
 - **Suitable for:** Marketing Strategy, Pricing Strategy, Digital Marketing
 

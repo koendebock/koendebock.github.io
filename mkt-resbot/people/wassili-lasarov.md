@@ -8,10 +8,11 @@
 - **All authors:** Wassili Lasarov, Stefan Hoffmann, Yogesh K. Dwivedi
 - **Year:** 2026
 - **Published in:** Technology in Society
-- **DOI:** 10.1016/j.techsoc.2026.103220
 - **Method:** survey
 - **Setting:** survey study with 638 participants, 3-month follow-up
-- **Topics:** generative ai, conversational ai, parasocial interaction, technology adoption, responsible innovation
+- **DOI:** [10.1016/j.techsoc.2026.103220](https://doi.org/10.1016/j.techsoc.2026.103220)
+- **Themes:** artificial intelligence and generative ai, technology adoption and continuance, service robots and human-ai interaction
+- **Keywords:** generative ai, conversational ai, parasocial interaction, technology adoption, responsible innovation
 - **Concepts studied:** functional value, parasocial value, adoption intention, personality traits, trust in genai
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Technology Management
 
@@ -22,13 +23,15 @@
 ### [2] Validating tourism modeling with real data
 
 - **Department authors:** Wassili Lasarov
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Massimiliano Ferrara, Wassili Lasarov, Giampaolo Viglia
 - **Year:** 2026
 - **Published in:** Annals of Tourism Research
-- **DOI:** 10.1016/j.annals.2026.104130
 - **Method:** modelling
 - **Setting:** Aosta Valley, Italy, sensor-based monitoring
-- **Topics:** tourism forecasting, behavioral monitoring, data validation, tourism modeling
+- **DOI:** [10.1016/j.annals.2026.104130](https://doi.org/10.1016/j.annals.2026.104130)
+- **Themes:** research methods, tourism and destination marketing
+- **Keywords:** tourism forecasting, behavioral monitoring, data validation, tourism modeling
 - **Concepts studied:** vehicle flows, tourist categories, behavioral data, stated intentions
 - **Suitable for:** Tourism Management, Marketing Analytics, Research Methods
 
@@ -42,10 +45,11 @@
 - **All authors:** Wassili Lasarov, Stefan Hoffmann
 - **Year:** 2026
 - **Published in:** Technology in Society
-- **DOI:** 10.1016/j.techsoc.2025.103118
 - **Method:** conceptual
 - **Setting:** various global contexts, 2022-2025
-- **Topics:** rapid innovation, technology acceptance, crisis innovation, social influence, trust in government
+- **DOI:** [10.1016/j.techsoc.2025.103118](https://doi.org/10.1016/j.techsoc.2025.103118)
+- **Themes:** technology adoption and continuance
+- **Keywords:** rapid innovation, technology acceptance, crisis innovation, social influence, trust in government
 - **Concepts studied:** perceived vulnerability, threat appraisal, coping appraisal, trust in government, ambiguity aversion
 - **Suitable for:** Consumer Behaviour, Technology Management, Marketing and Innovation
 
@@ -59,10 +63,11 @@
 - **All authors:** Ipek N. Nibat, Olivier Trendel, Robert Mai, Tinka Krüger, Wassili Lasarov, Stefan Hoffmann
 - **Year:** 2026
 - **Published in:** International Journal of Research in Marketing
-- **DOI:** 10.1016/j.ijresmar.2026.03.007
 - **Method:** experiment
 - **Setting:** corporate misinformation, five studies (N=4337)
-- **Topics:** misinformation, brand reputation, fact-checking, illusory truth effect, correction effects
+- **DOI:** [10.1016/j.ijresmar.2026.03.007](https://doi.org/10.1016/j.ijresmar.2026.03.007)
+- **Themes:** crisis communication and misinformation, persuasion and message framing
+- **Keywords:** misinformation, brand reputation, fact-checking, illusory truth effect, correction effects
 - **Concepts studied:** belief in misinformation, brand evaluations, correction labels, brand familiarity
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Digital Marketing
 
@@ -73,13 +78,15 @@
 ### [29] How practitioners can leverage GenAI to bridge the research-practice gap
 
 - **Department authors:** Wassili Lasarov, Melanie Trabandt
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Wassili Lasarov, Melanie Trabandt, Stefan Hoffmann, Giampaolo Viglia
 - **Year:** 2025
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2025.105309
 - **Method:** review
 - **Setting:** tourism and hospitality
-- **Topics:** generative ai, research translation, knowledge transfer, tourism management
+- **DOI:** [10.1016/j.tourman.2025.105309](https://doi.org/10.1016/j.tourman.2025.105309)
+- **Themes:** artificial intelligence and generative ai, tourism and destination marketing
+- **Keywords:** generative ai, research translation, knowledge transfer, tourism management
 - **Concepts studied:** research-practice gap, knowledge translation process, synthetic data, responsible ai
 - **Suitable for:** Tourism Management, Marketing, Innovation Management
 
@@ -90,13 +97,15 @@
 ### [47] It’s a pleasure to stay sustainably: Leveraging hedonic appeals in tourism and hospitality
 
 - **Department authors:** Melanie Trabandt, Wassili Lasarov
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Melanie Trabandt, Wassili Lasarov, Giampaolo Viglia
 - **Year:** 2024
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2024.104907
 - **Method:** experiment
 - **Setting:** hotel setting, field and lab experiments
-- **Topics:** sustainable tourism, hedonic appeals, guest behavior, pro-environmental behavior
+- **DOI:** [10.1016/j.tourman.2024.104907](https://doi.org/10.1016/j.tourman.2024.104907)
+- **Themes:** hospitality management, sustainability and pro-environmental behaviour, persuasion and message framing
+- **Keywords:** sustainable tourism, hedonic appeals, guest behavior, pro-environmental behavior
 - **Concepts studied:** room cleaning requests, guest value, financial incentives, sustainability rating
 - **Suitable for:** Sustainable Tourism, Consumer Behaviour, Marketing Management
 
@@ -110,10 +119,11 @@
 - **All authors:** Tinka Krüger, Stefan Hoffmann, Ipek N. Nibat, Robert Mai, Olivier Trendel, Holger Görg, Wassili Lasarov
 - **Year:** 2024
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2024.103990
 - **Method:** survey
 - **Setting:** six countries: Germany, US, Brazil, Russia, India, South Africa
-- **Topics:** consumer animosity, anti-consumption, boycott, social animosity, country-of-origin
+- **DOI:** [10.1016/j.jretconser.2024.103990](https://doi.org/10.1016/j.jretconser.2024.103990)
+- **Themes:** culture and consumer behaviour
+- **Keywords:** consumer animosity, anti-consumption, boycott, social animosity, country-of-origin
 - **Concepts studied:** consumer animosity, social animosity, boycott intentions, product judgments, ethnocentrism
 - **Suitable for:** Consumer Behaviour, International Marketing, Marketing and Culture
 
@@ -127,10 +137,11 @@
 - **All authors:** Wassili Lasarov, Stefan Hoffmann, Robert Mai, Joachim Schleich
 - **Year:** 2024
 - **Published in:** Ecological Economics
-- **DOI:** 10.1016/j.ecolecon.2024.108354
 - **Method:** experiment
 - **Setting:** Germany and France, experimental study with 210 participants
-- **Topics:** carbon footprint, sustainable consumption, goal framing, behavioral spillover
+- **DOI:** [10.1016/j.ecolecon.2024.108354](https://doi.org/10.1016/j.ecolecon.2024.108354)
+- **Themes:** sustainability and pro-environmental behaviour, social marketing and behaviour change, persuasion and message framing
+- **Keywords:** carbon footprint, sustainable consumption, goal framing, behavioral spillover
 - **Concepts studied:** carbon emissions, self-related goals, society-related goals, gain goals, hedonic goals, normative goals, moral goals
 - **Suitable for:** Consumer Behaviour, Ecological Economics, Sustainable Marketing
 
@@ -144,10 +155,11 @@
 - **All authors:** Stefan Hoffmann, Wassili Lasarov, Hanna Reimers, Melanie Trabandt
 - **Year:** 2024
 - **Published in:** Journal of Cleaner Production
-- **DOI:** 10.1016/j.jclepro.2023.139981
 - **Method:** survey
 - **Setting:** Germany and France
-- **Topics:** sustainable consumption, carbon emissions, digital tools, green self-efficacy, green self-identity
+- **DOI:** [10.1016/j.jclepro.2023.139981](https://doi.org/10.1016/j.jclepro.2023.139981)
+- **Themes:** sustainability and pro-environmental behaviour, social marketing and behaviour change
+- **Keywords:** sustainable consumption, carbon emissions, digital tools, green self-efficacy, green self-identity
 - **Concepts studied:** carbon footprint tracking, feedback, green self-efficacy, green self-identity, carbon emissions
 - **Suitable for:** Consumer Behaviour, Sustainable Marketing, Digital Marketing
 
@@ -161,10 +173,11 @@
 - **All authors:** Stefan Hoffmann, Wassili Lasarov, Yogesh K. Dwivedi
 - **Year:** 2024
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2024.123488
 - **Method:** experiment
 - **Setting:** US, Australia, UK, Germany
-- **Topics:** artificial intelligence, scale development, chatgpt, consumer behavior
+- **DOI:** [10.1016/j.techfore.2024.123488](https://doi.org/10.1016/j.techfore.2024.123488)
+- **Themes:** research methods, artificial intelligence and generative ai
+- **Keywords:** artificial intelligence, scale development, chatgpt, consumer behavior
 - **Concepts studied:** perceived value of ChatGPT-supported consumer behavior, factorial validity, discriminant validity
 - **Suitable for:** Marketing Research, Consumer Behaviour, Digital Marketing
 
@@ -178,10 +191,11 @@
 - **All authors:** Wassili Lasarov, Ulrich R. Orth, Jochen Wirtz, Mirjam Holm
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114201
 - **Method:** experiment / survey
 - **Setting:** marketing communicators
-- **Topics:** nonverbal communication, dominance, persuasion, warmth competence, instrumental outcomes
+- **DOI:** [10.1016/j.jbusres.2023.114201](https://doi.org/10.1016/j.jbusres.2023.114201)
+- **Themes:** persuasion and message framing
+- **Keywords:** nonverbal communication, dominance, persuasion, warmth competence, instrumental outcomes
 - **Concepts studied:** nonverbal dominance, warmth, competence, instrumental outcomes, social outcomes, persuasion
 - **Suitable for:** Consumer Behaviour, Marketing Communications, Services Marketing
 

@@ -8,10 +8,11 @@
 - **All authors:** Gervaise Debucquet, Cindy Lombart, Blandine Labbé-Pinlon
 - **Year:** 2021
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2021.102673
 - **Method:** qualitative
 - **Setting:** French consumers and abnormal fruits and vegetables
-- **Topics:** food identity, sustainable consumption, consumer behaviour, food waste
+- **DOI:** [10.1016/j.jretconser.2021.102673](https://doi.org/10.1016/j.jretconser.2021.102673)
+- **Themes:** food waste and sustainable food, consumer identity and family
+- **Keywords:** food identity, sustainable consumption, consumer behaviour, food waste
 - **Concepts studied:** self-identity, food identity, representations of consumers, attitudes towards imperfect produce
 - **Suitable for:** Consumer Behaviour, Marketing, Sustainability Marketing
 
@@ -25,10 +26,11 @@
 - **All authors:** Cindy Lombart, Elena Millan, Jean-Marie Normand, Adrien Verhulst, Blandine Labbé-Pinlon, Guillaume Moreau
 - **Year:** 2020
 - **Published in:** Computers in Human Behavior
-- **DOI:** 10.1016/j.chb.2020.106374
 - **Method:** experiment
 - **Setting:** fruit and vegetable shopping
-- **Topics:** virtual reality, consumer behavior, food shopping, store environment, purchase intention
+- **DOI:** [10.1016/j.chb.2020.106374](https://doi.org/10.1016/j.chb.2020.106374)
+- **Themes:** virtual reality and the metaverse, retailing and store management, consumer judgment and evaluation
+- **Keywords:** virtual reality, consumer behavior, food shopping, store environment, purchase intention
 - **Concepts studied:** perceived appearance, perceived quality, price fairness, purchase behavior, extrinsic cues, intrinsic cues
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing Research
 
@@ -42,10 +44,11 @@
 - **All authors:** Cindy Lombart, Elena Millan, Jean-Marie Normand, Adrien Verhulst, Blandine Labbé-Pinlon, Guillaume Moreau
 - **Year:** 2019
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2019.01.010
 - **Method:** experiment
 - **Setting:** immersive virtual reality grocery store
-- **Topics:** food waste, consumer perceptions, purchase behavior, virtual reality, imperfect produce
+- **DOI:** [10.1016/j.jretconser.2019.01.010](https://doi.org/10.1016/j.jretconser.2019.01.010)
+- **Themes:** food waste and sustainable food, virtual reality and the metaverse, retailing and store management, consumer judgment and evaluation
+- **Keywords:** food waste, consumer perceptions, purchase behavior, virtual reality, imperfect produce
 - **Concepts studied:** appearance perceptions, quality perceptions, price fairness, purchase intentions, shape abnormality
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing
 
@@ -59,10 +62,11 @@
 - **All authors:** Cindy Lombart, Blandine Labbé-Pinlon, Marc Filser, Blandine Antéblian, Didier Louis
 - **Year:** 2018
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2018.02.002
 - **Method:** survey
 - **Setting:** grocery stores, two stores in France
-- **Topics:** regional products, product assortment, visual merchandising, retailer image, consumer loyalty
+- **DOI:** [10.1016/j.jretconser.2018.02.002](https://doi.org/10.1016/j.jretconser.2018.02.002)
+- **Themes:** retailing and store management, customer satisfaction and loyalty
+- **Keywords:** regional products, product assortment, visual merchandising, retailer image, consumer loyalty
 - **Concepts studied:** regional products assortment, visual merchandising, retailer's local image, loyalty toward regional products, loyalty toward the store
 - **Suitable for:** Retail Management, Consumer Behaviour, Marketing
 
@@ -76,10 +80,11 @@
 - **All authors:** Cindy Lombart, Didier Louis, Blandine Labbé-Pinlon
 - **Year:** 2015
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2015.09.001
 - **Method:** experiment
 - **Setting:** french retail, store laboratory
-- **Topics:** price image, consumer satisfaction, consumer trust, retail marketing, consumer behavior
+- **DOI:** [10.1016/j.jretconser.2015.09.001](https://doi.org/10.1016/j.jretconser.2015.09.001)
+- **Themes:** pricing and price perception, retailing and store management, customer satisfaction and loyalty
+- **Keywords:** price image, consumer satisfaction, consumer trust, retail marketing, consumer behavior
 - **Concepts studied:** price image, satisfaction, trust, attitude, behavioral intentions, price conscientiousness, retailer motives, retailer familiarity
 - **Suitable for:** Consumer Behaviour, Retail Management, Marketing Management
 

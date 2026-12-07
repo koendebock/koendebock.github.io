@@ -5,13 +5,15 @@
 ### [3] Valid uses of stated intentions in tourism research
 
 - **Department authors:** Fidan Kurtaliqi
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Sara Dolnicar, Giampaolo Viglia, Fidan Kurtaliqi
 - **Year:** 2026
 - **Published in:** Annals of Tourism Research
-- **DOI:** 10.1016/j.annals.2026.104283
 - **Method:** conceptual
 - **Setting:** tourism research
-- **Topics:** stated intentions, behavioural research, tourism research, construct validity, experimental design
+- **DOI:** [10.1016/j.annals.2026.104283](https://doi.org/10.1016/j.annals.2026.104283)
+- **Themes:** research methods, tourism and destination marketing
+- **Keywords:** stated intentions, behavioural research, tourism research, construct validity, experimental design
 - **Concepts studied:** stated behavioural intention, intention-behaviour gap, construct validity, psychological states
 - **Suitable for:** Consumer Behaviour, Research Methods, Tourism Management
 
@@ -22,13 +24,15 @@
 ### [6] The virtue-value spectrum: Managing ethical and pragmatic tensions in virtual reality retail for consumer wellbeing
 
 - **Department authors:** Fidan Kurtaliqi
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Gajendra Liyanaarachchi, Fidan Kurtaliqi, Giampaolo Viglia, Moreno Frau
 - **Year:** 2026
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2025.115810
 - **Method:** qualitative
 - **Setting:** virtual reality retail
-- **Topics:** virtual reality, consumer wellbeing, data privacy, virtue ethics, psychological dissonance
+- **DOI:** [10.1016/j.jbusres.2025.115810](https://doi.org/10.1016/j.jbusres.2025.115810)
+- **Themes:** virtual reality and the metaverse, csr and consumer ethics, information privacy, digital wellbeing and consumer vulnerability
+- **Keywords:** virtual reality, consumer wellbeing, data privacy, virtue ethics, psychological dissonance
 - **Concepts studied:** virtue ethics, psychological dissonance, privacy cynicism, moral character, data privacy
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Ethics
 
@@ -39,13 +43,15 @@
 ### [13] Field experiments: Overcoming the limitations of survey experiments for actionable behavioural insights
 
 - **Department authors:** Fidan Kurtaliqi
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Sara Dolnicar, Giampaolo Viglia, Fidan Kurtaliqi
 - **Year:** 2026
 - **Published in:** Annals of Tourism Research
-- **DOI:** 10.1016/j.annals.2025.104080
 - **Method:** review
 - **Setting:** tourism and hospitality research
-- **Topics:** field experiments, survey experiments, behavioural insights, tourism research, causality, experimental design
+- **DOI:** [10.1016/j.annals.2025.104080](https://doi.org/10.1016/j.annals.2025.104080)
+- **Themes:** research methods, tourism and destination marketing
+- **Keywords:** field experiments, survey experiments, behavioural insights, tourism research, causality, experimental design
 - **Concepts studied:** behavioural intentions, actual behaviour, stated preferences, causal relationships
 - **Suitable for:** Research Methods, Tourism Management, Marketing
 
@@ -56,13 +62,15 @@
 ### [37] Using advanced mixed methods approaches: Combining PLS-SEM and qualitative studies
 
 - **Department authors:** Fidan Kurtaliqi, Caroline Lancelot Miltgen
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Fidan Kurtaliqi, Caroline Lancelot Miltgen, Giampaolo Viglia, Gaëlle Pantin-Sohier
 - **Year:** 2024
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114464
 - **Method:** mixed
 - **Setting:** retail context
-- **Topics:** mixed methods, pls-sem, qualitative research, intervention design, theory development
+- **DOI:** [10.1016/j.jbusres.2023.114464](https://doi.org/10.1016/j.jbusres.2023.114464)
+- **Themes:** research methods
+- **Keywords:** mixed methods, pls-sem, qualitative research, intervention design, theory development
 - **Concepts studied:** perceived value, mobile app integration, ecological validity
 - **Suitable for:** Consumer Behaviour, Marketing Research, Qualitative Research Methods
 
@@ -73,13 +81,15 @@
 ### [60] Addressing challenges of digital transformation with modified blockchain
 
 - **Department authors:** Fidan Kurtaliqi
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Gajendra Liyanaarachchi, Giampaolo Viglia, Fidan Kurtaliqi
 - **Year:** 2024
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2024.123254
 - **Method:** conceptual
 - **Setting:** blockchain applications and data privacy
-- **Topics:** blockchain technology, data privacy, digital transformation, consumer vulnerability, psychological reactance
+- **DOI:** [10.1016/j.techfore.2024.123254](https://doi.org/10.1016/j.techfore.2024.123254)
+- **Themes:** information privacy, digital transformation and organizational change, digital wellbeing and consumer vulnerability
+- **Keywords:** blockchain technology, data privacy, digital transformation, consumer vulnerability, psychological reactance
 - **Concepts studied:** immutability, decentralization, transparency, psychological reactance, privacy paradox, digital vulnerability
 - **Suitable for:** Digital Marketing, Consumer Behaviour, Information Systems
 
@@ -93,10 +103,11 @@
 - **All authors:** Fidan Kurtaliqi, Mustafeed Zaman, Romain Sohier
 - **Year:** 2022
 - **Published in:** Computers in Human Behavior
-- **DOI:** 10.1016/j.chb.2022.107210
 - **Method:** survey
 - **Setting:** French context, study of the StopCovid app
-- **Topics:** mobile tracing apps, psychological reassurance, public health, trust in government, well-being
+- **DOI:** [10.1016/j.chb.2022.107210](https://doi.org/10.1016/j.chb.2022.107210)
+- **Themes:** health and healthcare, technology adoption and continuance, digital wellbeing and consumer vulnerability
+- **Keywords:** mobile tracing apps, psychological reassurance, public health, trust in government, well-being
 - **Concepts studied:** utility, status, privacy, intrusiveness, risk perception, trust in the future, well-being, trust in government, word of mouth
 - **Suitable for:** Consumer Behaviour, Marketing and Public Policy, Digital Marketing
 

@@ -5,13 +5,15 @@
 ### [8] Strategic tensions in organizational GenAI adoption: A game theory modeling of internal resource competition, workforce dynamics, and value management
 
 - **Department authors:** Jose Carlos Romero Moreno
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Massimiliano Ferrara, Giampaolo Viglia, Jose Carlos Romero
 - **Year:** 2026
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2026.124653
 - **Method:** mixed
 - **Setting:** organizational GenAI adoption, 8600 organizations
-- **Topics:** generative ai, organizational transformation, game theory, workforce dynamics, resource allocation
+- **DOI:** [10.1016/j.techfore.2026.124653](https://doi.org/10.1016/j.techfore.2026.124653)
+- **Themes:** artificial intelligence and generative ai, digital transformation and organizational change
+- **Keywords:** generative ai, organizational transformation, game theory, workforce dynamics, resource allocation
 - **Concepts studied:** strategic complementarity, investment allocation, employee displacement mitigation, value co-creation, value co-destruction
 - **Suitable for:** Digital Marketing, Strategic Management
 

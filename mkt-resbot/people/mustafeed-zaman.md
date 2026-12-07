@@ -8,10 +8,11 @@
 - **All authors:** Siamak Seyfi, Albert Nsom Kimbu, Seyedasaad Hosseini, Tan Vo-Thanh, Mustafeed Zaman
 - **Year:** 2026
 - **Published in:** Annals of Tourism Research
-- **DOI:** 10.1016/j.annals.2026.104152
 - **Method:** qualitative
 - **Setting:** Iran's tourism sector, 2 phases of interviews
-- **Topics:** tourism labour, economic sanctions, gendered resilience, tourism crisis
+- **DOI:** [10.1016/j.annals.2026.104152](https://doi.org/10.1016/j.annals.2026.104152)
+- **Themes:** tourism and society
+- **Keywords:** tourism labour, economic sanctions, gendered resilience, tourism crisis
 - **Concepts studied:** gendered economic scarring, sanction-driven informalisation, political economy of survival
 - **Suitable for:** Tourism Management, International Business
 
@@ -25,10 +26,11 @@
 - **All authors:** Siamak Seyfi, Albert Nsom Kimbu, Tan Vo-Thanh, Mustafeed Zaman
 - **Year:** 2025
 - **Published in:** Annals of Tourism Research
-- **DOI:** 10.1016/j.annals.2025.104056
 - **Method:** qualitative
 - **Setting:** Iran, theocracy
-- **Topics:** gender and tourism, women entrepreneurship, theocratic governance, hegemonic ideologies
+- **DOI:** [10.1016/j.annals.2025.104056](https://doi.org/10.1016/j.annals.2025.104056)
+- **Themes:** tourism and society, entrepreneurship and small business
+- **Keywords:** gender and tourism, women entrepreneurship, theocratic governance, hegemonic ideologies
 - **Concepts studied:** hegemonic ideologies, women's participation, compliance, negotiation, resistance, war of position, passive revolution, agency
 - **Suitable for:** Tourism Management, Gender Studies
 
@@ -42,10 +44,11 @@
 - **All authors:** Siamak Seyfi, Albert Nsom Kimbu, Masoomeh Tavangar, Tan Vo-Thanh, Mustafeed Zaman
 - **Year:** 2025
 - **Published in:** Tourism Management
-- **DOI:** 10.1016/j.tourman.2024.105025
 - **Method:** qualitative
 - **Setting:** Iranian women tourism entrepreneurs
-- **Topics:** women entrepreneurship, entrepreneurial resilience, economic sanctions, tourism entrepreneurship
+- **DOI:** [10.1016/j.tourman.2024.105025](https://doi.org/10.1016/j.tourman.2024.105025)
+- **Themes:** tourism and society, entrepreneurship and small business
+- **Keywords:** women entrepreneurship, entrepreneurial resilience, economic sanctions, tourism entrepreneurship
 - **Concepts studied:** gendered entrepreneurial resilience, lived experiences
 - **Suitable for:** Entrepreneurship, Tourism Management
 
@@ -59,10 +62,11 @@
 - **All authors:** Riad Shams, K.Mohamed Jasim, Mustafeed Zaman, Rajibul Hasan, Jean-François Lemoine, Raouf Ahmad Rather
 - **Year:** 2025
 - **Published in:** Industrial Marketing Management
-- **DOI:** 10.1016/j.indmarman.2025.07.005
 - **Method:** survey
 - **Setting:** B2B food supply chain in India (cloud kitchens, bulk kitchens, and canteen operators)
-- **Topics:** b2b food supply chain, brand affiliation, business performance, b2b relationships
+- **DOI:** [10.1016/j.indmarman.2025.07.005](https://doi.org/10.1016/j.indmarman.2025.07.005)
+- **Themes:** b2b marketing and sales management, brand relationships and brand equity
+- **Keywords:** b2b food supply chain, brand affiliation, business performance, b2b relationships
 - **Concepts studied:** brand affordability, brand affect, brand parity, brand loyalty, buyer–supplier engagement, buyer–supplier commitment, buyer–supplier communication, business performance
 - **Suitable for:** B2B Marketing, Supply Chain Management, Industrial Marketing
 
@@ -76,10 +80,11 @@
 - **All authors:** K. Mohamed Jasim, Mustafeed Zaman, Rajibul Hasan, Shahriar Akter, Tan Vo-Thanh, Demetris Vrontis
 - **Year:** 2025
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2025.115566
 - **Method:** modelling
 - **Setting:** healthcare sector in India, Bangladesh, Sri Lanka, and Pakistan
-- **Topics:** pain of paying, medical expenditure, price perception, willingness to pay, healthcare services
+- **DOI:** [10.1016/j.jbusres.2025.115566](https://doi.org/10.1016/j.jbusres.2025.115566)
+- **Themes:** pricing and price perception, health and healthcare
+- **Keywords:** pain of paying, medical expenditure, price perception, willingness to pay, healthcare services
 - **Concepts studied:** positive price perception, negative price perception, participatory pricing mechanisms, pain at the time of payment, intention to avail of preventive measures, willingness to pay, perceived risk
 - **Suitable for:** Consumer Behaviour
 
@@ -93,10 +98,11 @@
 - **All authors:** Mustafeed Zaman, Chai Ching Tan, Mohammad Shahidul Islam, Kareem M. Selem
 - **Year:** 2024
 - **Published in:** International Journal of Hospitality Management
-- **DOI:** 10.1016/j.ijhm.2024.103775
 - **Method:** survey
 - **Setting:** Agoda.com users in Italy, France, and the UK
-- **Topics:** fake online reviews, hospitality marketing, consumer ethics, cross-cultural behavior
+- **DOI:** [10.1016/j.ijhm.2024.103775](https://doi.org/10.1016/j.ijhm.2024.103775)
+- **Themes:** fake reviews, hospitality management, culture and consumer behaviour
+- **Keywords:** fake online reviews, hospitality marketing, consumer ethics, cross-cultural behavior
 - **Concepts studied:** brand nostalgia, brand strength, moral attitude, review-related skepticism, perceived unfairness, boycott behavior, willingness to pay a price premium, customer satisfaction, intentions to write fake online reviews
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Hospitality Management
 
@@ -110,10 +116,11 @@
 - **All authors:** Mustafeed Zaman, Tan Vo-Thanh, Chi T.K. Nguyen, Rajibul Hasan, Shahriar Akter, Marcello Mariani, Lubica Hikkerova
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2022.113359
 - **Method:** qualitative
 - **Setting:** South Korea and France, cosmetic products
-- **Topics:** fake reviews, cross-cultural comparison, cosmetic products, consumer motivation
+- **DOI:** [10.1016/j.jbusres.2022.113359](https://doi.org/10.1016/j.jbusres.2022.113359)
+- **Themes:** fake reviews, culture and consumer behaviour
+- **Keywords:** fake reviews, cross-cultural comparison, cosmetic products, consumer motivation
 - **Concepts studied:** intrinsic motivations, extrinsic motivations
 - **Suitable for:** Consumer Behaviour, Digital Marketing
 
@@ -127,10 +134,11 @@
 - **All authors:** Fidan Kurtaliqi, Mustafeed Zaman, Romain Sohier
 - **Year:** 2022
 - **Published in:** Computers in Human Behavior
-- **DOI:** 10.1016/j.chb.2022.107210
 - **Method:** survey
 - **Setting:** French context, study of the StopCovid app
-- **Topics:** mobile tracing apps, psychological reassurance, public health, trust in government, well-being
+- **DOI:** [10.1016/j.chb.2022.107210](https://doi.org/10.1016/j.chb.2022.107210)
+- **Themes:** health and healthcare, technology adoption and continuance, digital wellbeing and consumer vulnerability
+- **Keywords:** mobile tracing apps, psychological reassurance, public health, trust in government, well-being
 - **Concepts studied:** utility, status, privacy, intrusiveness, risk perception, trust in the future, well-being, trust in government, word of mouth
 - **Suitable for:** Consumer Behaviour, Marketing and Public Policy, Digital Marketing
 
@@ -144,10 +152,11 @@
 - **All authors:** Mohammad Sharifi-Tehrani, Siamak Seyfi, Mustafeed Zaman
 - **Year:** 2022
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2021.11.041
 - **Method:** mixed
 - **Setting:** tourism industry in China, Iran, and Poland
-- **Topics:** tourism social entrepreneurship, cultural empathy, scale development, ethnocultural empathy
+- **DOI:** [10.1016/j.jbusres.2021.11.041](https://doi.org/10.1016/j.jbusres.2021.11.041)
+- **Themes:** entrepreneurship and small business, tourism and society, research methods
+- **Keywords:** tourism social entrepreneurship, cultural empathy, scale development, ethnocultural empathy
 - **Concepts studied:** cultural empathy, ethnocultural empathy, social impacts of activities
 - **Suitable for:** Sustainable Marketing, Consumer Behaviour
 
@@ -161,10 +170,11 @@
 - **All authors:** Tan Vo-Thanh, Mustafeed Zaman, Rajibul Hasan, Raouf Ahmad Rather, Rosa Lombardi, Giustina Secundo
 - **Year:** 2021
 - **Published in:** Technological Forecasting & Social Change
-- **DOI:** 10.1016/j.techfore.2021.120962
 - **Method:** case study
 - **Setting:** Too Good To Go app, Europe
-- **Topics:** social business, mobile apps, food waste reduction, sustainable consumption
+- **DOI:** [10.1016/j.techfore.2021.120962](https://doi.org/10.1016/j.techfore.2021.120962)
+- **Themes:** food waste and sustainable food, entrepreneurship and small business
+- **Keywords:** social business, mobile apps, food waste reduction, sustainable consumption
 - **Concepts studied:** customer value proposition, value-in-use, social value, functional value, emotional value
 - **Suitable for:** Digital Marketing, Sustainable Marketing, Consumer Behaviour
 
@@ -178,10 +188,11 @@
 - **All authors:** Hugues Séraphin, Mustafeed Zaman, Sharon Olver, Stéphane Bourliataux-Lajoinie, Frederic Dosquet
 - **Year:** 2019
 - **Published in:** Journal of Hospitality and Tourism Management
-- **DOI:** 10.1016/j.jhtm.2018.11.003
 - **Method:** conceptual
 - **Setting:** global tourism destinations
-- **Topics:** destination branding, overtourism, tourism marketing, special interest tourism
+- **DOI:** [10.1016/j.jhtm.2018.11.003](https://doi.org/10.1016/j.jhtm.2018.11.003)
+- **Themes:** tourism and destination marketing, tourism and society
+- **Keywords:** destination branding, overtourism, tourism marketing, special interest tourism
 - **Concepts studied:** branding strategy, universal stereotype strategies, idiosyncratic identity-based strategy, special interest tourism, carrying capacity, tourismphobia
 - **Suitable for:** Sustainable Marketing, Consumer Behaviour
 
@@ -195,10 +206,11 @@
 - **All authors:** Hugues Seraphin, Vanessa Gowreesunkar, Mustafeed Zaman, Stéphane Bourliataux-Lajoinie
 - **Year:** 2019
 - **Published in:** Journal of Hospitality and Tourism Management
-- **DOI:** 10.1016/j.jhtm.2018.12.001
 - **Method:** conceptual
 - **Setting:** global tourism destinations, specifically Europe
-- **Topics:** overtourism, tourismphobia, antitourism movements, community based festivals, social capital
+- **DOI:** [10.1016/j.jhtm.2018.12.001](https://doi.org/10.1016/j.jhtm.2018.12.001)
+- **Themes:** tourism and society
+- **Keywords:** overtourism, tourismphobia, antitourism movements, community based festivals, social capital
 - **Concepts studied:** tourismphobia, antitourism movements, overtourism, social capital, real encounter
 - **Suitable for:** Sustainable Marketing, Consumer Behaviour
 

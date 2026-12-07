@@ -8,10 +8,11 @@
 - **All authors:** Claire-Lise Ackermann, Blandine Hetet, Imène Belboula
 - **Year:** 2026
 - **Published in:** International Journal of Research in Marketing
-- **DOI:** 10.1016/j.ijresmar.2026.02.002
 - **Method:** mixed
 - **Setting:** two different cultural contexts
-- **Topics:** product newness, consumption dimensions, scale development, new product adoption
+- **DOI:** [10.1016/j.ijresmar.2026.02.002](https://doi.org/10.1016/j.ijresmar.2026.02.002)
+- **Themes:** consumer judgment and evaluation, research methods
+- **Keywords:** product newness, consumption dimensions, scale development, new product adoption
 - **Concepts studied:** Consumption Dimension-based Product Perceived Newness (CDPPN), perceived functional newness, perceived emotional newness, perceived social newness, perceived epistemic newness, actual level of newness, category experience, consumer expertise, consumer innovativeness, attitude, behavioral intentions, market success
 - **Suitable for:** Consumer Behaviour, Marketing Research
 
@@ -25,10 +26,11 @@
 - **All authors:** Tunyaporn Vichiengior, Claire-Lise Ackermann, Adrian Palmer
 - **Year:** 2025
 - **Published in:** International Journal of Research in Marketing
-- **DOI:** 10.1016/j.ijresmar.2024.06.001
 - **Method:** experiment
 - **Setting:** two cultural contexts, pleasant anticipated consumption
-- **Topics:** consumer anticipation, delayed consumption, attitude change, product evaluation
+- **DOI:** [10.1016/j.ijresmar.2024.06.001](https://doi.org/10.1016/j.ijresmar.2024.06.001)
+- **Themes:** consumer judgment and evaluation
+- **Keywords:** consumer anticipation, delayed consumption, attitude change, product evaluation
 - **Concepts studied:** anticipation intensity, anticipation effect, provision of information, attitude change
 - **Suitable for:** Consumer Behaviour, Digital Marketing
 
@@ -42,9 +44,10 @@
 - **All authors:** Yann Truong, Claire-Lise Ackermann, Richard R. Klink
 - **Year:** 2021
 - **Published in:** Information & Management
-- **DOI:** 10.1016/j.im.2021.103529
 - **Setting:** Airbnb
-- **Topics:** sharing economy, platform, social judgment, legitimacy, reputation
+- **DOI:** [10.1016/j.im.2021.103529](https://doi.org/10.1016/j.im.2021.103529)
+- **Themes:** sharing economy and peer-to-peer platforms, consumer judgment and evaluation
+- **Keywords:** sharing economy, platform, social judgment, legitimacy, reputation
 - **Concepts studied:** reputation judgment, legitimacy judgment, transaction stake
 - **Suitable for:** Consumer Behaviour, Digital Marketing
 
@@ -58,10 +61,11 @@
 - **All authors:** Karine Picot-Coupey, Nina Krey, Elodie Huré, Claire-Lise Ackermann
 - **Year:** 2021
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2019.12.018
 - **Method:** survey
 - **Setting:** US consumers, physical stores, online websites, and mobile apps
-- **Topics:** hedonic and utilitarian value, online shopping, mobile apps, shopping experience, retail environments
+- **DOI:** [10.1016/j.jbusres.2019.12.018](https://doi.org/10.1016/j.jbusres.2019.12.018)
+- **Themes:** consumer judgment and evaluation, omnichannel retailing and e-commerce, research methods
+- **Keywords:** hedonic and utilitarian value, online shopping, mobile apps, shopping experience, retail environments
 - **Concepts studied:** personal shopping value (PSV), hedonic value, utilitarian value
 - **Suitable for:** Consumer Behaviour, Retail Management, Digital Marketing
 
@@ -75,10 +79,11 @@
 - **All authors:** Imène Belboula, Claire-Lise Ackermann
 - **Year:** 2021
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2019.102019
 - **Method:** experiment
 - **Setting:** service brands, N=157
-- **Topics:** service brand physical elements, logo design, semantic priming, implicit cognition, brand meaning
+- **DOI:** [10.1016/j.jretconser.2019.102019](https://doi.org/10.1016/j.jretconser.2019.102019)
+- **Themes:** consumer judgment and evaluation
+- **Keywords:** service brand physical elements, logo design, semantic priming, implicit cognition, brand meaning
 - **Concepts studied:** implicit understanding of service brand meaning, explicit understanding of service brand meaning, design acumen, involvement in the product category
 - **Suitable for:** Consumer Behaviour, Retail Management
 
@@ -92,10 +97,11 @@
 - **All authors:** Elodie Huré, Karine Picot-Coupey, Claire-Lise Ackermann
 - **Year:** 2017
 - **Published in:** Journal of Retailing and Consumer Services
-- **DOI:** 10.1016/j.jretconser.2017.08.011
 - **Method:** mixed
 - **Setting:** consumer retail
-- **Topics:** omni-channel retailing, shopping value, retail digitalization, customer experience
+- **DOI:** [10.1016/j.jretconser.2017.08.011](https://doi.org/10.1016/j.jretconser.2017.08.011)
+- **Themes:** omnichannel retailing and e-commerce, customer satisfaction and loyalty
+- **Keywords:** omni-channel retailing, shopping value, retail digitalization, customer experience
 - **Concepts studied:** omni-channel shopping value, touch points’ shopping value, omni-channel shopping perceived consistency, utilitarian dimension, hedonic dimension, social dimension
 - **Suitable for:** Retail Management, Consumer Behaviour, Digital Marketing
 

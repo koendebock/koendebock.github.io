@@ -8,10 +8,11 @@
 - **All authors:** Sai Prashanth Ramachandran, Camilla Barbarossa, Laurent Bertrandias
 - **Year:** 2026
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2026.116430
 - **Method:** experiment
 - **Setting:** 1 pilot study, 4 experiments
-- **Topics:** pro-environmental behavior, consumer uncertainty, self-control, sustainable consumption, time-inconsistent preferences
+- **DOI:** [10.1016/j.jbusres.2026.116430](https://doi.org/10.1016/j.jbusres.2026.116430)
+- **Themes:** sustainability and pro-environmental behaviour, social marketing and behaviour change
+- **Keywords:** pro-environmental behavior, consumer uncertainty, self-control, sustainable consumption, time-inconsistent preferences
 - **Concepts studied:** uncertainty, pro-environmental behavior, self-control, time-inconsistent preferences, anticipated regret
 - **Suitable for:** Consumer Behaviour, Sustainable Marketing
 

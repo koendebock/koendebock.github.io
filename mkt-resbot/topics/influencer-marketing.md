@@ -1,17 +1,40 @@
-# Topic: influencer marketing
+# Theme: influencer marketing
 
-2 publications.
+Influencers, video bloggers and virtual influencers as endorsers: source characteristics, expressions, credibility and their effect on followers.
+
+3 publications.
+
+### [36] Virtual influencers and data privacy: Introducing the multi-privacy paradox
+
+- **Department authors:** Matthieu Mifsud
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
+- **All authors:** Gajendra Liyanaarachchi, Matthieu Mifsud, Giampaolo Viglia
+- **Year:** 2024
+- **Published in:** Journal of Business Research
+- **Method:** qualitative
+- **Setting:** virtual influencer followers
+- **DOI:** [10.1016/j.jbusres.2024.114584](https://doi.org/10.1016/j.jbusres.2024.114584)
+- **Themes:** influencer marketing, information privacy, virtual reality and the metaverse
+- **Keywords:** virtual influencers, data privacy, privacy paradox, metaverse
+- **Concepts studied:** privacy concerns, data vulnerability, unbalanced privacy risk, multi-privacy paradox
+- **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Ethics
+
+**Summary.** This paper explores the privacy risks associated with virtual influencers. It argues that because virtual influencers aren't human, followers face unique privacy risks, leading to a 'multi-privacy paradox'. The study uses interviews with virtual influencer followers to understand these concerns.
+
+**Teaching use.** This paper illustrates the concept of asymmetric risk and the challenges of applying traditional privacy frameworks to new technologies. It demonstrates how the absence of a human entity behind a virtual influencer creates unique vulnerabilities for consumers, highlighting the need for new approaches to data protection.
 
 ### [44] Leveraging online selling through social media influencers
 
 - **Department authors:** Raffaele Filieri
+- **Adjunct (FIA, external) authors:** Giampaolo Viglia (not department colleagues)
 - **All authors:** Saleh Shuqair, Raffaele Filieri, Giampaolo Viglia, Anna S. Mattila, Diego Costa Pinto
 - **Year:** 2024
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.114391
 - **Method:** experiment
 - **Setting:** social media marketing
-- **Topics:** social media marketing, influencer marketing, facial expressions, emotional contagion, endorsement types
+- **DOI:** [10.1016/j.jbusres.2023.114391](https://doi.org/10.1016/j.jbusres.2023.114391)
+- **Themes:** influencer marketing, social media marketing
+- **Keywords:** social media marketing, influencer marketing, facial expressions, emotional contagion, endorsement types
 - **Concepts studied:** facial expression (broad vs. slight smile), endorsement type (hedonic vs. utilitarian), emotional contagion, purchase intent, customer engagement
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
@@ -25,10 +48,11 @@
 - **All authors:** Raffaele Filieri, Fulya Acikgoz, Hao Du
 - **Year:** 2023
 - **Published in:** Journal of Business Research
-- **DOI:** 10.1016/j.jbusres.2023.113774
 - **Method:** survey
 - **Setting:** hedonic and utilitarian products
-- **Topics:** electronic word-of-mouth, influencer marketing, content quality, source credibility, hedonic products, utilitarian products
+- **DOI:** [10.1016/j.jbusres.2023.113774](https://doi.org/10.1016/j.jbusres.2023.113774)
+- **Themes:** influencer marketing, online reviews and ewom
+- **Keywords:** electronic word-of-mouth, influencer marketing, content quality, source credibility, hedonic products, utilitarian products
 - **Concepts studied:** source expertise, source trustworthiness, source homophily, source popularity, content quality, behavioral intention
 - **Suitable for:** Consumer Behaviour, Digital Marketing, Marketing Communications
 
